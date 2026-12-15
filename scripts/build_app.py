@@ -1,0 +1,18 @@
+"""data/m1_data.json から data/data.json を作り、src/app.html に埋め込んで index.html を出力する。"""
+import json, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+D = json.loads((root / "data/m1_data.json").read_text(encoding="utf-8"))
+out = []
+for y in D:
+    out.append({
+        "y": y["year"], "e": y["edition"], "d": y["date"], "n": y["entries"],
+        "j": [s.strip() for s in y["judges"].split(",") if s.strip()], "note": y["note"],
+        "f": [[x["name"], x["rank"], x["score"], x["fr_rank"], x["final_votes"], 1 if x["revival"] else 0,
+               x["order"], x["office"], x["formed"]] for x in y["finalists"]],
+        "s": [[s["name"], s["result"], 1 if s["wildcard"] else 0] for s in y["semis"]],
+    })
+compact = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
+(root / "data/data.json").write_text(compact, encoding="utf-8")
+html = (root / "src/app.html").read_text(encoding="utf-8").replace("const D=__DATA__;", "const D=" + compact + ";")
+(root / "index.html").write_text(html, encoding="utf-8")
+print("index.html を更新しました")

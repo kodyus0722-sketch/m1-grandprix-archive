@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M-1グランプリ全記録</title>
+<meta name="claude:search" content="M-1グランプリの2001年から2026年までの大会データを見られるアプリ。年度を選ぶと決勝の順位・点数・最終決戦の票と準決勝進出者が表示され、コンビ名で検索すると歴代の戦績がわかる。黒と赤の舞台に金色のアクセントの画面で、漫才の賞レースの成績表・データベースのようなもの。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0606;--bg2:#1a0b0c;--card:#22100f;--line:#3a1d1c;--ink:#f6efe6;--dim:#bfa9a0;--red:#e60012;--gold:#f5c400;--gold2:#ffe680}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:"Dela Gothic One","Noto Sans JP",sans-serif;font-weight:400;line-height:1.1;margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:max(16px,4vw)}
+.lnk{background:none;border:0;padding:0;text-align:start;color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--gold) 45%,transparent);text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:radial-gradient(120% 140% at 50% 0%,#5a0008 0%,#2a0306 45%,var(--bg) 100%);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% -40%,rgba(245,196,0,.07) 0 4deg,transparent 4deg 12deg);pointer-events:none}
+.top{position:relative;display:flex;align-items:flex-end;gap:12px;padding-block:22px 12px}
+.logo{font-size:clamp(40px,9vw,64px);color:var(--gold);letter-spacing:-.02em;text-shadow:0 2px 0 #7a0a0a}
+.logo span{color:var(--ink);font-size:.38em;display:block;letter-spacing:0;text-shadow:none;margin-top:4px}
+.tabs{position:relative;display:flex;gap:6px;padding-bottom:12px}
+.tabs button{flex:1;min-height:44px;border:1px solid var(--line);background:rgba(0,0,0,.35);border-radius:999px;font-weight:700;font-size:15px}
+.tabs button[aria-selected=true]{background:var(--red);border-color:var(--red)}
+.years{position:relative;display:flex;gap:6px;overflow-x:auto;padding:4px 0 16px;scrollbar-width:none}
+.years::-webkit-scrollbar{display:none}
+.years button{flex:none;min-width:58px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.4);font-weight:700;font-size:15px}
+.years button[aria-pressed=true]{background:var(--gold);color:#1a0b0c;border-color:var(--gold)}
+.years .gap{flex:none;align-self:center;color:var(--dim);font-size:13px;padding-inline:2px}
+</style>
+<header>
+  <div class="wrap">
+    <div class="top"><h1 class="logo">M-1<span>グランプリ 全記録 2001–2026</span></h1></div>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="t-year" aria-selected="true">大会別</button>
+      <button role="tab" id="t-combo" aria-selected="false">コンビ</button>
+      <button role="tab" id="t-hist" aria-selected="false">歴代</button>
+    </div>
+    <div class="years" id="years" aria-label="年度"></div>
+  </div>
+</header>
+
+<style>
+main{padding-block:20px 48px}
+section.view[hidden]{display:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:stretch}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}}
+.champ{background:linear-gradient(160deg,#3b0508,#160607);border:1px solid #5a1416;border-radius:18px;padding:20px 20px 22px;position:relative;overflow:hidden}
+.champ .ed{color:var(--gold);font-weight:700;font-size:14px}
+.champ .lab{color:var(--dim);font-size:14px;margin-top:14px}
+.champ .name{font-size:clamp(34px,7.5vw,54px);color:var(--ink);margin-top:2px;word-break:keep-all;overflow-wrap:anywhere}
+.champ .sub{margin-top:10px;color:var(--dim);font-size:15px}
+.champ svg{position:absolute;right:-14px;bottom:-10px;width:120px;opacity:.9}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:24px;line-height:1.15;color:var(--gold2);overflow-wrap:anywhere}
+.stat small{color:var(--dim);font-size:13px}
+.blk{margin-top:28px}
+.blk h2{font-size:22px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.blk h2 small{font-family:"Noto Sans JP",sans-serif;font-size:13px;color:var(--dim);font-weight:400}
+.vote{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr) 3em;gap:10px;align-items:center;margin-top:10px}
+.vote .bar{height:30px;background:#2a1513;border-radius:8px;overflow:hidden}
+.vote .bar i{display:block;height:100%;background:var(--gold);border-radius:8px}
+.vote.w .bar i{background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.vote .v{font-family:"Dela Gothic One",sans-serif;text-align:end}
+.vote .nm{font-weight:700;font-size:15px;overflow-wrap:anywhere}
+.fr{margin-top:12px;display:grid;gap:8px}
+.row{display:grid;grid-template-columns:2.6em minmax(0,1fr) 3.6em;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.row .rk{font-family:"Dela Gothic One",sans-serif;font-size:20px;color:var(--dim);text-align:center}
+.row.p1 .rk{color:var(--gold)}.row.p2 .rk,.row.p3 .rk{color:var(--gold2)}
+.row .nm{font-weight:700;overflow-wrap:anywhere}
+.row .meta{font-size:13px;color:var(--dim);display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.row .sb{height:6px;background:#2a1513;border-radius:6px;margin-top:6px;overflow:hidden}
+.row .sb i{display:block;height:100%;background:var(--red)}
+.row .sc{font-family:"Dela Gothic One",sans-serif;font-size:20px;text-align:end}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:#3a1d1c;color:var(--ink)}
+.tag.rv{background:var(--red)}.tag.wc{background:#24406e}.tag.g{background:var(--gold);color:#1a0b0c}
+.semis{margin-top:12px;display:grid;gap:14px}
+.semis h3{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:14px;color:var(--dim);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:36px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.chip.f{border-color:var(--gold);color:var(--gold2)}
+.chip em{font-style:normal;font-size:12px;color:var(--dim)}
+.judges{color:var(--dim);font-size:15px;margin-top:8px}
+.note{color:var(--dim);font-size:13px;margin-top:8px}
+</style>
+<main class="wrap">
+<section class="view" id="v-year">
+  <div class="hero">
+    <div class="champ" id="champ"></div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="blk" id="finalblk"><h2>最終決戦 <small id="fnote"></small></h2><div id="final"></div></div>
+  <div class="blk"><h2>決勝ファーストラウンド <small>点数順・タップでコンビの戦績</small></h2><div class="fr" id="fr"></div></div>
+  <div class="blk"><h2>準決勝進出者 <small id="scount"></small></h2><div class="semis" id="semis"></div></div>
+  <div class="blk"><h2>決勝審査員</h2><div class="judges" id="judges"></div></div>
+</section>
+
+<style>
+.search{position:relative;margin-top:4px}
+.search input{width:100%;min-height:50px;font-size:17px;border-radius:14px;border:1px solid var(--line);background:var(--card);padding:10px 14px}
+.hits{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.prof{margin-top:22px}
+.prof .name{font-size:clamp(32px,7vw,48px)}
+.pstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+@media(max-width:520px){.pstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;margin-top:12px}
+.yr{border-radius:10px;border:1px solid var(--line);padding:6px 4px;text-align:center;font-size:12px;color:#6d5650;min-height:56px;background:transparent}
+.yr b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:15px;color:inherit}
+.yr.s{color:var(--ink);background:#2a1513}
+.yr.f{color:#1a0b0c;background:var(--gold2);border-color:var(--gold2)}
+.yr.c{color:#1a0b0c;background:var(--gold);border-color:var(--gold)}
+.yr.r{color:var(--ink);background:var(--red);border-color:var(--red)}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--dim);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}
+.empty{color:var(--dim);margin-top:16px}
+</style>
+<section class="view" id="v-combo" hidden>
+  <h2 style="font-size:26px">コンビの戦績</h2>
+  <div class="search"><input id="q" type="search" placeholder="コンビ名で検索（例：笑い飯、真空ジェシカ）" autocomplete="off" aria-label="コンビ名で検索"></div>
+  <div class="hits" id="hits"></div>
+  <div class="prof" id="prof"></div>
+</section>
+
+<style>
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.kings{margin-top:12px;display:grid;gap:6px}
+.king{display:grid;grid-template-columns:3.4em minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:15px}
+.king .y{font-family:"Dela Gothic One",sans-serif;color:var(--gold)}
+.king .s{color:var(--dim);font-size:13px;text-align:end}
+.rank{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 2.2em;gap:10px;align-items:center;margin-top:7px;font-size:15px}
+.rank .bar{height:22px;background:#2a1513;border-radius:6px;overflow:hidden}
+.rank .bar i{display:block;height:100%;background:var(--red)}
+.rank .bar i.g{background:var(--gold)}
+.rank .n{font-family:"Dela Gothic One",sans-serif;text-align:end}
+.src{color:var(--dim);font-size:13px;margin-top:36px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+<section class="view" id="v-hist" hidden>
+  <div class="hgrid">
+    <div><h2 style="font-size:24px">歴代王者</h2><div class="kings" id="kings"></div></div>
+    <div>
+      <h2 style="font-size:24px">決勝進出回数</h2><div id="mostF"></div>
+      <h2 style="font-size:24px;margin-top:28px">準決勝進出回数</h2><div id="mostS"></div>
+    </div>
+  </div>
+</section>
+<p class="src">出典：M-1グランプリ公式サイトのアーカイブ、各大会のWikipedia記事、報道。2001〜2010年の出番・所属・結成年は未収録。2026年は決勝（12月20日）前のデータ。点数は審査員の人数が年によって違うため、年をまたいだ比較には注意。</p>
+</main>
+
+<script>
+const D=__DATA__;
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const F=a=>({name:a[0],rank:a[1],score:a[2],fr:a[3],votes:a[4],rev:a[5],order:a[6],office:a[7],formed:a[8]});
+const Y=D.map(y=>({...y,fin:y.f.map(F)}));
+const byYear=Object.fromEntries(Y.map(y=>[y.y,y]));
+let cur=2025,combo=null;
+try{const s=JSON.parse(localStorage.getItem('m1')||'{}');if(byYear[s.y])cur=s.y;if(s.c)combo=s.c}catch(e){}
+const save=()=>{try{localStorage.setItem('m1',JSON.stringify({y:cur,c:combo}))}catch(e){}};
+const cl=n=>`<button class="lnk" data-c="${esc(n)}">${esc(n)}</button>`;
+
+// combo index
+const C={};
+for(const y of Y){
+  for(const s of y.s){(C[s[0]]??={semi:{},fin:{}}).semi[y.y]=s[1]+(s[2]?'（ワイルドカード）':'')}
+  for(const f of y.fin){(C[f.name]??={semi:{},fin:{}}).fin[y.y]=f}
+}
+const names=Object.keys(C);
+
+// years bar
+$('#years').innerHTML=Y.map((y,i)=>(y.y===2015?'<span class="gap">中断</span>':'')+`<button data-y="${y.y}">${y.y}</button>`).join('');
+
+function tab(t){
+  for(const [id,v] of [['year','v-year'],['combo','v-combo'],['hist','v-hist']]){
+    $('#t-'+id).setAttribute('aria-selected',id===t);$('#'+v).hidden=id!==t}
+  $('#years').style.display=t==='year'?'':'none';
+}
+function go(h){location.hash=h}
+function route(){
+  const h=location.hash.slice(1);
+  if(h==='combo'){tab('combo');renderCombo()}
+  else if(h==='history'){tab('hist')}
+  else{const m=h.match(/^y(\d{4})$/);if(m&&byYear[+m[1]])cur=+m[1];tab('year');renderYear()}
+}
+
+const crown=`<svg viewBox="0 0 100 80" aria-hidden="true"><path d="M8 66 L14 20 L34 44 L50 10 L66 44 L86 20 L92 66 Z" fill="#f5c400"/><path d="M50 10 L66 44 L86 20 L92 66 L50 66 Z" fill="#c99a00"/><rect x="8" y="64" width="84" height="12" rx="3" fill="#ffe680"/><circle cx="50" cy="10" r="6" fill="#ffe680"/><circle cx="14" cy="20" r="5" fill="#ffe680"/><circle cx="86" cy="20" r="5" fill="#ffe680"/></svg>`;
+
+function renderYear(){
+  save();
+  for(const b of document.querySelectorAll('#years button'))b.setAttribute('aria-pressed',+b.dataset.y===cur);
+  const yb=$(`#years button[data-y="${cur}"]`);yb&&yb.scrollIntoView({block:'nearest',inline:'center'});
+  const y=byYear[cur],fin=y.fin,done=fin.some(f=>f.score!=null);
+  const w=fin.find(f=>f.rank===1);
+  $('#champ').innerHTML=done?`<div class="ed">第${y.e}回 M-1グランプリ${y.y}</div><div class="lab">優勝</div><h2 class="name">${cl(w.name)}</h2><div class="sub">1st ${w.score}点（${w.fr}位）${w.votes!=null?` ・ 最終決戦 ${w.votes}票`:''}${w.rev?' ・ 敗者復活から':''}</div>${crown}`
+    :`<div class="ed">第${y.e}回 M-1グランプリ${y.y}</div><div class="lab">決勝</div><h2 class="name">12月20日 放送</h2><div class="sub">決勝進出9組＋敗者復活1組で第22代王者を決める</div>`;
+  const top=done?fin.reduce((a,b)=>(b.score>a.score?b:a)):null;
+  const rv=fin.find(f=>f.rev);
+  $('#stats').innerHTML=[
+    ['エントリー',y.n?y.n.toLocaleString()+'組':'—'],
+    ['決勝日',y.d?y.d.replace(/^(\d+)-0?(\d+)-0?(\d+)$/,'$2月$3日'):'—'],
+    ['1st最高点',top?`${top.score}点`:'—',top?top.name:''],
+    ['敗者復活',rv?rv.name:(y.y===2001?'なし':done?'—':'12/20決定')]
+  ].map(([l,v,s])=>`<div class="stat"><small>${l}</small><b>${esc(v)}</b>${s?`<small>${esc(s)}</small>`:''}</div>`).join('');
+  // final
+  const fs=fin.filter(f=>f.votes!=null).sort((a,b)=>a.rank-b.rank);
+  $('#finalblk').hidden=!fs.length;
+  const tot=fs.reduce((s,f)=>s+f.votes,0)||1;
+  $('#fnote').textContent=fs.length?`審査員${tot}人の投票`:'';
+  $('#final').innerHTML=fs.map(f=>`<div class="vote${f.rank===1?' w':''}"><div class="nm">${cl(f.name)}</div><div class="bar"><i style="width:${Math.max(f.votes/tot*100,1.5)}%"></i></div><div class="v">${f.votes}票</div></div>`).join('');
+  // first round
+  const sc=fin.filter(f=>f.score!=null).map(f=>f.score),mx=Math.max(...sc),mn=Math.min(...sc);
+  const list=done?[...fin].sort((a,b)=>b.score-a.score||a.rank-b.rank):fin;
+  $('#fr').innerHTML=list.map(f=>{
+    const pct=done?(mx===mn?100:20+80*(f.score-mn)/(mx-mn)):0;
+    const meta=[f.order?`出番${f.order}`:'',f.rank?`最終${f.rank}位`:'',f.office||'',f.formed?`${f.formed}年結成`:''].filter(Boolean).map(esc).join('<span>·</span>');
+    return `<div class="row p${f.fr||''}"><div class="rk">${f.fr??'—'}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} ${f.rank===1?'<span class="tag g">優勝</span>':''}</div>${meta?`<div class="meta">${meta}</div>`:''}${done?`<div class="sb"><i style="width:${pct}%"></i></div>`:''}</div><div class="sc">${f.score??''}</div></div>`}).join('');
+  // semis
+  const g={f:[],r:[],o:[]};
+  for(const [n,res,wc] of y.s){
+    const it={n,res,wc};
+    if(res.startsWith('決勝'))g.f.push(it);else if(/敗者復活戦\d+位|最終審査/.test(res))g.r.push(it);else g.o.push(it)}
+  g.r.sort((a,b)=>(+(a.res.match(/(\d+)位/)||[,99])[1])-(+(b.res.match(/(\d+)位/)||[,99])[1]));
+  const chip=(it,cls)=>{const m=it.res.match(/敗者復活戦(\d+)位/);const ex=m?`<em>復活戦${m[1]}位</em>`:it.res.includes('最終審査')?'<em>復活戦 最終審査</em>':it.res.includes('敗者復活')&&cls?'<em>敗者復活</em>':'';
+    return `<button class="chip ${cls}" data-c="${esc(it.n)}">${esc(it.n)}${ex}${it.wc?'<span class="tag wc">WC</span>':''}</button>`};
+  $('#scount').textContent=`${y.s.length}組${y.s.some(s=>s[2])?'・WC＝ワイルドカード':''}`;
+  $('#semis').innerHTML=[['決勝進出',g.f,'f'],['敗者復活戦の上位',g.r,''],[y.y===2026?'準決勝敗退（敗者復活戦は12/20）':'準決勝敗退',g.o,'']].filter(x=>x[1].length).map(([h,a,c])=>`<div><h3>${h}（${a.length}）</h3><div class="chips">${a.map(i=>chip(i,c)).join('')}</div></div>`).join('');
+  $('#judges').textContent=y.j.length?y.j.join('、'):'未収録';
+  $('#judges').insertAdjacentHTML('beforeend',y.note?`<div class="note">${esc(y.note)}</div>`:'');
+}
+
+function hitList(q){
+  const k=q.trim();if(!k)return [];
+  return names.filter(n=>n.toLowerCase().includes(k.toLowerCase())).sort((a,b)=>Object.keys(C[b].fin).length-Object.keys(C[a].fin).length||a.localeCompare(b,'ja')).slice(0,30);
+}
+function renderCombo(){
+  save();
+  const q=$('#q').value;
+  const hs=hitList(q);
+  $('#hits').innerHTML=q.trim()?(hs.length?hs.map(n=>`<button class="chip${C[n]&&Object.keys(C[n].fin).length?' f':''}" data-c="${esc(n)}">${esc(n)}</button>`).join(''):'<div class="empty">該当するコンビがありません</div>'):'';
+  if(!combo||!C[combo]){$('#prof').innerHTML='<div class="empty">コンビ名を入力するか、大会ページで名前をタップしてください。</div>';return}
+  const c=C[combo],fy=Object.keys(c.fin).map(Number),sy=Object.keys(c.semi).map(Number);
+  const ranks=fy.map(y=>c.fin[y].rank).filter(Boolean);
+  const best=ranks.length?Math.min(...ranks):null;
+  const wins=ranks.filter(r=>r===1).length;
+  const all=Y.map(y=>y.y);
+  const cell=y=>{const f=c.fin[y],s=c.semi[y];
+    if(f){const cls=f.rank===1?'c':f.rev?'r':'f';return `<button class="yr ${cls}" data-y="${y}" aria-label="${y}年 決勝${f.rank?f.rank+'位':''}"><b>${f.rank?f.rank+'位':'決勝'}</b>${y}</button>`}
+    if(s)return `<button class="yr s" data-y="${y}" aria-label="${y}年 準決勝"><b>準決</b>${y}</button>`;
+    return `<div class="yr"><b>·</b>${y}</div>`};
+  const rows=fy.sort((a,b)=>a-b).map(y=>{const f=c.fin[y];return `<div class="row p${f.fr||''}"><div class="rk">${f.rank??'—'}</div><div><div class="nm"><button class="lnk" data-y="${y}">${y}年 第${byYear[y].e}回</button> ${f.rev?'<span class="tag rv">敗者復活</span>':''} ${f.rank===1?'<span class="tag g">優勝</span>':''}</div><div class="meta">${[f.score!=null?`1st ${f.score}点（${f.fr}位）`:'1st 未定',f.votes!=null?`最終決戦${f.votes}票`:'',f.order?`出番${f.order}`:''].filter(Boolean).join('<span>·</span>')}</div></div><div class="sc">${f.score??''}</div></div>`}).join('');
+  const semiOnly=sy.filter(y=>!c.fin[y]).sort((a,b)=>a-b);
+  $('#prof').innerHTML=`<h2 class="name">${esc(combo)}</h2>
+  <div class="pstats">${[['準決勝進出',sy.length+'回'],['決勝進出',fy.length+'回'],['優勝',wins+'回'],['最高順位',best?best+'位':'—']].map(([l,v])=>`<div class="stat"><small>${l}</small><b>${v}</b></div>`).join('')}</div>
+  <div class="blk"><h2>年ごとの到達ラウンド</h2><div class="tl">${all.map(cell).join('')}</div>
+  <div class="legend"><span><i style="background:var(--gold)"></i>優勝</span><span><i style="background:var(--gold2)"></i>決勝</span><span><i style="background:var(--red)"></i>敗者復活で決勝</span><span><i style="background:#2a1513;border:1px solid var(--line)"></i>準決勝</span></div></div>
+  ${rows?`<div class="blk"><h2>決勝の成績</h2><div class="fr">${rows}</div></div>`:''}
+  ${semiOnly.length?`<div class="blk"><h2>準決勝止まりの年</h2><div class="fr">${semiOnly.map(y=>`<div class="row"><div class="rk" style="font-size:15px">${y}</div><div class="nm" style="font-weight:400">${esc(c.semi[y])}</div><div></div></div>`).join('')}</div></div>`:''}`;
+}
+
+function renderHist(){
+  $('#kings').innerHTML=Y.map(y=>{const w=y.fin.find(f=>f.rank===1);return `<div class="king"><span class="y">${y.y}</span><span>${w?cl(w.name):'<span style="color:var(--dim)">12/20決勝</span>'}${w&&w.rev?' <span class="tag rv">敗者復活</span>':''}</span><span class="s">${w?`${w.score}点・${w.votes??'—'}票`:''}</span></div>`}).join('');
+  const rank=(key,id,gold)=>{const arr=names.map(n=>[n,Object.keys(C[n][key]).length]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'ja')).slice(0,15),m=arr[0][1];
+    $(id).innerHTML=arr.map(([n,v])=>`<div class="rank"><div>${cl(n)}</div><div class="bar"><i class="${gold?'g':''}" style="width:${v/m*100}%"></i></div><div class="n">${v}</div></div>`).join('')};
+  rank('fin','#mostF',true);rank('semi','#mostS',false);
+}
+
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-c]');if(c){combo=c.dataset.c;if(location.hash==='#combo')renderCombo();else go('combo');scrollTo({top:0});return}
+  const y=e.target.closest('[data-y]');if(y){cur=+y.dataset.y;go('y'+cur);return}
+});
+$('#t-year').onclick=()=>go('y'+cur);
+$('#t-combo').onclick=()=>go('combo');
+$('#t-hist').onclick=()=>go('history');
+$('#q').addEventListener('input',renderCombo);
+addEventListener('hashchange',route);
+renderHist();
+route();
+}
+</script>
+</body>
+</html>

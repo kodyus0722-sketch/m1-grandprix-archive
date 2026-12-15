@@ -1,0 +1,7344 @@
+[
+ {
+  "year": 2001,
+  "edition": 1,
+  "date": null,
+  "entries": null,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "中川家",
+    "office": "",
+    "formed": null,
+    "score": 829,
+    "fr_rank": 1,
+    "final_votes": 6,
+    "rank": 1,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ハリガネロック",
+    "office": "",
+    "formed": null,
+    "score": 809,
+    "fr_rank": 2,
+    "final_votes": 1,
+    "rank": 2,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "アメリカザリガニ",
+    "office": "",
+    "formed": null,
+    "score": 796,
+    "fr_rank": 3,
+    "final_votes": null,
+    "rank": 3,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ますだおかだ",
+    "office": "",
+    "formed": null,
+    "score": 770,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "麒麟",
+    "office": "",
+    "formed": null,
+    "score": 741,
+    "fr_rank": 5,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "フットボールアワー",
+    "office": "",
+    "formed": null,
+    "score": 726,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "キングコング",
+    "office": "",
+    "formed": null,
+    "score": 707,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "チュートリアル",
+    "office": "",
+    "formed": null,
+    "score": 637,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "DonDokoDon",
+    "office": "",
+    "formed": null,
+    "score": 614,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "おぎやはぎ",
+    "office": "",
+    "formed": null,
+    "score": 540,
+    "fr_rank": 10,
+    "final_votes": null,
+    "rank": 10,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "飛石連休",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カリカ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "おぎやはぎ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "アップダウン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "イザベルとベネ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アンタッチャブル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイノジ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "DonDokoDon",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "COWCOW",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "号泣",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タカアンドトシ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ペナルティ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "2丁拳銃",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "中川家",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ニブンノゴ!",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レギュラー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "フットボールアワー",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "りあるキッズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "麒麟",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "石田・花子",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "青空",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "博多華丸・大吉",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チュートリアル",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ロザン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ランディーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キングコング",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "サバンナ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "$10",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ますだおかだ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ビッキーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "シャンプーハット",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アメリカザリガニ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ブラックマヨネーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハリガネロック",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ルート33",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": "第1回は審査方式が他年度と異なる（出典の得票をそのまま記載）"
+ },
+ {
+  "year": 2002,
+  "edition": 2,
+  "date": null,
+  "entries": null,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "ますだおかだ",
+    "office": "",
+    "formed": null,
+    "score": 612,
+    "fr_rank": 2,
+    "final_votes": 5,
+    "rank": 1,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "フットボールアワー",
+    "office": "",
+    "formed": null,
+    "score": 621,
+    "fr_rank": 1,
+    "final_votes": 2,
+    "rank": 2,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "笑い飯",
+    "office": "",
+    "formed": null,
+    "score": 567,
+    "fr_rank": 3,
+    "final_votes": 0,
+    "rank": 3,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "おぎやはぎ",
+    "office": "",
+    "formed": null,
+    "score": 561,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ハリガネロック",
+    "office": "",
+    "formed": null,
+    "score": 545,
+    "fr_rank": 5,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "テツandトモ",
+    "office": "",
+    "formed": null,
+    "score": 539,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "スピードワゴン",
+    "office": "",
+    "formed": null,
+    "score": 535,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": true
+   },
+   {
+    "order": null,
+    "name": "ダイノジ",
+    "office": "",
+    "formed": null,
+    "score": 534,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "アメリカザリガニ",
+    "office": "",
+    "formed": null,
+    "score": 525,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "18KIN",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "2丁拳銃",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "Bコース",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アップダウン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "インパルス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "Over Drive",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "おぎやはぎ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "おはよう。",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カリカ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キャン×キャン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キングオブコメディ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "サカイスト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "三拍子",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "品川庄司",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジパング上陸作戦",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スピードワゴン",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "線香花火",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイノジ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "タカアンドトシ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チャイルドマシーン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ツインズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "テツandトモ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "トータルテンボス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "飛石連休",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハリガネロック",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ブラザース",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ますだおかだ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ライセンス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ルート33",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アジアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アメリカザリガニ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "COWCOW",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "花鳥風月",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "麒麟",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キングコング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "シャンプーハット",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "シュガーライフ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "少年ギャング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ストリーク",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "せんたくばさみ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "千鳥",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チュートリアル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天津",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "$10",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "NON STYLE",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ババリア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ビッキーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "フットボールアワー",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ブラックマヨネーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ヘッドライト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ママレンジ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ランディーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "りあるキッズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レギュラー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ロザン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "笑い飯",
+    "wildcard": false,
+    "result": "決勝進出"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2003,
+  "edition": 3,
+  "date": null,
+  "entries": null,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "フットボールアワー",
+    "office": "",
+    "formed": null,
+    "score": 663,
+    "fr_rank": 1,
+    "final_votes": 4,
+    "rank": 1,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "笑い飯",
+    "office": "",
+    "formed": null,
+    "score": 656,
+    "fr_rank": 2,
+    "final_votes": 3,
+    "rank": 2,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "アンタッチャブル",
+    "office": "",
+    "formed": null,
+    "score": 616,
+    "fr_rank": 3,
+    "final_votes": 0,
+    "rank": 3,
+    "revival": true
+   },
+   {
+    "order": null,
+    "name": "2丁拳銃",
+    "office": "",
+    "formed": null,
+    "score": 608,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "りあるキッズ",
+    "office": "",
+    "formed": null,
+    "score": 601,
+    "fr_rank": 5,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "スピードワゴン",
+    "office": "",
+    "formed": null,
+    "score": 572,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "アメリカザリガニ",
+    "office": "",
+    "formed": null,
+    "score": 564,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "麒麟",
+    "office": "",
+    "formed": null,
+    "score": 554,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "千鳥",
+    "office": "",
+    "formed": null,
+    "score": 552,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "オオカミ少年",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ミルククラウン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "パンクブーブー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "うがじん",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "デカメロン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "POISON GIRL BAND",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "磁石",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アップダウン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "2丁拳銃",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "$10",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "流れ星",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "U字工事",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アンタッチャブル",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "号泣",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オジンオズボーン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タイムマシーン3号",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "クワバタオハラ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キャン×キャン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キングオブコメディ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "サカイスト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジパング上陸作戦",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "18KIN",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "COWCOW",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スピードワゴン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ダイノジ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タカアンドトシ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チャイルドマシーン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アメリカザリガニ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "トータルテンボス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "飛石連休",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハリガネロック",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "おぎやはぎ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ライセンス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ルート33",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "四次元ナイフ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "イー☆リャン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ・プラン9",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天津",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ヘッドライト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ストリーク",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レイカーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "安田大サーカス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "シンパシー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "プー&ムー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "どりあんず",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "村本本田",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "南海キャンディーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "トライアングル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "サバンナ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "おしどり",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チョップリン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ユキコミキ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "なすなかにし",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "麒麟",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "キングコング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "シャンプーハット",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "インパルス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "せんたくばさみ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "千鳥",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "チュートリアル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ビッキーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "フットボールアワー",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ブラックマヨネーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ランディーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "りあるキッズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "レギュラー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ロザン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "笑い飯",
+    "wildcard": false,
+    "result": "決勝進出"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2004,
+  "edition": 4,
+  "date": null,
+  "entries": null,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "アンタッチャブル",
+    "office": "",
+    "formed": null,
+    "score": 673,
+    "fr_rank": 1,
+    "final_votes": 6,
+    "rank": 1,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "南海キャンディーズ",
+    "office": "",
+    "formed": null,
+    "score": 639,
+    "fr_rank": 2,
+    "final_votes": 1,
+    "rank": 2,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "麒麟",
+    "office": "",
+    "formed": null,
+    "score": 634,
+    "fr_rank": 3,
+    "final_votes": 0,
+    "rank": 3,
+    "revival": true
+   },
+   {
+    "order": null,
+    "name": "タカアンドトシ",
+    "office": "",
+    "formed": null,
+    "score": 615,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "笑い飯",
+    "office": "",
+    "formed": null,
+    "score": 615,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "POISON GIRL BAND",
+    "office": "",
+    "formed": null,
+    "score": 603,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "トータルテンボス",
+    "office": "",
+    "formed": null,
+    "score": 587,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "東京ダイナマイト",
+    "office": "",
+    "formed": null,
+    "score": 583,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "千鳥",
+    "office": "",
+    "formed": null,
+    "score": 582,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "青空",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アジアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アンタッチャブル",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "イー☆リャン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "イシバシハザマ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "エージェント",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "Over Drive",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "大脇里村ゼミナール",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "麒麟",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "ザ・プラン9",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "サバンナ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "シャンプーハット",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スーパーZ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ストリーク",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スマイル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "千鳥",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "天津",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "$10",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "なすなかにし",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "南海キャンディーズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "はだか電球",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ビッキーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ブラックマヨネーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "マラドーナ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "安田大サーカス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ランディーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "りあるキッズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レギュラー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ロザン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "笑い飯",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "オオカミ少年",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オリエンタルラジオ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カナリア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カリカ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キャン×キャン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キングコング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "クワバタオハラ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "さくらんぼブービー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザブングル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "磁石",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "品川庄司",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジパング上陸作戦",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジャリズム",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "18KIN",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スピードワゴン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイノジ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タイムマシーン3号",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タカアンドトシ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "チュートリアル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ツインズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "東京ダイナマイト",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "トータルテンボス",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "飛石連休",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "バッドボーイズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハリセンボン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "パンクブーブー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ピース",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "プー&ムー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "POISON GIRL BAND",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "U字工事",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ライセンス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ルート33",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レアレア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レム色",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2005,
+  "edition": 5,
+  "date": null,
+  "entries": null,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "ブラックマヨネーズ",
+    "office": "",
+    "formed": null,
+    "score": 659,
+    "fr_rank": 1,
+    "final_votes": 4,
+    "rank": 1,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "笑い飯",
+    "office": "",
+    "formed": null,
+    "score": 633,
+    "fr_rank": 3,
+    "final_votes": 3,
+    "rank": 2,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "麒麟",
+    "office": "",
+    "formed": null,
+    "score": 646,
+    "fr_rank": 2,
+    "final_votes": 0,
+    "rank": 3,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "品川庄司",
+    "office": "",
+    "formed": null,
+    "score": 626,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "チュートリアル",
+    "office": "",
+    "formed": null,
+    "score": 622,
+    "fr_rank": 5,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "千鳥",
+    "office": "",
+    "formed": null,
+    "score": 607,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": true
+   },
+   {
+    "order": null,
+    "name": "タイムマシーン3号",
+    "office": "",
+    "formed": null,
+    "score": 571,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "アジアン",
+    "office": "",
+    "formed": null,
+    "score": 564,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "南海キャンディーズ",
+    "office": "",
+    "formed": null,
+    "score": 552,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "アップダウン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "庵",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オリエンタルラジオ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カナリア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ガブ&ぴーち",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キャン×キャン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "麒麟",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "コア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "号泣",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "5番6番",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ・たっち",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ・パンチ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザブングル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "さんだあず",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "サンドウィッチマン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "三拍子",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "磁石",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "品川庄司",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ジャリズム",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タイムマシーン3号",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "チーモンチョーチュウ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チュートリアル",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "東京ダイナマイト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "トータルテンボス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "飛石連休",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "流れ星",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "南海キャンディーズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "鼻エンジン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハリガネロック",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "POISON GIRL BAND",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "U字工事",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ライセンス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レイザーラモン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レム色",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "我が家",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "青空",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アジアン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "イシバシハザマ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オジンオズボーン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "学天即",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "鎌鼬",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ・プラン9",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジパング上陸作戦",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スーパーZ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ストリーク",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ゼミナールキッチン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "千鳥",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "天竺鼠",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天津",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "なすなかにし",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "にのうらご",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "NON STYLE",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "バルチック艦隊",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ビッキーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ブラックマヨネーズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ヘッドライト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ベリー・ベリー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "変ホ長調",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "マラドーナ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "安田大サーカス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ランディーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "りあるキッズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レギュラー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ロザン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "笑い飯",
+    "wildcard": false,
+    "result": "決勝進出"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2006,
+  "edition": 6,
+  "date": null,
+  "entries": null,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "チュートリアル",
+    "office": "",
+    "formed": null,
+    "score": 664,
+    "fr_rank": 1,
+    "final_votes": 7,
+    "rank": 1,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "フットボールアワー",
+    "office": "",
+    "formed": null,
+    "score": 640,
+    "fr_rank": 2,
+    "final_votes": 0,
+    "rank": 2,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "麒麟",
+    "office": "",
+    "formed": null,
+    "score": 627,
+    "fr_rank": 3,
+    "final_votes": 0,
+    "rank": 3,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "笑い飯",
+    "office": "",
+    "formed": null,
+    "score": 626,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "トータルテンボス",
+    "office": "",
+    "formed": null,
+    "score": 613,
+    "fr_rank": 5,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ライセンス",
+    "office": "",
+    "formed": null,
+    "score": 609,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": true
+   },
+   {
+    "order": null,
+    "name": "ザ・プラン9",
+    "office": "",
+    "formed": null,
+    "score": 597,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "変ホ長調",
+    "office": "",
+    "formed": null,
+    "score": 576,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "POISON GIRL BAND",
+    "office": "",
+    "formed": null,
+    "score": 570,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "えんにち",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カナリア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カリカ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キャン×キャン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ・パンチ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザブングル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "サンドウィッチマン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "三拍子",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "磁石",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジパング上陸作戦",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジャリズム",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タイムマシーン3号",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チーモンチョーチュウ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チュートリアル",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "超新塾",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "東京ダイナマイト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "トータルテンボス",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "流れ星",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "バッドボーイズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハマカーン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "パンクブーブー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "髭男爵",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "フットボールアワー",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "平成ノブシコブシ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "POISON GIRL BAND",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "BODY",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ポテト少年団",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "U字工事",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ライセンス",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "ルサンチマン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "レアレア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "我が家",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アジアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "鎌鼬",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カルパチーノ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ギャロップ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "麒麟",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "銀シャリ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ・プラン9",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ジャルジャル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ストレートタイム",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スマイル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "千鳥",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "デニッシュ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天竺鼠",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天津",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "なすなかにし",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "難波横山",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "日刊ナンセンス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "にのうらご",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "NON STYLE",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ビッキーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "藤崎マーケット",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "プラス・マイナス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ヘッドライト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "変ホ長調",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ボルトボルズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "マラドーナ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "りあるキッズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ロザン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "笑い飯",
+    "wildcard": false,
+    "result": "決勝進出"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2007,
+  "edition": 7,
+  "date": null,
+  "entries": null,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "サンドウィッチマン",
+    "office": "",
+    "formed": null,
+    "score": 651,
+    "fr_rank": 1,
+    "final_votes": 4,
+    "rank": 1,
+    "revival": true
+   },
+   {
+    "order": null,
+    "name": "トータルテンボス",
+    "office": "",
+    "formed": null,
+    "score": 646,
+    "fr_rank": 3,
+    "final_votes": 2,
+    "rank": 2,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "キングコング",
+    "office": "",
+    "formed": null,
+    "score": 650,
+    "fr_rank": 2,
+    "final_votes": 1,
+    "rank": 3,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ハリセンボン",
+    "office": "",
+    "formed": null,
+    "score": 608,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "笑い飯",
+    "office": "",
+    "formed": null,
+    "score": 604,
+    "fr_rank": 5,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ザブングル",
+    "office": "",
+    "formed": null,
+    "score": 597,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ダイアン",
+    "office": "",
+    "formed": null,
+    "score": 593,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "千鳥",
+    "office": "",
+    "formed": null,
+    "score": 580,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "POISON GIRL BAND",
+    "office": "",
+    "formed": null,
+    "score": 577,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "アームストロング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "えんにち",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オードリー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オリエンタルラジオ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カナリア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キャン×キャン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ☆健康ボーイズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ・パンチ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザブングル",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "サンドウィッチマン",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "三拍子",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "磁石",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジパング上陸作戦",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スピードワゴン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タイムマシーン3号",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チーモンチョーチュウ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "超新塾",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "東京ダイナマイト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "トータルテンボス",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ナイツ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "流れ星",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハイキングウォーキング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハリセンボン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "パンクブーブー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ピース",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "髭男爵",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ブレーメン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "平成ノブシコブシ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "POISON GIRL BAND",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "BODY",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "マシンガンズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "U字工事",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ラフ・コントロール",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "我が家",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "アジアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "大脇里村ゼミナール",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "勝山梶",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "鎌鼬",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ギャロップ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "麒麟",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キングコング",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "高校デビュー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ・プラン9",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "座長座長",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "GAG少年楽団",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジャルジャル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "志ん茶",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "span!",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スマイル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ゼミナールキッチン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ソラシド",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイアン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "千鳥",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "天竺鼠",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天津",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "なすなかにし",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "NON STYLE",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "はだか電球",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハム",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ヒカリゴケ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "藤崎マーケット",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "プラス・マイナス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ヘッドライト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "まえだまえだ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "モンスターエンジン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "笑い飯",
+    "wildcard": false,
+    "result": "決勝進出"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2008,
+  "edition": 8,
+  "date": null,
+  "entries": null,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "NON STYLE",
+    "office": "",
+    "formed": null,
+    "score": 644,
+    "fr_rank": 2,
+    "final_votes": 5,
+    "rank": 1,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "オードリー",
+    "office": "",
+    "formed": null,
+    "score": 649,
+    "fr_rank": 1,
+    "final_votes": 2,
+    "rank": 2,
+    "revival": true
+   },
+   {
+    "order": null,
+    "name": "ナイツ",
+    "office": "",
+    "formed": null,
+    "score": 640,
+    "fr_rank": 3,
+    "final_votes": 0,
+    "rank": 3,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "笑い飯",
+    "office": "",
+    "formed": null,
+    "score": 637,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "U字工事",
+    "office": "",
+    "formed": null,
+    "score": 623,
+    "fr_rank": 5,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ダイアン",
+    "office": "",
+    "formed": null,
+    "score": 619,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "モンスターエンジン",
+    "office": "",
+    "formed": null,
+    "score": 614,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "キングコング",
+    "office": "",
+    "formed": null,
+    "score": 612,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ザ・パンチ",
+    "office": "",
+    "formed": null,
+    "score": 591,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "アジアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "鎌鼬",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ギャロップ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "麒麟",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "銀シャリ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジャルジャル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スーパーマラドーナ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スペースゴリラ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スマイル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ソーセージ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ソラシド",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイアン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ダブルネーム",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "千鳥",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天竺鼠",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天津",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "パプア。",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ぷくぷく隊",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "藤崎マーケット",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "プラス・マイナス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ヘッドライト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ベリー・ベリー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ミサイルマン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "モンスターエンジン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "笑い飯",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "囲碁将棋",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "イシバシハザマ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "エルシャラカーニ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オードリー",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "オリエンタルラジオ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カナリア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キングコング",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "クロンモロン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ケツカッチン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ザ・パンチ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "磁石",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジパング上陸作戦",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スピードワゴン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タイムマシーン3号",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "Wエンジン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チーモンチョーチュウ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "東京ダイナマイト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ナイツ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "流れ星",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "南海キャンディーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "NON STYLE",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ノンスモーキン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハイキングウォーキング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハマカーン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハライチ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハリセンボン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "パンクブーブー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ピース",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "髭男爵",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "響",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "風藤松原",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ブレーメン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "POISON GIRL BAND",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "マシンガンズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "マヂカルラブリー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ものいい",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "U字工事",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ゆったり感",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ラフ・コントロール",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "我が家",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2009,
+  "edition": 9,
+  "date": "2009-12-20",
+  "entries": 4629,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "パンクブーブー",
+    "office": "",
+    "formed": null,
+    "score": 651,
+    "fr_rank": 2,
+    "final_votes": 7,
+    "rank": 1,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "笑い飯",
+    "office": "",
+    "formed": null,
+    "score": 668,
+    "fr_rank": 1,
+    "final_votes": 0,
+    "rank": 2,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "NON STYLE",
+    "office": "",
+    "formed": null,
+    "score": 641,
+    "fr_rank": 3,
+    "final_votes": 0,
+    "rank": 3,
+    "revival": true
+   },
+   {
+    "order": null,
+    "name": "ナイツ",
+    "office": "",
+    "formed": null,
+    "score": 634,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ハライチ",
+    "office": "",
+    "formed": null,
+    "score": 628,
+    "fr_rank": 5,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "東京ダイナマイト",
+    "office": "",
+    "formed": null,
+    "score": 614,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "モンスターエンジン",
+    "office": "",
+    "formed": null,
+    "score": 610,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "南海キャンディーズ",
+    "office": "",
+    "formed": null,
+    "score": 607,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ハリセンボン",
+    "office": "",
+    "formed": null,
+    "score": 595,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "アジアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "いけばな教室",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ガスマスクガール",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "かまいたち",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ギャロップ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "銀シャリ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "コマンダンテ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "さらば青春の光",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジャルジャル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "志ん茶",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スーパーマラドーナ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スマイル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ソーセージ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ソラシド",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "千鳥",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天竺鼠",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "なりきんショージ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "藤崎マーケット",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "プラス・マイナス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "プリマ旦那",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ヘッドライト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ミサイルマン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "見取り図",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "モンスターエンジン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "レモンティー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "和牛",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "笑い飯",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "アームストロング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "朝倉小松崎",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "囲碁将棋",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "井下好井",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "鬼ケ島",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オリエンタルラジオ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カナリア",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "キングコング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "三拍子",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "磁石",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジャングルポケット",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "上々軍団",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スリムクラブ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "タイムマシーン3号",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "Wエンジン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダブルネーム",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チーモンチョーチュウ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チャド・マレーン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "天狗",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "東京ダイナマイト",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "トレンディエンジェル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ナイツ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "流れ星",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "南海キャンディーズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "NON STYLE",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "ハイキングウォーキング",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハマカーン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ハライチ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ハリセンボン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "パンクブーブー",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "風藤松原",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "POISON GIRL BAND",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ポテト少年団",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "メメ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "U字工事",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ゆったり感",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ラフ・コントロール",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ロシアンモンキー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "我が家",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2010,
+  "edition": 10,
+  "date": null,
+  "entries": null,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "笑い飯",
+    "office": "",
+    "formed": null,
+    "score": 668,
+    "fr_rank": 1,
+    "final_votes": 4,
+    "rank": 1,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "スリムクラブ",
+    "office": "",
+    "formed": null,
+    "score": 644,
+    "fr_rank": 3,
+    "final_votes": 3,
+    "rank": 2,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "パンクブーブー",
+    "office": "",
+    "formed": null,
+    "score": 668,
+    "fr_rank": 1,
+    "final_votes": 0,
+    "rank": 3,
+    "revival": true
+   },
+   {
+    "order": null,
+    "name": "ピース",
+    "office": "",
+    "formed": null,
+    "score": 629,
+    "fr_rank": 4,
+    "final_votes": null,
+    "rank": 4,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "銀シャリ",
+    "office": "",
+    "formed": null,
+    "score": 627,
+    "fr_rank": 5,
+    "final_votes": null,
+    "rank": 5,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ナイツ",
+    "office": "",
+    "formed": null,
+    "score": 626,
+    "fr_rank": 6,
+    "final_votes": null,
+    "rank": 6,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ハライチ",
+    "office": "",
+    "formed": null,
+    "score": 620,
+    "fr_rank": 7,
+    "final_votes": null,
+    "rank": 7,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ジャルジャル",
+    "office": "",
+    "formed": null,
+    "score": 606,
+    "fr_rank": 8,
+    "final_votes": null,
+    "rank": 8,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "カナリア",
+    "office": "",
+    "formed": null,
+    "score": 592,
+    "fr_rank": 9,
+    "final_votes": null,
+    "rank": 9,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "アーリアン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "囲碁将棋",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ウーマンラッシュアワー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カナリア",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "銀シャリ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "磁石",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ジャルジャル",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "笑撃戦隊",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スリムクラブ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "タイムマシーン3号",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "チーモンチョーチュウ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "千鳥",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "東京ダイナマイト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ナイツ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ハライチ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "パンクブーブー",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "ピース",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "プリマ旦那",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "POISON GIRL BAND",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "マヂカルラブリー",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "モンスターエンジン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ゆったり感",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "我が家",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "笑い飯",
+    "wildcard": false,
+    "result": "決勝進出"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2015,
+  "edition": 11,
+  "date": "2015-12-06",
+  "entries": 3472,
+  "judges": "礼二, 増田英彦, 岩尾望, 吉田敬, 徳井義実, 富澤たけし, 石田明, 佐藤哲夫, 哲夫",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "メイプル超合金",
+    "office": "サンミュージック",
+    "formed": 2012,
+    "score": 796,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": false,
+    "rank": 7
+   },
+   {
+    "order": 2,
+    "name": "馬鹿よ貴方は",
+    "office": "オフィス北野",
+    "formed": 2008,
+    "score": 791,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   },
+   {
+    "order": 3,
+    "name": "スーパーマラドーナ",
+    "office": "吉本",
+    "formed": 2003,
+    "score": 813,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 4,
+    "name": "和牛",
+    "office": "吉本",
+    "formed": 2006,
+    "score": 806,
+    "fr_rank": 6,
+    "final_votes": null,
+    "revival": false,
+    "rank": 6
+   },
+   {
+    "order": 5,
+    "name": "ジャルジャル",
+    "office": "吉本",
+    "formed": 2003,
+    "score": 834,
+    "fr_rank": 1,
+    "final_votes": 1,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 6,
+    "name": "銀シャリ",
+    "office": "吉本",
+    "formed": 2005,
+    "score": 818,
+    "fr_rank": 3,
+    "final_votes": 2,
+    "revival": false,
+    "rank": 2
+   },
+   {
+    "order": 7,
+    "name": "ハライチ",
+    "office": "ワタナベ",
+    "formed": 2006,
+    "score": 788,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": false,
+    "rank": 9
+   },
+   {
+    "order": 8,
+    "name": "タイムマシーン3号",
+    "office": "太田プロ",
+    "formed": 2000,
+    "score": 816,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": false,
+    "rank": 4
+   },
+   {
+    "order": 9,
+    "name": "トレンディエンジェル",
+    "office": "吉本",
+    "formed": 2005,
+    "score": 825,
+    "fr_rank": 2,
+    "final_votes": 6,
+    "revival": true,
+    "rank": 1
+   }
+  ],
+  "semis": [
+   {
+    "name": "ニッポンの社長",
+    "wildcard": true,
+    "result": "準決勝敗退（敗者復活戦20位）",
+    "revival_rank": 20
+   },
+   {
+    "name": "ダイタク",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦16位）",
+    "revival_rank": 16
+   },
+   {
+    "name": "アインシュタイン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦19位）",
+    "revival_rank": 19
+   },
+   {
+    "name": "相席スタート",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦13位）",
+    "revival_rank": 13
+   },
+   {
+    "name": "タイムマシーン3号",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "囲碁将棋",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦18位）",
+    "revival_rank": 18
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦2位）",
+    "revival_rank": 2
+   },
+   {
+    "name": "笑撃戦隊",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦9位）",
+    "revival_rank": 9
+   },
+   {
+    "name": "セルライトスパ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦17位）",
+    "revival_rank": 17
+   },
+   {
+    "name": "銀シャリ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ハライチ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "メイプル超合金",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "POISON GIRL BAND",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦14位）",
+    "revival_rank": 14
+   },
+   {
+    "name": "モンスターエンジン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦12位）",
+    "revival_rank": 12
+   },
+   {
+    "name": "和牛",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "さらば青春の光",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦7位）",
+    "revival_rank": 7
+   },
+   {
+    "name": "ジャルジャル",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "トレンディエンジェル",
+    "wildcard": false,
+    "result": "決勝（敗者復活）",
+    "revival_rank": 1
+   },
+   {
+    "name": "ダイアン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦8位）",
+    "revival_rank": 8
+   },
+   {
+    "name": "東京ダイナマイト",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦5位）",
+    "revival_rank": 5
+   },
+   {
+    "name": "かまいたち",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦15位）",
+    "revival_rank": 15
+   },
+   {
+    "name": "天竺鼠",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦10位）",
+    "revival_rank": 10
+   },
+   {
+    "name": "学天即",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦6位）",
+    "revival_rank": 6
+   },
+   {
+    "name": "チーモンチョーチュウ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦4位）",
+    "revival_rank": 4
+   },
+   {
+    "name": "尼神インター",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦11位）",
+    "revival_rank": 11
+   },
+   {
+    "name": "馬鹿よ貴方は",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "スーパーマラドーナ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ナイツ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦3位）",
+    "revival_rank": 3
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2016,
+  "edition": 12,
+  "date": "2016-12-04",
+  "entries": 3503,
+  "judges": "松本人志, オール巨人, 上沼恵美子, 礼二, 博多大吉",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "アキナ",
+    "office": "吉本",
+    "formed": 2012,
+    "score": 446,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 2,
+    "name": "カミナリ",
+    "office": "グレープカンパニー",
+    "formed": 2011,
+    "score": 441,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": false,
+    "rank": 7
+   },
+   {
+    "order": 3,
+    "name": "相席スタート",
+    "office": "吉本",
+    "formed": 2013,
+    "score": 436,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": false,
+    "rank": 9
+   },
+   {
+    "order": 4,
+    "name": "銀シャリ",
+    "office": "吉本",
+    "formed": 2005,
+    "score": 470,
+    "fr_rank": 1,
+    "final_votes": 3,
+    "revival": false,
+    "rank": 1
+   },
+   {
+    "order": 5,
+    "name": "スリムクラブ",
+    "office": "吉本",
+    "formed": 2005,
+    "score": 441,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": false,
+    "rank": 7
+   },
+   {
+    "order": 6,
+    "name": "ハライチ",
+    "office": "ワタナベ",
+    "formed": 2006,
+    "score": 446,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 7,
+    "name": "スーパーマラドーナ",
+    "office": "吉本",
+    "formed": 2003,
+    "score": 459,
+    "fr_rank": 3,
+    "final_votes": 1,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 8,
+    "name": "さらば青春の光",
+    "office": "ザ・森東",
+    "formed": 2008,
+    "score": 448,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": false,
+    "rank": 4
+   },
+   {
+    "order": 9,
+    "name": "和牛",
+    "office": "吉本",
+    "formed": 2006,
+    "score": 469,
+    "fr_rank": 2,
+    "final_votes": 1,
+    "revival": true,
+    "rank": 2
+   }
+  ],
+  "semis": [
+   {
+    "name": "霜降り明星",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦18位）",
+    "revival_rank": 18
+   },
+   {
+    "name": "錦鯉",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦15位）",
+    "revival_rank": 15
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦4位）",
+    "revival_rank": 4
+   },
+   {
+    "name": "マヂカルラブリー",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦11位）",
+    "revival_rank": 11
+   },
+   {
+    "name": "アインシュタイン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦14位）",
+    "revival_rank": 14
+   },
+   {
+    "name": "メイプル超合金",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦3位）",
+    "revival_rank": 3
+   },
+   {
+    "name": "アルコ&ピース",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "馬鹿よ貴方は",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ゆにばーす",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦17位）",
+    "revival_rank": 17
+   },
+   {
+    "name": "銀シャリ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "Aマッソ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦16位）",
+    "revival_rank": 16
+   },
+   {
+    "name": "スーパーマラドーナ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "カミナリ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "かまいたち",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦5位）",
+    "revival_rank": 5
+   },
+   {
+    "name": "大自然",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦13位）",
+    "revival_rank": 13
+   },
+   {
+    "name": "インディアンス",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦10位）",
+    "revival_rank": 10
+   },
+   {
+    "name": "さらば青春の光",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ハライチ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "和牛",
+    "wildcard": false,
+    "result": "決勝（敗者復活）",
+    "revival_rank": 1
+   },
+   {
+    "name": "東京ダイナマイト",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦8位）",
+    "revival_rank": 8
+   },
+   {
+    "name": "ジャルジャル",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦6位）",
+    "revival_rank": 6
+   },
+   {
+    "name": "三四郎",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦7位）",
+    "revival_rank": 7
+   },
+   {
+    "name": "ミキ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦2位）",
+    "revival_rank": 2
+   },
+   {
+    "name": "学天即",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦9位）",
+    "revival_rank": 9
+   },
+   {
+    "name": "相席スタート",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ニューヨーク",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦12位）",
+    "revival_rank": 12
+   },
+   {
+    "name": "アキナ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "スリムクラブ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "南海キャンディーズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2017,
+  "edition": 13,
+  "date": "2017-12-03",
+  "entries": 4094,
+  "judges": "オール巨人, 渡辺正行, 礼二, 春風亭小朝, 博多大吉, 松本人志, 上沼恵美子",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "ゆにばーす",
+    "office": "吉本",
+    "formed": 2013,
+    "score": 626,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   },
+   {
+    "order": 2,
+    "name": "カミナリ",
+    "office": "グレープカンパニー",
+    "formed": 2011,
+    "score": 618,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": false,
+    "rank": 9
+   },
+   {
+    "order": 3,
+    "name": "とろサーモン",
+    "office": "吉本",
+    "formed": 2002,
+    "score": 645,
+    "fr_rank": 3,
+    "final_votes": 4,
+    "revival": false,
+    "rank": 1
+   },
+   {
+    "order": 4,
+    "name": "スーパーマラドーナ",
+    "office": "吉本",
+    "formed": 2003,
+    "score": 640,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": true,
+    "rank": 4
+   },
+   {
+    "order": 5,
+    "name": "かまいたち",
+    "office": "吉本",
+    "formed": 2004,
+    "score": 640,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": false,
+    "rank": 4
+   },
+   {
+    "order": 6,
+    "name": "マヂカルラブリー",
+    "office": "吉本",
+    "formed": 2007,
+    "score": 607,
+    "fr_rank": 10,
+    "final_votes": null,
+    "revival": false,
+    "rank": 10
+   },
+   {
+    "order": 7,
+    "name": "さや香",
+    "office": "吉本",
+    "formed": 2014,
+    "score": 628,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": false,
+    "rank": 7
+   },
+   {
+    "order": 8,
+    "name": "ミキ",
+    "office": "吉本",
+    "formed": 2012,
+    "score": 650,
+    "fr_rank": 2,
+    "final_votes": 0,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 9,
+    "name": "和牛",
+    "office": "吉本",
+    "formed": 2006,
+    "score": 653,
+    "fr_rank": 1,
+    "final_votes": 3,
+    "revival": false,
+    "rank": 2
+   },
+   {
+    "order": 10,
+    "name": "ジャルジャル",
+    "office": "吉本",
+    "formed": 2003,
+    "score": 636,
+    "fr_rank": 6,
+    "final_votes": null,
+    "revival": false,
+    "rank": 6
+   }
+  ],
+  "semis": [
+   {
+    "name": "アキナ",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "からし蓮根",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦15位）",
+    "revival_rank": 15
+   },
+   {
+    "name": "東京ホテイソン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦18位）",
+    "revival_rank": 18
+   },
+   {
+    "name": "アイロンヘッド",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦17位）",
+    "revival_rank": 17
+   },
+   {
+    "name": "笑撃戦隊",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦10位）",
+    "revival_rank": 10
+   },
+   {
+    "name": "見取り図",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦14位）",
+    "revival_rank": 14
+   },
+   {
+    "name": "ゆにばーす",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ランジャタイ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦20位）",
+    "revival_rank": 20
+   },
+   {
+    "name": "セルライトスパ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦13位）",
+    "revival_rank": 13
+   },
+   {
+    "name": "とろサーモン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "マヂカルラブリー",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "天竺鼠",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦3位）",
+    "revival_rank": 3
+   },
+   {
+    "name": "カミナリ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "さらば青春の光",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦9位）",
+    "revival_rank": 9
+   },
+   {
+    "name": "Aマッソ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦19位）",
+    "revival_rank": 19
+   },
+   {
+    "name": "南海キャンディーズ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦6位）",
+    "revival_rank": 6
+   },
+   {
+    "name": "囲碁将棋",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦16位）",
+    "revival_rank": 16
+   },
+   {
+    "name": "相席スタート",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦7位）",
+    "revival_rank": 7
+   },
+   {
+    "name": "さや香",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ニューヨーク",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦8位）",
+    "revival_rank": 8
+   },
+   {
+    "name": "スーパーマラドーナ",
+    "wildcard": false,
+    "result": "決勝（敗者復活）",
+    "revival_rank": 1
+   },
+   {
+    "name": "ジャルジャル",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "三四郎",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦5位）",
+    "revival_rank": 5
+   },
+   {
+    "name": "アインシュタイン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦4位）",
+    "revival_rank": 4
+   },
+   {
+    "name": "霜降り明星",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦11位）",
+    "revival_rank": 11
+   },
+   {
+    "name": "ハライチ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦2位）",
+    "revival_rank": 2
+   },
+   {
+    "name": "ミキ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "かまいたち",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "和牛",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "大自然",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦12位）",
+    "revival_rank": 12
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2018,
+  "edition": 14,
+  "date": "2018-12-02",
+  "entries": 4640,
+  "judges": "オール巨人, 礼二, 松本人志, 上沼恵美子, 富澤たけし, 塙宣之, 立川志らく",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "見取り図",
+    "office": "吉本",
+    "formed": 2007,
+    "score": 606,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": false,
+    "rank": 9
+   },
+   {
+    "order": 2,
+    "name": "スーパーマラドーナ",
+    "office": "吉本",
+    "formed": 2003,
+    "score": 617,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": false,
+    "rank": 7
+   },
+   {
+    "order": 3,
+    "name": "かまいたち",
+    "office": "吉本",
+    "formed": 2004,
+    "score": 636,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 4,
+    "name": "ジャルジャル",
+    "office": "吉本",
+    "formed": 2003,
+    "score": 648,
+    "fr_rank": 3,
+    "final_votes": 0,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 5,
+    "name": "ギャロップ",
+    "office": "吉本",
+    "formed": 2003,
+    "score": 614,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   },
+   {
+    "order": 6,
+    "name": "ゆにばーす",
+    "office": "吉本",
+    "formed": 2013,
+    "score": 594,
+    "fr_rank": 10,
+    "final_votes": null,
+    "revival": false,
+    "rank": 10
+   },
+   {
+    "order": 7,
+    "name": "ミキ",
+    "office": "吉本",
+    "formed": 2012,
+    "score": 638,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": true,
+    "rank": 4
+   },
+   {
+    "order": 8,
+    "name": "トム・ブラウン",
+    "office": "ケイダッシュステージ",
+    "formed": 2009,
+    "score": 633,
+    "fr_rank": 6,
+    "final_votes": null,
+    "revival": false,
+    "rank": 6
+   },
+   {
+    "order": 9,
+    "name": "霜降り明星",
+    "office": "吉本",
+    "formed": 2013,
+    "score": 662,
+    "fr_rank": 1,
+    "final_votes": 4,
+    "revival": false,
+    "rank": 1
+   },
+   {
+    "order": 10,
+    "name": "和牛",
+    "office": "吉本",
+    "formed": 2006,
+    "score": 656,
+    "fr_rank": 2,
+    "final_votes": 3,
+    "revival": false,
+    "rank": 2
+   }
+  ],
+  "semis": [
+   {
+    "name": "和牛",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "スーパーマラドーナ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ジャルジャル",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "かまいたち",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ゆにばーす",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "霜降り明星",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "トム・ブラウン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ギャロップ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "見取り図",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "魔人無骨",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ミキ",
+    "wildcard": false,
+    "result": "決勝（敗者復活）",
+    "revival_rank": 1
+   },
+   {
+    "name": "プラス・マイナス",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦2位）",
+    "revival_rank": 2
+   },
+   {
+    "name": "インディアンス",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦3位）",
+    "revival_rank": 3
+   },
+   {
+    "name": "アキナ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦4位）",
+    "revival_rank": 4
+   },
+   {
+    "name": "たくろう",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦5位）",
+    "revival_rank": 5
+   },
+   {
+    "name": "三四郎",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦6位）",
+    "revival_rank": 6
+   },
+   {
+    "name": "さらば青春の光",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦7位）",
+    "revival_rank": 7
+   },
+   {
+    "name": "金属バット",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦8位）",
+    "revival_rank": 8
+   },
+   {
+    "name": "マヂカルラブリー",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦9位）",
+    "revival_rank": 9
+   },
+   {
+    "name": "東京ホテイソン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦10位）",
+    "revival_rank": 10
+   },
+   {
+    "name": "からし蓮根",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦11位）",
+    "revival_rank": 11
+   },
+   {
+    "name": "侍スライス",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦12位）",
+    "revival_rank": 12
+   },
+   {
+    "name": "ダンビラムーチョ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦13位）",
+    "revival_rank": 13
+   },
+   {
+    "name": "ウエストランド",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦14位）",
+    "revival_rank": 14
+   },
+   {
+    "name": "ニッポンの社長",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦15位）",
+    "revival_rank": 15
+   },
+   {
+    "name": "マユリカ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦16位）",
+    "revival_rank": 16
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2019,
+  "edition": 15,
+  "date": "2019-12-22",
+  "entries": 5040,
+  "judges": "オール巨人, 塙宣之, 立川志らく, 富澤たけし, 礼二, 松本人志, 上沼恵美子",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "ニューヨーク",
+    "office": "吉本",
+    "formed": 2010,
+    "score": 616,
+    "fr_rank": 10,
+    "final_votes": null,
+    "revival": false,
+    "rank": 10
+   },
+   {
+    "order": 2,
+    "name": "かまいたち",
+    "office": "吉本",
+    "formed": 2004,
+    "score": 660,
+    "fr_rank": 2,
+    "final_votes": 1,
+    "revival": false,
+    "rank": 2
+   },
+   {
+    "order": 3,
+    "name": "和牛",
+    "office": "吉本",
+    "formed": 2006,
+    "score": 652,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": true,
+    "rank": 4
+   },
+   {
+    "order": 4,
+    "name": "すゑひろがりず",
+    "office": "吉本",
+    "formed": 2011,
+    "score": 637,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   },
+   {
+    "order": 5,
+    "name": "からし蓮根",
+    "office": "吉本",
+    "formed": 2013,
+    "score": 639,
+    "fr_rank": 6,
+    "final_votes": null,
+    "revival": false,
+    "rank": 6
+   },
+   {
+    "order": 6,
+    "name": "見取り図",
+    "office": "吉本",
+    "formed": 2007,
+    "score": 649,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 7,
+    "name": "ミルクボーイ",
+    "office": "吉本",
+    "formed": 2007,
+    "score": 681,
+    "fr_rank": 1,
+    "final_votes": 6,
+    "revival": false,
+    "rank": 1
+   },
+   {
+    "order": 8,
+    "name": "オズワルド",
+    "office": "吉本",
+    "formed": 2014,
+    "score": 638,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": false,
+    "rank": 7
+   },
+   {
+    "order": 9,
+    "name": "インディアンス",
+    "office": "吉本",
+    "formed": 2010,
+    "score": 632,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": false,
+    "rank": 9
+   },
+   {
+    "order": 10,
+    "name": "ぺこぱ",
+    "office": "サンミュージック",
+    "formed": 2008,
+    "score": 654,
+    "fr_rank": 3,
+    "final_votes": 0,
+    "revival": false,
+    "rank": 3
+   }
+  ],
+  "semis": [
+   {
+    "name": "ミルクボーイ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "かまいたち",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "インディアンス",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ぺこぱ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "オズワルド",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "からし蓮根",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ニューヨーク",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "すゑひろがりず",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "見取り図",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "和牛",
+    "wildcard": false,
+    "result": "決勝（敗者復活）",
+    "revival_rank": 1
+   },
+   {
+    "name": "ミキ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦2位）",
+    "revival_rank": 2
+   },
+   {
+    "name": "四千頭身",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦3位）",
+    "revival_rank": 3
+   },
+   {
+    "name": "アインシュタイン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦4位）",
+    "revival_rank": 4
+   },
+   {
+    "name": "天竺鼠",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦5位）",
+    "revival_rank": 5
+   },
+   {
+    "name": "カミナリ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦6位）",
+    "revival_rank": 6
+   },
+   {
+    "name": "トム・ブラウン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦7位）",
+    "revival_rank": 7
+   },
+   {
+    "name": "くらげ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦8位）",
+    "revival_rank": 8
+   },
+   {
+    "name": "錦鯉",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦9位）",
+    "revival_rank": 9
+   },
+   {
+    "name": "東京ホテイソン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦10位）",
+    "revival_rank": 10
+   },
+   {
+    "name": "ラランド",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦11位）",
+    "revival_rank": 11
+   },
+   {
+    "name": "セルライトスパ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦12位）",
+    "revival_rank": 12
+   },
+   {
+    "name": "ダイタク",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦13位）",
+    "revival_rank": 13
+   },
+   {
+    "name": "マヂカルラブリー",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦14位）",
+    "revival_rank": 14
+   },
+   {
+    "name": "ロングコートダディ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦15位）",
+    "revival_rank": 15
+   },
+   {
+    "name": "囲碁将棋",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦16位）",
+    "revival_rank": 16
+   },
+   {
+    "name": "金属バット",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2020,
+  "edition": 16,
+  "date": "2020-12-20",
+  "entries": 5081,
+  "judges": "オール巨人, 富澤たけし, 塙宣之, 立川志らく, 礼二, 松本人志, 上沼恵美子",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "インディアンス",
+    "office": "吉本",
+    "formed": 2010,
+    "score": 625,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": true,
+    "rank": 7
+   },
+   {
+    "order": 2,
+    "name": "東京ホテイソン",
+    "office": "グレープカンパニー",
+    "formed": 2015,
+    "score": 617,
+    "fr_rank": 10,
+    "final_votes": null,
+    "revival": false,
+    "rank": 10
+   },
+   {
+    "order": 3,
+    "name": "ニューヨーク",
+    "office": "吉本",
+    "formed": 2010,
+    "score": 642,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 4,
+    "name": "見取り図",
+    "office": "吉本",
+    "formed": 2007,
+    "score": 648,
+    "fr_rank": 3,
+    "final_votes": 2,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 5,
+    "name": "おいでやすこが",
+    "office": "吉本",
+    "formed": 2019,
+    "score": 658,
+    "fr_rank": 1,
+    "final_votes": 2,
+    "revival": false,
+    "rank": 2
+   },
+   {
+    "order": 6,
+    "name": "マヂカルラブリー",
+    "office": "吉本",
+    "formed": 2007,
+    "score": 649,
+    "fr_rank": 2,
+    "final_votes": 3,
+    "revival": false,
+    "rank": 1
+   },
+   {
+    "order": 7,
+    "name": "オズワルド",
+    "office": "吉本",
+    "formed": 2014,
+    "score": 642,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 8,
+    "name": "アキナ",
+    "office": "吉本",
+    "formed": 2012,
+    "score": 622,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   },
+   {
+    "order": 9,
+    "name": "錦鯉",
+    "office": "SMA",
+    "formed": 2012,
+    "score": 643,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": false,
+    "rank": 4
+   },
+   {
+    "order": 10,
+    "name": "ウエストランド",
+    "office": "タイタン",
+    "formed": 2008,
+    "score": 622,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   }
+  ],
+  "semis": [
+   {
+    "name": "見取り図",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "おいでやすこが",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "マヂカルラブリー",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "錦鯉",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ニューヨーク",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "オズワルド",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "アキナ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ウエストランド",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "東京ホテイソン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "インディアンス",
+    "wildcard": false,
+    "result": "決勝（敗者復活）",
+    "revival_rank": 1
+   },
+   {
+    "name": "ゆにばーす",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦2位）",
+    "revival_rank": 2
+   },
+   {
+    "name": "ぺこぱ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦3位）",
+    "revival_rank": 3
+   },
+   {
+    "name": "学天即",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦4位）",
+    "revival_rank": 4
+   },
+   {
+    "name": "からし蓮根",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦5位）",
+    "revival_rank": 5
+   },
+   {
+    "name": "コウテイ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦6位）",
+    "revival_rank": 6
+   },
+   {
+    "name": "金属バット",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦7位）",
+    "revival_rank": 7
+   },
+   {
+    "name": "ダイタク",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦8位）",
+    "revival_rank": 8
+   },
+   {
+    "name": "ニッポンの社長",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦9位）",
+    "revival_rank": 9
+   },
+   {
+    "name": "ロングコートダディ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦10位）",
+    "revival_rank": 10
+   },
+   {
+    "name": "滝音",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦11位）",
+    "revival_rank": 11
+   },
+   {
+    "name": "タイムキーパー",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦12位）",
+    "revival_rank": 12
+   },
+   {
+    "name": "キュウ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦13位）",
+    "revival_rank": 13
+   },
+   {
+    "name": "カベポスター",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦14位）",
+    "revival_rank": 14
+   },
+   {
+    "name": "ランジャタイ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦15位）",
+    "revival_rank": 15
+   },
+   {
+    "name": "祇園",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ラランド",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2021,
+  "edition": 17,
+  "date": "2021-12-19",
+  "entries": 6017,
+  "judges": "オール巨人, 富澤たけし, 塙宣之, 立川志らく, 礼二, 松本人志, 上沼恵美子",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "モグライダー",
+    "office": "マセキ芸能社",
+    "formed": 2009,
+    "score": 637,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   },
+   {
+    "order": 2,
+    "name": "ランジャタイ",
+    "office": "グレープカンパニー",
+    "formed": 2007,
+    "score": 628,
+    "fr_rank": 10,
+    "final_votes": null,
+    "revival": false,
+    "rank": 10
+   },
+   {
+    "order": 3,
+    "name": "ゆにばーす",
+    "office": "吉本",
+    "formed": 2013,
+    "score": 638,
+    "fr_rank": 6,
+    "final_votes": null,
+    "revival": false,
+    "rank": 6
+   },
+   {
+    "order": 4,
+    "name": "ハライチ",
+    "office": "ワタナベ",
+    "formed": 2006,
+    "score": 636,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": true,
+    "rank": 9
+   },
+   {
+    "order": 5,
+    "name": "真空ジェシカ",
+    "office": "人力舎",
+    "formed": 2012,
+    "score": 638,
+    "fr_rank": 6,
+    "final_votes": null,
+    "revival": false,
+    "rank": 6
+   },
+   {
+    "order": 6,
+    "name": "オズワルド",
+    "office": "吉本",
+    "formed": 2014,
+    "score": 665,
+    "fr_rank": 1,
+    "final_votes": 1,
+    "revival": false,
+    "rank": 2
+   },
+   {
+    "order": 7,
+    "name": "ロングコートダディ",
+    "office": "吉本",
+    "formed": 2009,
+    "score": 649,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": false,
+    "rank": 4
+   },
+   {
+    "order": 8,
+    "name": "錦鯉",
+    "office": "SMA",
+    "formed": 2012,
+    "score": 655,
+    "fr_rank": 2,
+    "final_votes": 5,
+    "revival": false,
+    "rank": 1
+   },
+   {
+    "order": 9,
+    "name": "インディアンス",
+    "office": "吉本",
+    "formed": 2010,
+    "score": 655,
+    "fr_rank": 2,
+    "final_votes": 1,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 10,
+    "name": "もも",
+    "office": "吉本",
+    "formed": 2017,
+    "score": 645,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   }
+  ],
+  "semis": [
+   {
+    "name": "オズワルド",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "インディアンス",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "錦鯉",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ゆにばーす",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "もも",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "真空ジェシカ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ロングコートダディ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "モグライダー",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ランジャタイ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ハライチ",
+    "wildcard": false,
+    "result": "決勝（敗者復活）",
+    "revival_rank": 1
+   },
+   {
+    "name": "金属バット",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦2位）",
+    "revival_rank": 2
+   },
+   {
+    "name": "男性ブランコ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦3位）",
+    "revival_rank": 3
+   },
+   {
+    "name": "見取り図",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦4位）",
+    "revival_rank": 4
+   },
+   {
+    "name": "東京ホテイソン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦5位）",
+    "revival_rank": 5
+   },
+   {
+    "name": "マユリカ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦6位）",
+    "revival_rank": 6
+   },
+   {
+    "name": "アインシュタイン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦7位）",
+    "revival_rank": 7
+   },
+   {
+    "name": "ニューヨーク",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦8位）",
+    "revival_rank": 8
+   },
+   {
+    "name": "からし蓮根",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦9位）",
+    "revival_rank": 9
+   },
+   {
+    "name": "ヨネダ2000",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦10位）",
+    "revival_rank": 10
+   },
+   {
+    "name": "アルコ&ピース",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦11位）",
+    "revival_rank": 11
+   },
+   {
+    "name": "さや香",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦12位）",
+    "revival_rank": 12
+   },
+   {
+    "name": "ヘンダーソン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦13位）",
+    "revival_rank": 13
+   },
+   {
+    "name": "ダイタク",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦14位）",
+    "revival_rank": 14
+   },
+   {
+    "name": "カベポスター",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦15位）",
+    "revival_rank": 15
+   },
+   {
+    "name": "キュウ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦16位）",
+    "revival_rank": 16
+   },
+   {
+    "name": "滝音",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2022,
+  "edition": 18,
+  "date": "2022-12-18",
+  "entries": 7261,
+  "judges": "塙宣之, 富澤たけし, 立川志らく, 礼二, 松本人志, 博多大吉, 山田邦子",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "カベポスター",
+    "office": "吉本",
+    "formed": 2014,
+    "score": 634,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   },
+   {
+    "order": 2,
+    "name": "真空ジェシカ",
+    "office": "人力舎",
+    "formed": 2012,
+    "score": 647,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 3,
+    "name": "オズワルド",
+    "office": "吉本",
+    "formed": 2014,
+    "score": 639,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": true,
+    "rank": 7
+   },
+   {
+    "order": 4,
+    "name": "ロングコートダディ",
+    "office": "吉本",
+    "formed": 2009,
+    "score": 660,
+    "fr_rank": 2,
+    "final_votes": 0,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 5,
+    "name": "さや香",
+    "office": "吉本",
+    "formed": 2014,
+    "score": 667,
+    "fr_rank": 1,
+    "final_votes": 1,
+    "revival": false,
+    "rank": 2
+   },
+   {
+    "order": 6,
+    "name": "男性ブランコ",
+    "office": "吉本",
+    "formed": 2011,
+    "score": 650,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": false,
+    "rank": 4
+   },
+   {
+    "order": 7,
+    "name": "ダイヤモンド",
+    "office": "吉本",
+    "formed": 2017,
+    "score": 616,
+    "fr_rank": 10,
+    "final_votes": null,
+    "revival": false,
+    "rank": 10
+   },
+   {
+    "order": 8,
+    "name": "ヨネダ2000",
+    "office": "吉本",
+    "formed": 2020,
+    "score": 647,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 9,
+    "name": "キュウ",
+    "office": "タイタン",
+    "formed": 2013,
+    "score": 620,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": false,
+    "rank": 9
+   },
+   {
+    "order": 10,
+    "name": "ウエストランド",
+    "office": "タイタン",
+    "formed": 2008,
+    "score": 659,
+    "fr_rank": 3,
+    "final_votes": 6,
+    "revival": false,
+    "rank": 1
+   }
+  ],
+  "semis": [
+   {
+    "name": "ウエストランド",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "さや香",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ロングコートダディ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "男性ブランコ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "真空ジェシカ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ヨネダ2000",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "オズワルド",
+    "wildcard": false,
+    "result": "決勝（敗者復活）",
+    "revival_rank": 1
+   },
+   {
+    "name": "カベポスター",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "キュウ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ダイヤモンド",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "令和ロマン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦2位）",
+    "revival_rank": 2
+   },
+   {
+    "name": "ミキ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦3位）",
+    "revival_rank": 3
+   },
+   {
+    "name": "からし蓮根",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦4位）",
+    "revival_rank": 4
+   },
+   {
+    "name": "マユリカ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦5位）",
+    "revival_rank": 5
+   },
+   {
+    "name": "ヤーレンズ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦6位）",
+    "revival_rank": 6
+   },
+   {
+    "name": "ビスケットブラザーズ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦7位）",
+    "revival_rank": 7
+   },
+   {
+    "name": "ななまがり",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦8位）",
+    "revival_rank": 8
+   },
+   {
+    "name": "ダンビラムーチョ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦9位）",
+    "revival_rank": 9
+   },
+   {
+    "name": "ハイツ友の会",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦10位）",
+    "revival_rank": 10
+   },
+   {
+    "name": "ケビンス",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦11位）",
+    "revival_rank": 11
+   },
+   {
+    "name": "カゲヤマ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦12位）",
+    "revival_rank": 12
+   },
+   {
+    "name": "かもめんたる",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦13位）",
+    "revival_rank": 13
+   },
+   {
+    "name": "シンクロニシティ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦14位）",
+    "revival_rank": 14
+   },
+   {
+    "name": "THIS IS パン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦15位）",
+    "revival_rank": 15
+   },
+   {
+    "name": "ママタルト",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦16位）",
+    "revival_rank": 16
+   },
+   {
+    "name": "ストレッチーズ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦17位）",
+    "revival_rank": 17
+   },
+   {
+    "name": "コウテイ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "金属バット",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2023,
+  "edition": 19,
+  "date": "2023-12-24",
+  "entries": 8540,
+  "judges": "山田邦子, 博多大吉, 富澤たけし, 塙宣之, 礼二, 松本人志, 海原ともこ",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "令和ロマン",
+    "office": "吉本",
+    "formed": 2018,
+    "score": 648,
+    "fr_rank": 3,
+    "final_votes": 4,
+    "revival": false,
+    "rank": 1
+   },
+   {
+    "order": 2,
+    "name": "シシガシラ",
+    "office": "吉本",
+    "formed": 2018,
+    "score": 627,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": true,
+    "rank": 9
+   },
+   {
+    "order": 3,
+    "name": "さや香",
+    "office": "吉本",
+    "formed": 2014,
+    "score": 659,
+    "fr_rank": 1,
+    "final_votes": 0,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 4,
+    "name": "カベポスター",
+    "office": "吉本",
+    "formed": 2014,
+    "score": 635,
+    "fr_rank": 6,
+    "final_votes": null,
+    "revival": false,
+    "rank": 6
+   },
+   {
+    "order": 5,
+    "name": "マユリカ",
+    "office": "吉本",
+    "formed": 2011,
+    "score": 645,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": false,
+    "rank": 4
+   },
+   {
+    "order": 6,
+    "name": "ヤーレンズ",
+    "office": "ケイダッシュステージ",
+    "formed": 2011,
+    "score": 656,
+    "fr_rank": 2,
+    "final_votes": 3,
+    "revival": false,
+    "rank": 2
+   },
+   {
+    "order": 7,
+    "name": "真空ジェシカ",
+    "office": "人力舎",
+    "formed": 2012,
+    "score": 643,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 8,
+    "name": "ダンビラムーチョ",
+    "office": "吉本",
+    "formed": 2011,
+    "score": 631,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   },
+   {
+    "order": 9,
+    "name": "くらげ",
+    "office": "吉本",
+    "formed": 2018,
+    "score": 620,
+    "fr_rank": 10,
+    "final_votes": null,
+    "revival": false,
+    "rank": 10
+   },
+   {
+    "order": 10,
+    "name": "モグライダー",
+    "office": "マセキ芸能社",
+    "formed": 2009,
+    "score": 632,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": false,
+    "rank": 7
+   }
+  ],
+  "semis": [
+   {
+    "name": "令和ロマン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ヤーレンズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "さや香",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "マユリカ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "真空ジェシカ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "カベポスター",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "モグライダー",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ダンビラムーチョ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "くらげ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "シシガシラ",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "ヘンダーソン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦 最終審査）"
+   },
+   {
+    "name": "ナイチンゲールダンス",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦 最終審査）"
+   },
+   {
+    "name": "華山",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ぎょうぶ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ロングコートダディ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ニッポンの社長",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "20世紀",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ママタルト",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "豪快キャプテン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "鬼としみちゃむ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スタミナパン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "トム・ブラウン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "エバース",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オズワルド",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ドーナツ・ピーナツ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "きしたかの",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダイタク",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ななまがり",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "バッテリィズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "フースーヤ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダブルヒガシ",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2024,
+  "edition": 20,
+  "date": "2024-12-22",
+  "entries": 10330,
+  "judges": "海原ともこ, 博多大吉, 塙宣之, 礼二, 石田明, 哲夫, 柴田英嗣, 山内健司, 若林正恭",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "令和ロマン",
+    "office": "吉本",
+    "formed": 2018,
+    "score": 850,
+    "fr_rank": 2,
+    "final_votes": 5,
+    "revival": false,
+    "rank": 1
+   },
+   {
+    "order": 2,
+    "name": "ヤーレンズ",
+    "office": "ケイダッシュステージ",
+    "formed": 2011,
+    "score": 825,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 3,
+    "name": "真空ジェシカ",
+    "office": "人力舎",
+    "formed": 2012,
+    "score": 849,
+    "fr_rank": 3,
+    "final_votes": 1,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 4,
+    "name": "マユリカ",
+    "office": "吉本",
+    "formed": 2011,
+    "score": 820,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": true,
+    "rank": 7
+   },
+   {
+    "order": 5,
+    "name": "ダイタク",
+    "office": "吉本",
+    "formed": 2009,
+    "score": 820,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": false,
+    "rank": 7
+   },
+   {
+    "order": 6,
+    "name": "ジョックロック",
+    "office": "吉本",
+    "formed": 2022,
+    "score": 819,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": false,
+    "rank": 9
+   },
+   {
+    "order": 7,
+    "name": "バッテリィズ",
+    "office": "吉本",
+    "formed": 2017,
+    "score": 861,
+    "fr_rank": 1,
+    "final_votes": 3,
+    "revival": false,
+    "rank": 2
+   },
+   {
+    "order": 8,
+    "name": "ママタルト",
+    "office": "サンミュージック",
+    "formed": 2016,
+    "score": 812,
+    "fr_rank": 10,
+    "final_votes": null,
+    "revival": false,
+    "rank": 10
+   },
+   {
+    "order": 9,
+    "name": "エバース",
+    "office": "吉本",
+    "formed": 2016,
+    "score": 848,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": false,
+    "rank": 4
+   },
+   {
+    "order": 10,
+    "name": "トム・ブラウン",
+    "office": "ケイダッシュステージ",
+    "formed": 2009,
+    "score": 823,
+    "fr_rank": 6,
+    "final_votes": null,
+    "revival": false,
+    "rank": 6
+   }
+  ],
+  "semis": [
+   {
+    "name": "令和ロマン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ヤーレンズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "真空ジェシカ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ダイタク",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ジョックロック",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "バッテリィズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ママタルト",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "エバース",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "トム・ブラウン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "マユリカ",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   },
+   {
+    "name": "インディアンス",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦 最終審査）"
+   },
+   {
+    "name": "金魚番長",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦 最終審査）"
+   },
+   {
+    "name": "十九人",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "今夜も星が綺麗",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "フースーヤ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ドンデコルテ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ダンビラムーチョ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カベポスター",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カラタチ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ナイチンゲールダンス",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "滝音",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "家族チャーハン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "男性ブランコ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "豪快キャプテン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "シシガシラ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "豆鉄砲",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "オズワルド",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スタミナパン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "例えば炎",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ひつじねいり",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ロングコートダディ",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2025,
+  "edition": 21,
+  "date": "2025-12-21",
+  "entries": 11521,
+  "judges": "海原ともこ, 柴田英嗣, 哲夫, 博多大吉, 塙宣之, 山内健司, 礼二, 後藤輝基, 駒場孝",
+  "finalists": [
+   {
+    "order": 1,
+    "name": "ヤーレンズ",
+    "office": "ケイダッシュステージ",
+    "formed": 2011,
+    "score": 843,
+    "fr_rank": 5,
+    "final_votes": null,
+    "revival": false,
+    "rank": 5
+   },
+   {
+    "order": 2,
+    "name": "めぞん",
+    "office": "吉本",
+    "formed": 2016,
+    "score": 820,
+    "fr_rank": 10,
+    "final_votes": null,
+    "revival": false,
+    "rank": 10
+   },
+   {
+    "order": 3,
+    "name": "カナメストーン",
+    "office": "マセキ芸能社",
+    "formed": 2010,
+    "score": 830,
+    "fr_rank": 7,
+    "final_votes": null,
+    "revival": true,
+    "rank": 7
+   },
+   {
+    "order": 4,
+    "name": "エバース",
+    "office": "吉本",
+    "formed": 2016,
+    "score": 870,
+    "fr_rank": 1,
+    "final_votes": 0,
+    "revival": false,
+    "rank": 3
+   },
+   {
+    "order": 5,
+    "name": "真空ジェシカ",
+    "office": "人力舎",
+    "formed": 2012,
+    "score": 844,
+    "fr_rank": 4,
+    "final_votes": null,
+    "revival": false,
+    "rank": 4
+   },
+   {
+    "order": 6,
+    "name": "ヨネダ2000",
+    "office": "吉本",
+    "formed": 2020,
+    "score": 826,
+    "fr_rank": 8,
+    "final_votes": null,
+    "revival": false,
+    "rank": 8
+   },
+   {
+    "order": 7,
+    "name": "たくろう",
+    "office": "吉本",
+    "formed": 2016,
+    "score": 861,
+    "fr_rank": 2,
+    "final_votes": 8,
+    "revival": false,
+    "rank": 1
+   },
+   {
+    "order": 8,
+    "name": "ドンデコルテ",
+    "office": "吉本",
+    "formed": 2019,
+    "score": 845,
+    "fr_rank": 3,
+    "final_votes": 1,
+    "revival": false,
+    "rank": 2
+   },
+   {
+    "order": 9,
+    "name": "豪快キャプテン",
+    "office": "吉本",
+    "formed": 2019,
+    "score": 839,
+    "fr_rank": 6,
+    "final_votes": null,
+    "revival": false,
+    "rank": 6
+   },
+   {
+    "order": 10,
+    "name": "ママタルト",
+    "office": "サンミュージック",
+    "formed": 2016,
+    "score": 823,
+    "fr_rank": 9,
+    "final_votes": null,
+    "revival": false,
+    "rank": 9
+   }
+  ],
+  "semis": [
+   {
+    "name": "ヤーレンズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "めぞん",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "エバース",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "真空ジェシカ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ヨネダ2000",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "たくろう",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ドンデコルテ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "豪快キャプテン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ママタルト",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "滝音",
+    "wildcard": true,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "20世紀",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦 最終審査）"
+   },
+   {
+    "name": "ミキ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦 最終審査）"
+   },
+   {
+    "name": "ミカボ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "おおぞらモード",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "TCクラクション",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "イチゴ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ゼロカラン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ネコニスズ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "センチネル",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ひつじねいり",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "ドーナツ・ピーナツ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "フランツ",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "例えば炎",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カベポスター",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "生姜猫",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "大王",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "スタミナパン",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "今夜も星が綺麗",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "黒帯",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "豆鉄砲",
+    "wildcard": false,
+    "result": "準決勝敗退"
+   },
+   {
+    "name": "カナメストーン",
+    "wildcard": false,
+    "result": "決勝（敗者復活）"
+   }
+  ],
+  "revival": [],
+  "note": ""
+ },
+ {
+  "year": 2026,
+  "edition": 22,
+  "date": "2026-12-20",
+  "entries": 12663,
+  "judges": "",
+  "finalists": [
+   {
+    "order": null,
+    "name": "ジョックロック",
+    "office": "",
+    "formed": null,
+    "score": null,
+    "fr_rank": null,
+    "final_votes": null,
+    "rank": null,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ヤーレンズ",
+    "office": "",
+    "formed": null,
+    "score": null,
+    "fr_rank": null,
+    "final_votes": null,
+    "rank": null,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "豪快キャプテン",
+    "office": "",
+    "formed": null,
+    "score": null,
+    "fr_rank": null,
+    "final_votes": null,
+    "rank": null,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "空前メテオ",
+    "office": "",
+    "formed": null,
+    "score": null,
+    "fr_rank": null,
+    "final_votes": null,
+    "rank": null,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "しんみ",
+    "office": "",
+    "formed": null,
+    "score": null,
+    "fr_rank": null,
+    "final_votes": null,
+    "rank": null,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ダンビラムーチョ",
+    "office": "",
+    "formed": null,
+    "score": null,
+    "fr_rank": null,
+    "final_votes": null,
+    "rank": null,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "ミキ",
+    "office": "",
+    "formed": null,
+    "score": null,
+    "fr_rank": null,
+    "final_votes": null,
+    "rank": null,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "アインシュタイン",
+    "office": "",
+    "formed": null,
+    "score": null,
+    "fr_rank": null,
+    "final_votes": null,
+    "rank": null,
+    "revival": false
+   },
+   {
+    "order": null,
+    "name": "真空ジェシカ",
+    "office": "",
+    "formed": null,
+    "score": null,
+    "fr_rank": null,
+    "final_votes": null,
+    "rank": null,
+    "revival": false
+   }
+  ],
+  "semis": [
+   {
+    "name": "真空ジェシカ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ヤーレンズ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "十九人",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "大王",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "豪快キャプテン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ひつじねいり",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "めぞん",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "少女仮面",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "フランツ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "オッパショ石",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "イチゴ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "ちゃんぴおんず",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "ダブルヒガシ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "オズワルド",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "インテイク",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "ママタルト",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "ケビンス",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "華山",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "ネコニスズ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "しんみ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "ドーナツ・ピーナツ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "ダンビラムーチョ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "4000",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "ミキ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "スタミナパン",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "ジョックロック",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "三遊間",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "空前メテオ",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "キュウ",
+    "wildcard": false,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   },
+   {
+    "name": "アインシュタイン",
+    "wildcard": false,
+    "result": "決勝進出"
+   },
+   {
+    "name": "エバース",
+    "wildcard": true,
+    "result": "準決勝敗退（敗者復活戦は12/20）"
+   }
+  ],
+  "revival": [],
+  "note": "決勝は2026年12月20日放送予定。敗者復活の1組と結果は未定"
+ }
+]
