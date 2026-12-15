@@ -22,6 +22,18 @@ button{cursor:pointer}
 </style>
 </head>
 <body>
+<style>
+#bar{position:sticky;top:0;z-index:25;display:flex;align-items:center;gap:8px;min-height:52px;padding:6px max(12px,3vw);padding-top:max(6px,env(safe-area-inset-top,0px));background:rgba(13,6,6,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+#back{flex:none;min-height:40px;min-width:44px;padding:6px 14px 6px 10px;border-radius:999px;border:1px solid #5a1416;background:var(--red);color:#fff;font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:4px}
+#back[hidden]{display:none}
+#bt{font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bar .mk{flex:none;font-family:"Dela Gothic One",sans-serif;color:var(--gold);font-size:18px}
+#back:not([hidden])+.mk{display:none}
+</style>
+<div id="bar">
+  <button id="back" hidden aria-label="前の画面に戻る"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>戻る</button><span class="mk" aria-hidden="true">M-1</span>
+  <div id="bt"></div>
+</div>
 
 <style>
 header{background:radial-gradient(120% 140% at 50% 0%,#5a0008 0%,#2a0306 45%,var(--bg) 100%);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
@@ -213,13 +225,6 @@ section.view[hidden]{display:none}
 </main>
 
 <style>
-#back{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;min-height:48px;padding:8px 18px 8px 14px;border-radius:999px;border:1px solid #5a1416;background:var(--red);color:#fff;font-weight:700;font-size:16px;box-shadow:0 6px 18px rgba(0,0,0,.5);display:inline-flex;align-items:center;gap:6px}
-#back[hidden]{display:none}
-main{padding-bottom:96px}
-</style>
-<button id="back" hidden aria-label="前の画面に戻る"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>戻る</button>
-
-<style>
 #sheet{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;justify-content:center}
 #sheet[hidden]{display:none}
 .panel{background:var(--bg2);border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;width:min(760px,100%);max-height:88vh;display:flex;flex-direction:column;transform:translateY(24px);opacity:0;transition:transform .2s,opacity .2s}
@@ -272,19 +277,52 @@ function tab(t){
     $('#t-'+id).setAttribute('aria-selected',id===t);$('#'+v).hidden=id!==t}
   $('#years').style.display=t==='year'?'':'none';
 }
-const stack=[];let backing=false;
-function go(h){if(stack.length)stack[stack.length-1].sy=scrollY;location.hash=h}
-function route(){
-  const h=location.hash.slice(1)||'y'+cur;
-  let restore=0;
-  if(backing){backing=false;restore=stack.length?stack[stack.length-1].sy:0}
-  else if(!stack.length||stack[stack.length-1].h!==h)stack.push({h,sy:0});
-  $('#back').hidden=stack.length<2;
-  setTimeout(()=>{if(restore!=null)scrollTo({top:restore})},0);
+const CID={},CNAME={};
+[...names].sort((a,b)=>a.localeCompare(b,'ja')).forEach((n,i)=>{CID[n]='c'+i;CNAME['c'+i]=n});
+const stack=[];let rendered=null,lastFocus=null;
+const isSheet=h=>/^c\d+$/.test(h)&&!!CNAME[h];
+function go(h){
+  if(stack.length&&!isSheet(stack[stack.length-1].h))stack[stack.length-1].sy=scrollY;
+  if(location.hash.slice(1)===h)return;
+  if(stack.length>1&&stack[stack.length-2].h===h){back();return}
+  location.hash=h;
+}
+function back(){
+  if(stack.length<2)return;
+  const before=location.hash;
+  history.back();
+  setTimeout(()=>{if(location.hash===before&&stack.length>1)location.hash=stack[stack.length-2].h},400);
+}
+function baseOf(k){for(let i=k;i>=0;i--)if(!isSheet(stack[i].h))return stack[i];return null}
+function view(h){
+  rendered=h;
   if(h==='combo'){tab('combo');renderCombo()}
   else if(h==='history'){tab('hist')}
   else if(h==='records'){tab('rec')}
   else{const m=h.match(/^y(\d{4})$/);if(m&&byYear[+m[1]])cur=+m[1];tab('year');renderYear()}
+}
+const TITLE={combo:'コンビ検索',history:'歴代',records:'記録・Tips'};
+function route(){
+  let h=location.hash.slice(1);
+  if(!h)h=stack.length?stack[0].h:'y'+cur;
+  else if(!(isSheet(h)||TITLE[h]||/^y\d{4}$/.test(h)))h='y'+cur;
+  let isBack=false;
+  if(stack.length>1&&stack[stack.length-2].h===h){stack.pop();isBack=true}
+  else if(!stack.length||stack[stack.length-1].h!==h)stack.push({h,sy:0});
+  const top=stack.length-1;
+  if(isSheet(h)){
+    const b=baseOf(top-1);const bh=b?b.h:(rendered||'y'+cur);
+    if(rendered!==bh){view(bh);if(b)setTimeout(()=>scrollTo({top:b.sy}),0)}
+    showSheet(CNAME[h]);
+    $('#bt').textContent=CNAME[h];
+  }else{
+    hideSheet();
+    view(h);
+    const y=isBack?stack[top].sy:0;
+    setTimeout(()=>scrollTo({top:y}),0);
+    $('#bt').textContent=TITLE[h]||`M-1グランプリ${cur}`;
+  }
+  $('#back').hidden=stack.length<2;
 }
 
 const crown=`<svg viewBox="0 0 100 80" aria-hidden="true"><path d="M8 66 L14 20 L34 44 L50 10 L66 44 L86 20 L92 66 Z" fill="#f5c400"/><path d="M50 10 L66 44 L86 20 L92 66 L50 66 Z" fill="#c99a00"/><rect x="8" y="64" width="84" height="12" rx="3" fill="#ffe680"/><circle cx="50" cy="10" r="6" fill="#ffe680"/><circle cx="14" cy="20" r="5" fill="#ffe680"/><circle cx="86" cy="20" r="5" fill="#ffe680"/></svg>`;
@@ -362,7 +400,7 @@ function profile(n){
     if(f){const head=f.rank===1?'<span class="tag g">優勝</span>':f.rank?`決勝 <b>${f.rank}位</b>`:'決勝進出（12/20）';
       const det=[f.rev?'敗者復活から決勝':'',f.score!=null?`ファーストラウンド ${f.score}点（${f.fr}位）`:'',f.votes!=null?`最終決戦 ${f.votes}票`:'',f.order?`出番${f.order}`:''].filter(Boolean).join('、');
       return [head,det]}
-    const r=c.semi[y],m=r.match(/^準決勝敗退(?:（(.*)）)?$/);return m?['準決勝敗退',esc(m[1]||'')]:[esc(r),'']};
+    const r=c.semi[y];if(!r.startsWith('準決勝敗退'))return [esc(r),''];return ['準決勝敗退',esc(r.slice(5).split(/[（）]/).filter(Boolean).join('・'))]};
   const rows=years.map(y=>{const [h,d]=res(y);return `<tr><td><button class="lnk" data-y="${y}">${y}</button></td><td>${h}</td><td>${d}</td></tr>`}).join('');
   return `<h2 class="name" id="sh-title">${esc(n)}</h2>${info?`<div class="pinfo">${info}</div>`:''}
   <div class="pstats">${[['準決勝進出',sy.length+'回'],['決勝進出',fy.length+'回'],['優勝',wins+'回'],['最高順位',best?best+'位':'—']].map(([l,v])=>`<div class="stat"><small>${l}</small><b>${v}</b></div>`).join('')}</div>
@@ -371,19 +409,22 @@ function profile(n){
   <div class="legend"><span><i style="background:var(--gold)"></i>優勝</span><span><i style="background:var(--gold2)"></i>決勝</span><span><i style="background:var(--red)"></i>敗者復活で決勝</span><span><i style="background:#2a1513;border:1px solid var(--line)"></i>準決勝</span></div></div>
   <div class="blk">${link}<p class="note">準決勝より前の回戦（1回戦〜準々決勝）の結果と、メンバーのプロフィールは公式サイトで見られます。</p></div>`;
 }
-let lastFocus=null;
-function openSheet(n){
-  if(!C[n])return;combo=n;save();
-  lastFocus=document.activeElement;
+function showSheet(n){
+  combo=n;save();
+  if($('#sheet').hidden)lastFocus=document.activeElement;
   $('#sh-body').innerHTML=profile(n);$('#sh-body').scrollTop=0;
   $('#sheet').hidden=false;document.body.style.overflow='hidden';
-  requestAnimationFrame(()=>$('#sheet').classList.add('on'));$('#back').hidden=false;
+  requestAnimationFrame(()=>$('#sheet').classList.add('on'));
   $('#sh-close').focus();
 }
-function closeSheet(){
+function hideSheet(){
   if($('#sheet').hidden)return;
-  $('#sheet').classList.remove('on');$('#sheet').hidden=true;document.body.style.overflow='';$('#back').hidden=stack.length<2;
-  if(lastFocus&&lastFocus.isConnected)lastFocus.focus();
+  $('#sheet').classList.remove('on');$('#sheet').hidden=true;document.body.style.overflow='';
+  if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});
+}
+function closeSheet(){
+  if(!isSheet(location.hash.slice(1))){hideSheet();return}
+  if(stack.length>1)back();else{const b=rendered||'y'+cur;stack.length=0;location.hash=b}
 }
 
 let recMode='avg';
@@ -474,8 +515,8 @@ function renderHist(){
 document.addEventListener('click',e=>{
   if(e.target.closest('#sh-close')||e.target.id==='sheet'){closeSheet();return}
   const j=e.target.closest('[data-j]');if(j){e.preventDefault();document.getElementById(j.dataset.j).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
-  const c=e.target.closest('[data-c]');if(c){openSheet(c.dataset.c);return}
-  const y=e.target.closest('[data-y]');if(y){closeSheet();cur=+y.dataset.y;go('y'+cur);scrollTo({top:0});return}
+  const c=e.target.closest('[data-c]');if(c&&CID[c.dataset.c]){go(CID[c.dataset.c]);return}
+  const y=e.target.closest('[data-y]');if(y){cur=+y.dataset.y;go('y'+cur);return}
 });
 $('#t-year').onclick=()=>go('y'+cur);
 $('#t-combo').onclick=()=>go('combo');
@@ -483,11 +524,7 @@ $('#t-hist').onclick=()=>go('history');
 $('#t-rec').onclick=()=>go('records');
 $('#q').addEventListener('input',renderCombo);
 addEventListener('hashchange',route);
-$('#back').onclick=()=>{
-  if(!$('#sheet').hidden){closeSheet();return}
-  if(stack.length<2)return;
-  stack.pop();backing=true;location.hash=stack[stack.length-1].h;
-};
+$('#back').onclick=back;
 addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 renderHist();
 renderRec();
