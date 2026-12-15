@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>M-1グランプリ全記録</title>
-<meta name="claude:search" content="M-1グランプリの2001年から2026年までの大会データを見られるアプリ。年度を選ぶと決勝の順位・点数・最終決戦の票と準決勝進出者が表示され、コンビ名で検索すると歴代の戦績がわかる。黒と赤の舞台に金色のアクセントの画面で、漫才の賞レースの成績表・データベースのようなもの。">
+<meta name="claude:search" content="M-1グランプリの2001年から2026年までの大会データを見られるアプリ。年度を選ぶと決勝の順位・点数・最終決戦の票と準決勝進出者が表示され、コンビ名をタップするとその場で歴代の成績表が開き、公式サイトのコンビ情報へもリンクする。黒と赤の舞台に金色のアクセントの画面で、漫才の賞レースの成績表・データベースのようなもの。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -158,6 +158,30 @@ section.view[hidden]{display:none}
 <p class="src">出典：M-1グランプリ公式サイトのアーカイブ、各大会のWikipedia記事、報道。2001〜2010年の出番・所属・結成年は未収録。2026年は決勝（12月20日）前のデータ。点数は審査員の人数が年によって違うため、年をまたいだ比較には注意。</p>
 </main>
 
+<style>
+#sheet{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;justify-content:center}
+#sheet[hidden]{display:none}
+.panel{background:var(--bg2);border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;width:min(760px,100%);max-height:88vh;display:flex;flex-direction:column;transform:translateY(24px);opacity:0;transition:transform .2s,opacity .2s}
+#sheet.on .panel{transform:none;opacity:1}
+@media(min-width:800px){#sheet{align-items:center}.panel{border-radius:20px;border-bottom:1px solid var(--line);max-height:84vh}}
+.ph{display:flex;justify-content:flex-end;padding:8px 8px 0}
+#sh-close{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:20px;line-height:1}
+#sh-body{overflow-y:auto;padding:0 max(16px,3vw) 28px;overscroll-behavior:contain}
+#sh-body .name{font-size:clamp(30px,7vw,44px)}
+.pinfo{color:var(--dim);font-size:15px;margin-top:6px;display:flex;gap:8px;flex-wrap:wrap}
+table.res{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+table.res th{text-align:start;color:var(--dim);font-weight:400;font-size:13px;border-bottom:1px solid var(--line);padding:6px 8px}
+table.res td{border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:top}
+table.res td:first-child{font-family:"Dela Gothic One",sans-serif;white-space:nowrap}
+table.res td:nth-child(2){white-space:nowrap}
+table.res td b{color:var(--gold2)}
+table.res td:last-child{color:var(--dim);font-size:14px;min-width:10em}
+a.off{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none}
+</style>
+<div id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sh-title">
+  <div class="panel"><div class="ph"><button id="sh-close" aria-label="閉じる">×</button></div><div id="sh-body"></div></div>
+</div>
+
 <script>
 const D=__DATA__;
 {
@@ -249,24 +273,49 @@ function renderCombo(){
   const q=$('#q').value;
   const hs=hitList(q);
   $('#hits').innerHTML=q.trim()?(hs.length?hs.map(n=>`<button class="chip${C[n]&&Object.keys(C[n].fin).length?' f':''}" data-c="${esc(n)}">${esc(n)}</button>`).join(''):'<div class="empty">該当するコンビがありません</div>'):'';
-  if(!combo||!C[combo]){$('#prof').innerHTML='<div class="empty">コンビ名を入力するか、大会ページで名前をタップしてください。</div>';return}
-  const c=C[combo],fy=Object.keys(c.fin).map(Number),sy=Object.keys(c.semi).map(Number);
+  $('#prof').innerHTML=combo&&C[combo]&&!q.trim()?`<div class="empty">前に見たコンビ</div><div class="hits"><button class="chip f" data-c="${esc(combo)}">${esc(combo)}</button></div>`:(q.trim()?'':'<div class="empty">コンビ名を入力するか、大会ページで名前をタップしてください。</div>');
+}
+
+const OFFICIAL={"真空ジェシカ":766,"ヤーレンズ":287,"豪快キャプテン":10102,"しんみ":42928,"ダンビラムーチョ":1511,"ミキ":648,"ジョックロック":18951,"空前メテオ":9803,"アインシュタイン":68,"ヨネダ2000":12971,"めぞん":3822,"ドンデコルテ":9926,"エバース":2751,"たくろう":4021,"ママタルト":4614};
+function profile(n){
+  const c=C[n],fy=Object.keys(c.fin).map(Number),sy=Object.keys(c.semi).map(Number);
   const ranks=fy.map(y=>c.fin[y].rank).filter(Boolean);
-  const best=ranks.length?Math.min(...ranks):null;
-  const wins=ranks.filter(r=>r===1).length;
-  const all=Y.map(y=>y.y);
+  const best=ranks.length?Math.min(...ranks):null,wins=ranks.filter(r=>r===1).length;
+  const last=fy.sort((a,b)=>b-a).map(y=>c.fin[y]).find(f=>f.office||f.formed);
+  const info=[last&&last.formed?`${last.formed}年結成`:'',last&&last.office?esc(last.office):''].filter(Boolean).join('<span>·</span>');
+  const oid=OFFICIAL[n];
+  const link=oid?`<a class="off" href="https://www.m-1gp.com/combi/${oid}.html" target="_blank" rel="noopener">公式サイトのコンビ情報</a>`:`<a class="off" href="https://www.m-1gp.com/combi/index.php" target="_blank" rel="noopener">公式サイトでコンビを検索</a>`;
   const cell=y=>{const f=c.fin[y],s=c.semi[y];
     if(f){const cls=f.rank===1?'c':f.rev?'r':'f';return `<button class="yr ${cls}" data-y="${y}" aria-label="${y}年 決勝${f.rank?f.rank+'位':''}"><b>${f.rank?f.rank+'位':'決勝'}</b>${y}</button>`}
     if(s)return `<button class="yr s" data-y="${y}" aria-label="${y}年 準決勝"><b>準決</b>${y}</button>`;
     return `<div class="yr"><b>·</b>${y}</div>`};
-  const rows=fy.sort((a,b)=>a-b).map(y=>{const f=c.fin[y];return `<div class="row p${f.fr||''}"><div class="rk">${f.rank??'—'}</div><div><div class="nm"><button class="lnk" data-y="${y}">${y}年 第${byYear[y].e}回</button> ${f.rev?'<span class="tag rv">敗者復活</span>':''} ${f.rank===1?'<span class="tag g">優勝</span>':''}</div><div class="meta">${[f.score!=null?`1st ${f.score}点（${f.fr}位）`:'1st 未定',f.votes!=null?`最終決戦${f.votes}票`:'',f.order?`出番${f.order}`:''].filter(Boolean).join('<span>·</span>')}</div></div><div class="sc">${f.score??''}</div></div>`}).join('');
-  const semiOnly=sy.filter(y=>!c.fin[y]).sort((a,b)=>a-b);
-  $('#prof').innerHTML=`<h2 class="name">${esc(combo)}</h2>
+  const years=[...new Set([...sy,...fy])].sort((a,b)=>b-a);
+  const res=y=>{const f=c.fin[y];
+    if(f){const head=f.rank===1?'<span class="tag g">優勝</span>':f.rank?`決勝 <b>${f.rank}位</b>`:'決勝進出（12/20）';
+      const det=[f.rev?'敗者復活から決勝':'',f.score!=null?`ファーストラウンド ${f.score}点（${f.fr}位）`:'',f.votes!=null?`最終決戦 ${f.votes}票`:'',f.order?`出番${f.order}`:''].filter(Boolean).join('、');
+      return [head,det]}
+    const r=c.semi[y],m=r.match(/^準決勝敗退(?:（(.*)）)?$/);return m?['準決勝敗退',esc(m[1]||'')]:[esc(r),'']};
+  const rows=years.map(y=>{const [h,d]=res(y);return `<tr><td><button class="lnk" data-y="${y}">${y}</button></td><td>${h}</td><td>${d}</td></tr>`}).join('');
+  return `<h2 class="name" id="sh-title">${esc(n)}</h2>${info?`<div class="pinfo">${info}</div>`:''}
   <div class="pstats">${[['準決勝進出',sy.length+'回'],['決勝進出',fy.length+'回'],['優勝',wins+'回'],['最高順位',best?best+'位':'—']].map(([l,v])=>`<div class="stat"><small>${l}</small><b>${v}</b></div>`).join('')}</div>
-  <div class="blk"><h2>年ごとの到達ラウンド</h2><div class="tl">${all.map(cell).join('')}</div>
+  <div class="blk"><h2>大会成績 <small>年をタップでその大会へ</small></h2><div class="scroll"><table class="res"><thead><tr><th>年</th><th>結果</th><th>詳細</th></tr></thead><tbody>${rows}</tbody></table></div></div>
+  <div class="blk"><h2>年ごとの到達ラウンド</h2><div class="tl">${Y.map(y=>cell(y.y)).join('')}</div>
   <div class="legend"><span><i style="background:var(--gold)"></i>優勝</span><span><i style="background:var(--gold2)"></i>決勝</span><span><i style="background:var(--red)"></i>敗者復活で決勝</span><span><i style="background:#2a1513;border:1px solid var(--line)"></i>準決勝</span></div></div>
-  ${rows?`<div class="blk"><h2>決勝の成績</h2><div class="fr">${rows}</div></div>`:''}
-  ${semiOnly.length?`<div class="blk"><h2>準決勝止まりの年</h2><div class="fr">${semiOnly.map(y=>`<div class="row"><div class="rk" style="font-size:15px">${y}</div><div class="nm" style="font-weight:400">${esc(c.semi[y])}</div><div></div></div>`).join('')}</div></div>`:''}`;
+  <div class="blk">${link}<p class="note">準決勝より前の回戦（1回戦〜準々決勝）の結果と、メンバーのプロフィールは公式サイトで見られます。</p></div>`;
+}
+let lastFocus=null;
+function openSheet(n){
+  if(!C[n])return;combo=n;save();
+  lastFocus=document.activeElement;
+  $('#sh-body').innerHTML=profile(n);$('#sh-body').scrollTop=0;
+  $('#sheet').hidden=false;document.body.style.overflow='hidden';
+  requestAnimationFrame(()=>$('#sheet').classList.add('on'));
+  $('#sh-close').focus();
+}
+function closeSheet(){
+  if($('#sheet').hidden)return;
+  $('#sheet').classList.remove('on');$('#sheet').hidden=true;document.body.style.overflow='';
+  if(lastFocus&&lastFocus.isConnected)lastFocus.focus();
 }
 
 function renderHist(){
@@ -277,14 +326,16 @@ function renderHist(){
 }
 
 document.addEventListener('click',e=>{
-  const c=e.target.closest('[data-c]');if(c){combo=c.dataset.c;if(location.hash==='#combo')renderCombo();else go('combo');scrollTo({top:0});return}
-  const y=e.target.closest('[data-y]');if(y){cur=+y.dataset.y;go('y'+cur);return}
+  if(e.target.closest('#sh-close')||e.target.id==='sheet'){closeSheet();return}
+  const c=e.target.closest('[data-c]');if(c){openSheet(c.dataset.c);return}
+  const y=e.target.closest('[data-y]');if(y){closeSheet();cur=+y.dataset.y;go('y'+cur);scrollTo({top:0});return}
 });
 $('#t-year').onclick=()=>go('y'+cur);
 $('#t-combo').onclick=()=>go('combo');
 $('#t-hist').onclick=()=>go('history');
 $('#q').addEventListener('input',renderCombo);
 addEventListener('hashchange',route);
+addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 renderHist();
 route();
 }
