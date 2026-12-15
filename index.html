@@ -213,6 +213,13 @@ section.view[hidden]{display:none}
 </main>
 
 <style>
+#back{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;min-height:48px;padding:8px 18px 8px 14px;border-radius:999px;border:1px solid #5a1416;background:var(--red);color:#fff;font-weight:700;font-size:16px;box-shadow:0 6px 18px rgba(0,0,0,.5);display:inline-flex;align-items:center;gap:6px}
+#back[hidden]{display:none}
+main{padding-bottom:96px}
+</style>
+<button id="back" hidden aria-label="前の画面に戻る"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>戻る</button>
+
+<style>
 #sheet{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;justify-content:center}
 #sheet[hidden]{display:none}
 .panel{background:var(--bg2);border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;width:min(760px,100%);max-height:88vh;display:flex;flex-direction:column;transform:translateY(24px);opacity:0;transition:transform .2s,opacity .2s}
@@ -265,9 +272,15 @@ function tab(t){
     $('#t-'+id).setAttribute('aria-selected',id===t);$('#'+v).hidden=id!==t}
   $('#years').style.display=t==='year'?'':'none';
 }
-function go(h){location.hash=h}
+const stack=[];let backing=false;
+function go(h){if(stack.length)stack[stack.length-1].sy=scrollY;location.hash=h}
 function route(){
-  const h=location.hash.slice(1);
+  const h=location.hash.slice(1)||'y'+cur;
+  let restore=0;
+  if(backing){backing=false;restore=stack.length?stack[stack.length-1].sy:0}
+  else if(!stack.length||stack[stack.length-1].h!==h)stack.push({h,sy:0});
+  $('#back').hidden=stack.length<2;
+  setTimeout(()=>{if(restore!=null)scrollTo({top:restore})},0);
   if(h==='combo'){tab('combo');renderCombo()}
   else if(h==='history'){tab('hist')}
   else if(h==='records'){tab('rec')}
@@ -364,12 +377,12 @@ function openSheet(n){
   lastFocus=document.activeElement;
   $('#sh-body').innerHTML=profile(n);$('#sh-body').scrollTop=0;
   $('#sheet').hidden=false;document.body.style.overflow='hidden';
-  requestAnimationFrame(()=>$('#sheet').classList.add('on'));
+  requestAnimationFrame(()=>$('#sheet').classList.add('on'));$('#back').hidden=false;
   $('#sh-close').focus();
 }
 function closeSheet(){
   if($('#sheet').hidden)return;
-  $('#sheet').classList.remove('on');$('#sheet').hidden=true;document.body.style.overflow='';
+  $('#sheet').classList.remove('on');$('#sheet').hidden=true;document.body.style.overflow='';$('#back').hidden=stack.length<2;
   if(lastFocus&&lastFocus.isConnected)lastFocus.focus();
 }
 
@@ -470,6 +483,11 @@ $('#t-hist').onclick=()=>go('history');
 $('#t-rec').onclick=()=>go('records');
 $('#q').addEventListener('input',renderCombo);
 addEventListener('hashchange',route);
+$('#back').onclick=()=>{
+  if(!$('#sheet').hidden){closeSheet();return}
+  if(stack.length<2)return;
+  stack.pop();backing=true;location.hash=stack[stack.length-1].h;
+};
 addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 renderHist();
 renderRec();
