@@ -148,7 +148,17 @@ section.view[hidden]{display:none}
 <style>
 .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 @media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}}
-.kings{margin-top:12px;display:grid;gap:6px}
+.kings{margin-top:12px;display:grid;gap:8px}
+.ky{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;padding:10px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.ky>.y{align-self:start;font-family:"Dela Gothic One",sans-serif;color:var(--gold);font-size:17px;padding-top:1px}
+.ky>.y small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:12px;color:var(--dim)}
+.pl{display:grid;gap:8px}
+.pe{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:2px 8px;align-items:baseline}
+.pe .md{font-size:12px;font-weight:700;padding:1px 0;border-radius:999px;white-space:nowrap;text-align:center}
+.pe .md.p1{background:var(--gold);color:#1a0b0c}.pe .md.p2{background:#c9ced6;color:#1a0b0c}.pe .md.p3{background:#c98a4b;color:#1a0b0c}
+.pe .nm{font-weight:700;font-size:16px;overflow-wrap:anywhere}
+.pe .mt{grid-column:2;font-size:13px;color:var(--dim);display:flex;flex-wrap:wrap;gap:2px 10px}
+@media(max-width:560px){.ky{grid-template-columns:minmax(0,1fr);gap:6px}.ky>.y{display:flex;align-items:baseline;gap:8px}.ky>.y small{display:inline}}
 .king{display:grid;grid-template-columns:3.4em minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:15px}
 .king .y{font-family:"Dela Gothic One",sans-serif;color:var(--gold)}
 .king .s{color:var(--dim);font-size:13px;text-align:end}
@@ -161,7 +171,9 @@ section.view[hidden]{display:none}
 </style>
 <section class="view" id="v-hist" hidden>
   <div class="hgrid">
-    <div><h2 style="font-size:24px">歴代王者</h2><div class="kings" id="kings"></div></div>
+    <div><h2 style="font-size:24px" id="ktitle">歴代優勝</h2>
+      <div class="seg" role="group" aria-label="表示する順位"><button id="kp1" aria-pressed="true">優勝</button><button id="kp2" aria-pressed="false">準優勝まで</button><button id="kp3" aria-pressed="false">3位まで</button></div>
+      <div class="kings" id="kings"></div></div>
     <div>
       <h2 style="font-size:24px">決勝進出回数</h2><div id="mostF"></div>
       <h2 style="font-size:24px;margin-top:28px">準決勝進出回数</h2><div id="mostS"></div>
@@ -506,7 +518,19 @@ function renderRec(){
 }
 
 function renderHist(){
-  $('#kings').innerHTML=Y.map(y=>{const w=y.fin.find(f=>f.rank===1);return `<div class="king"><span class="y">${y.y}</span><span>${w?cl(w.name):'<span style="color:var(--dim)">12/20決勝</span>'}${w&&w.rev?' <span class="tag rv">敗者復活</span>':''}</span><span class="s">${w?`${w.score}点・${w.votes??'—'}票`:''}</span></div>`}).join('');
+  let kp=1;try{kp=+localStorage.getItem('m1-kp')||1}catch(e){}
+  const KT=['歴代優勝','歴代優勝・準優勝','歴代優勝・準優勝・3位'],ML=['優勝','準優勝','3位'];
+  const ent=(y,f)=>{const j=y.fin.reduce((s,x)=>s+(x.votes||0),0);
+    const mt=[f.formed?`結成${y.y-f.formed}年（${f.formed}年結成）`:'',f.office?esc(f.office):'',f.score!=null?`1st ${f.score}点（${f.fr}位）`:'',f.votes!=null&&y.y!==2001?`最終決戦 ${f.votes}票／${j}人`:f.votes!=null?`最終決戦 ${f.votes}票`:'',f.rev?'敗者復活':''].filter(Boolean).map(x=>`<span>${x}</span>`).join('');
+    return `<div class="pe"><span class="md p${f.rank}">${ML[f.rank-1]}</span><span class="nm">${cl(f.name)}</span><div class="mt">${mt}</div></div>`};
+  const drawK=()=>{
+    $('#ktitle').textContent=KT[kp-1];
+    for(let i=1;i<=3;i++)$('#kp'+i).setAttribute('aria-pressed',i===kp);
+    $('#kings').innerHTML=Y.map(y=>{const fs=y.fin.filter(f=>f.rank&&f.rank<=kp).sort((a,b)=>a.rank-b.rank);
+      return `<div class="ky"><button class="y lnk" data-y="${y.y}" style="text-decoration:none;text-align:start">${y.y}<small>第${y.e}回</small></button><div class="pl">${fs.length?fs.map(f=>ent(y,f)).join(''):'<span style="color:var(--dim)">決勝は12月20日</span>'}</div></div>`}).join('');
+  };
+  for(let i=1;i<=3;i++)$('#kp'+i).onclick=()=>{kp=i;try{localStorage.setItem('m1-kp',i)}catch(e){}drawK()};
+  drawK();
   const rank=(key,id,gold)=>{const arr=names.map(n=>[n,Object.keys(C[n][key]).length]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'ja')).slice(0,15),m=arr[0][1];
     $(id).innerHTML=arr.map(([n,v])=>`<div class="rank"><div>${cl(n)}</div><div class="bar"><i class="${gold?'g':''}" style="width:${v/m*100}%"></i></div><div class="n">${v}</div></div>`).join('')};
   rank('fin','#mostF',true);rank('semi','#mostS',false);

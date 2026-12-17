@@ -28,6 +28,16 @@ for i,(y,(d,e,j,rows,rev)) in enumerate(sorted(old.items())):
         fr=1+sum(1 for r in rows if r[1]>s)
         Y[y]["finalists"].append(dict(order=None,name=N(n),office="",formed=None,score=s,fr_rank=fr,final_votes=v,rank=k+1,revival=(N(n)==N(rev) if rev else False)))
 # entries/dates for old era: only verified ones kept
+# 2001〜2010年の上位3組の当時の所属と結成年（優勝者一覧の記事、各コンビの紹介記事などで確認）
+OLD_INFO={"中川家":("吉本",1992),"ハリガネロック":("吉本",1995),"アメリカザリガニ":("松竹芸能",1994),"ますだおかだ":("松竹芸能",1993),
+ "フットボールアワー":("吉本",1999),"笑い飯":("吉本",2000),"アンタッチャブル":("人力舎",1994),"南海キャンディーズ":("吉本",2003),
+ "麒麟":("吉本",1999),"ブラックマヨネーズ":("吉本",1998),"チュートリアル":("吉本",1998),"サンドウィッチマン":("フラットファイヴ",1998),
+ "トータルテンボス":("吉本",1998),"キングコング":("吉本",1999),"NON STYLE":("吉本",2000),"オードリー":("ケイダッシュステージ",2000),
+ "ナイツ":("マセキ芸能社",2000),"パンクブーブー":("吉本",2001),"スリムクラブ":("吉本",2005)}
+for y in Y:
+    for f in Y[y]["finalists"]:
+        if f["rank"] and f["rank"]<=3 and f["name"] in OLD_INFO and not f["office"]:
+            f["office"],f["formed"]=OLD_INFO[f["name"]]
 for y in Y: Y[y]["entries"]=None; Y[y]["date"]=None
 Y[2009]["entries"]=4629; Y[2009]["date"]="2009-12-20"
 Y[2001]["note"]="第1回は審査方式が他年度と異なる（出典の得票をそのまま記載）"
