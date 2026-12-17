@@ -56,7 +56,7 @@ header::before{content:"";position:absolute;inset:0;background:repeating-conic-g
     <div class="tabs" role="tablist">
       <button role="tab" id="t-year" aria-selected="true">大会別</button>
       <button role="tab" id="t-combo" aria-selected="false">コンビ</button>
-      <button role="tab" id="t-hist" aria-selected="false">歴代優勝</button>
+      <button role="tab" id="t-hist" aria-selected="false">歴代</button>
       <button role="tab" id="t-rec" aria-selected="false">記録・Tips</button>
     </div>
     <div class="years" id="years" aria-label="年度"></div>
@@ -148,18 +148,7 @@ section.view[hidden]{display:none}
 <style>
 .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 @media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}}
-.kgrid{margin-top:14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
-.kc{background:linear-gradient(160deg,#2c0709,#170708);border:1px solid #4a1214;border-radius:16px;padding:14px 16px 16px;display:grid;gap:8px}
-.kc.todo{background:var(--card);border-style:dashed}
-.kc .hd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.kc .yy{font-family:"Dela Gothic One",sans-serif;font-size:28px;line-height:1;color:var(--gold)}
-.kc .hd button.lnk{font-size:14px;color:var(--dim)}
-.kc .nm{font-family:"Dela Gothic One",sans-serif;font-size:clamp(24px,6vw,30px);line-height:1.15;overflow-wrap:anywhere}
-.kc .nm .lnk{text-decoration-thickness:2px}
-.kc .inf{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px;color:var(--dim)}
-.kc .inf b{color:var(--ink);font-weight:700}
-.kc .ru{border-top:1px solid #4a1214;padding-top:8px;font-size:14px;color:var(--dim);display:grid;gap:2px}
-.kc .ru span b{color:var(--ink);font-weight:400}
+.kings{margin-top:12px;display:grid;gap:6px}
 .king{display:grid;grid-template-columns:3.4em minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:15px}
 .king .y{font-family:"Dela Gothic One",sans-serif;color:var(--gold)}
 .king .s{color:var(--dim);font-size:13px;text-align:end}
@@ -171,13 +160,12 @@ section.view[hidden]{display:none}
 .src{color:var(--dim);font-size:13px;margin-top:36px;border-top:1px solid var(--line);padding-top:14px}
 </style>
 <section class="view" id="v-hist" hidden>
-  <h2 style="font-size:28px">歴代優勝</h2>
-  <p class="lead" id="ksum" style="color:var(--dim);margin:6px 0 0"></p>
-  <div class="seg" role="group" aria-label="並び順"><button id="k-new" aria-pressed="true">新しい順</button><button id="k-old" aria-pressed="false">古い順</button></div>
-  <div class="kgrid" id="kings"></div>
-  <div class="hgrid" style="margin-top:40px">
-    <div><h2 style="font-size:24px">決勝進出回数</h2><div id="mostF"></div></div>
-    <div><h2 style="font-size:24px">準決勝進出回数</h2><div id="mostS"></div></div>
+  <div class="hgrid">
+    <div><h2 style="font-size:24px">歴代王者</h2><div class="kings" id="kings"></div></div>
+    <div>
+      <h2 style="font-size:24px">決勝進出回数</h2><div id="mostF"></div>
+      <h2 style="font-size:24px;margin-top:28px">準決勝進出回数</h2><div id="mostS"></div>
+    </div>
   </div>
 </section>
 <style>
@@ -313,7 +301,7 @@ function view(h){
   else if(h==='records'){tab('rec')}
   else{const m=h.match(/^y(\d{4})$/);if(m&&byYear[+m[1]])cur=+m[1];tab('year');renderYear()}
 }
-const TITLE={combo:'コンビ検索',history:'歴代優勝',records:'記録・Tips'};
+const TITLE={combo:'コンビ検索',history:'歴代',records:'記録・Tips'};
 function route(){
   let h=location.hash.slice(1);
   if(!h)h=stack.length?stack[0].h:'y'+cur;
@@ -518,23 +506,7 @@ function renderRec(){
 }
 
 function renderHist(){
-  const card=y=>{
-    const w=y.fin.find(f=>f.rank===1);
-    const hd=`<div class="hd"><span class="yy">${y.y}</span><button class="lnk" data-y="${y.y}">第${y.e}回大会 ›</button></div>`;
-    if(!w)return `<article class="kc todo">${hd}<div class="nm" style="color:var(--dim)">決勝は12月20日</div><div class="inf">決勝進出：${y.fin.map(f=>esc(f.name)).join('、')}＋敗者復活1組</div></article>`;
-    const j=y.fin.reduce((s,f)=>s+(f.votes||0),0);
-    const nth=Object.keys(C[w.name].fin).map(Number).filter(v=>v<=y.y).length;
-    const tags=[w.rev?'<span class="tag rv">敗者復活</span>':'',nth===1?'<span class="tag">初の決勝で優勝</span>':`<span class="tag">決勝${nth}回目</span>`,(()=>{const k=Y.filter(v=>v.y<=y.y&&v.fin.some(f=>f.rank===1&&f.name===w.name)).length;if(k<2)return '';const prev=Y.find(v=>v.y===y.y-1);const rp=prev&&prev.fin.some(f=>f.rank===1&&f.name===w.name);return `<span class="tag g">${k}回目の優勝${rp?'（連覇）':''}</span>`})()].join(' ');
-    const inf=[`1st <b>${w.score}点</b>（${w.fr}位）`,w.votes!=null?`最終決戦 <b>${w.votes}票</b>／${j}人`:'',w.formed?`${w.formed}年結成（${y.y-w.formed}年）`:'',w.office?esc(w.office):''].filter(Boolean).map(x=>`<span>${x}</span>`).join('');
-    const ru=y.fin.filter(f=>f.rank===2||f.rank===3).sort((a,b)=>a.rank-b.rank).map(f=>`<span>${f.rank===2?'準優勝':'3位'}：<b>${cl(f.name)}</b>${f.votes!=null?`（${f.votes}票）`:''}</span>`).join('');
-    return `<article class="kc">${hd}<div class="nm">${cl(w.name)}</div><div>${tags}</div><div class="inf">${inf}</div>${ru?`<div class="ru">${ru}</div>`:''}</article>`};
-  const W2={};for(const y of Y){const w=y.fin.find(f=>f.rank===1);if(w)W2[w.name]=(W2[w.name]||0)+1}
-  const done=Y.filter(y=>y.fin.some(f=>f.rank===1));
-  $('#ksum').textContent=`全${done.length}大会・${Object.keys(W2).length}組。${Object.entries(W2).filter(([,v])=>v>1).map(([n,v])=>`${n}が${v}回優勝`).join('、')}。`;
-  let newest=true;
-  const draw=()=>{$('#kings').innerHTML=(newest?[...Y].reverse():Y).map(card).join('');$('#k-new').setAttribute('aria-pressed',newest);$('#k-old').setAttribute('aria-pressed',!newest)};
-  $('#k-new').onclick=()=>{newest=true;draw()};$('#k-old').onclick=()=>{newest=false;draw()};
-  draw();
+  $('#kings').innerHTML=Y.map(y=>{const w=y.fin.find(f=>f.rank===1);return `<div class="king"><span class="y">${y.y}</span><span>${w?cl(w.name):'<span style="color:var(--dim)">12/20決勝</span>'}${w&&w.rev?' <span class="tag rv">敗者復活</span>':''}</span><span class="s">${w?`${w.score}点・${w.votes??'—'}票`:''}</span></div>`}).join('');
   const rank=(key,id,gold)=>{const arr=names.map(n=>[n,Object.keys(C[n][key]).length]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'ja')).slice(0,15),m=arr[0][1];
     $(id).innerHTML=arr.map(([n,v])=>`<div class="rank"><div>${cl(n)}</div><div class="bar"><i class="${gold?'g':''}" style="width:${v/m*100}%"></i></div><div class="n">${v}</div></div>`).join('')};
   rank('fin','#mostF',true);rank('semi','#mostS',false);
