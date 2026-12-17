@@ -12,7 +12,14 @@ from collections import defaultdict
 root = pathlib.Path(__file__).resolve().parent.parent
 OFFICE = {"吉本興業": "吉本", "よしもとクリエイティブ・エージェンシー": "吉本", "サンミュージックプロダクション": "サンミュージック",
           "ワタナベエンターテインメント": "ワタナベ", "ソニー・ミュージックアーティスツ": "SMA", "太田プロダクション": "太田プロ",
-          "プロダクション人力舎": "人力舎", "プロダクション人力舎/SMA": "人力舎/SMA"}
+          "プロダクション人力舎": "人力舎", "プロダクション人力舎/SMA": "人力舎/SMA", "サンミュージック": "サンミュージック"}
+def short(o):
+    o = o.strip()
+    if "吉本" in o or o.startswith("よしもとクリエイティブ"):
+        return "吉本"
+    return OFFICE.get(o, o)
+
+
 # 2026年：お笑いナタリー（2026年12月）で人力舎所属と確認
 EXTRA = {(2026, "真空ジェシカ"): ("人力舎", None), (2026, "しんみ"): ("人力舎", None)}
 
@@ -31,7 +38,29 @@ for line in (root / "data/info_raw/semis_wiki.txt").read_text(encoding="utf-8").
     name = unicodedata.normalize("NFKC", name).strip()
     if "/" in name and name.index("/") <= 4:  # 「テ/天竺鼠」のような索引の頭文字を外す
         name = name.split("/", 1)[1]
-    dated.setdefault((int(yr), name), (OFFICE.get(office, office), int(formed)))
+    dated.setdefault((int(yr), name), (short(office), int(formed)))
+# M-1公式サイトのコンビページ（2026年12月取得）：所属は2026年大会のもの
+for line in (root / "data/info_raw/official_2026.txt").read_text(encoding="utf-8").splitlines():
+    if not line or line.startswith("#"):
+        continue
+    name, formed, office = line.split("|")
+    dated[(2026, name)] = (short(office), int(formed))
+# 各コンビのWikipedia記事（weblio経由）：結成年はどの年にも使い、所属は記事の版の年の大会にだけ使う
+entries = defaultdict(set)
+for y in D:
+    for n in set(y.get("qf", [])) | {s["name"] for s in y["semis"]}:
+        entries[n].add(y["year"])
+wiki_formed = {}
+for line in (root / "data/info_raw/wiki_combos.txt").read_text(encoding="utf-8").splitlines():
+    if not line or line.startswith("#"):
+        continue
+    name, formed, office, ver = (line.split("|") + ["", "", ""])[:4]
+    if formed:
+        wiki_formed[name] = int(formed)
+    if office and ver:
+        vy = int(ver[:4])
+        if vy in entries[name] and (vy, name) not in dated:
+            dated[(vy, name)] = (short(office), int(formed) if formed else None)
 for k, v in EXTRA.items():
     o, f = dated.get(k, (None, None))
     dated[k] = (v[0] or o, v[1] or f)
@@ -47,7 +76,7 @@ def formed_for(n, yr):
         return dated[(yr, n)][1]
     if formed_by[n]:
         return formed_by[n][max(formed_by[n])]  # いちばん新しい資料の値
-    return None
+    return wiki_formed.get(n)
 
 
 total = withf = witho = 0
