@@ -61,6 +61,17 @@ for line in (root / "data/info_raw/wiki_combos.txt").read_text(encoding="utf-8")
         vy = int(ver[:4])
         if vy in entries[name] and (vy, name) not in dated:
             dated[(vy, name)] = (short(office), int(formed) if formed else None)
+# M-1公式サイトの各コンビページ（2026年12月取得）：結成年はどの年にも使い（ほかの資料より優先）、
+# 所属はページに載っている最新の出場年の大会にだけ使う（エントリーのたびに更新されるため）
+official_formed = {}
+for line in (root / "data/info_raw/official_more.txt").read_text(encoding="utf-8").splitlines():
+    if not line or line.startswith("#"):
+        continue
+    name, formed, office, cid, last = line.split("|")
+    if formed:
+        official_formed[name] = int(formed)
+    if office and cid != "0" and int(last) in entries[name] and (int(last), name) not in dated:
+        dated[(int(last), name)] = ("/".join(short(o) for o in office.split("/")), int(formed) if formed else None)
 for k, v in EXTRA.items():
     o, f = dated.get(k, (None, None))
     dated[k] = (v[0] or o, v[1] or f)
@@ -72,6 +83,8 @@ for (yr, n), (o, f) in dated.items():
 
 
 def formed_for(n, yr):
+    if n in official_formed:
+        return official_formed[n]
     if (yr, n) in dated and dated[(yr, n)][1]:
         return dated[(yr, n)][1]
     if formed_by[n]:
