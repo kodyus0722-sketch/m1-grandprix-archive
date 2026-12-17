@@ -3,6 +3,7 @@
 所属は、その年の資料で確かめられたものだけを入れる。
   - 決勝進出者：m1_data.json の決勝データ（各年の記事）
   - 準決勝敗退組（2015〜2025年）：data/info_raw/semis_wiki.txt（各年のWikipedia記事の敗者復活戦の表）
+  - 準々決勝出場組（2015〜2025年）：data/qf_office/*.txt（M-1公式サイトの各年の準々決勝「日程・結果」ページの出場者一覧）
   - EXTRA：個別の記事で確かめたもの
 結成年は変わらない情報なので、ほかの年の資料で分かっていれば、その年にも入れる。
 """
@@ -39,6 +40,29 @@ for line in (root / "data/info_raw/semis_wiki.txt").read_text(encoding="utf-8").
     if "/" in name and name.index("/") <= 4:  # 「テ/天竺鼠」のような索引の頭文字を外す
         name = name.split("/", 1)[1]
     dated.setdefault((int(yr), name), (short(office), int(formed)))
+# M-1公式サイトの各年の準々決勝「日程・結果」ページ（archive/YYYY/schedule/detail.html）の出場者一覧
+# 「コンビ名（所属）」：上の資料にない組の所属に使う。
+# 公式サイトはコンビ名・所属を現在のコンビ情報で表示するので、改名した組は当時の名前に読み替える。
+QF_ALIAS = {"天狗": "てんぐ", "しゃもじ": "ハンジロウ", "ニュークレープ": "にゅ~くれ~ぷ", "ラフレクラン": "コットン",
+            "いなかのくるま": "翠星チークダンス", "ムネタ": "サツキ", "しかない世代": "ヤングタウン",
+            "まちるだ": "マチルダ", "牛ぺぺ": "牛ペペ"}
+QF_RENAMED = [("令和ロマン", 2018, "魔人無骨"), ("カーネーション", 2023, "THIS IS パン"),
+              ("ちょんまげラーメン", 2024, "インディアンス")]
+qf_names = {y["year"]: set(y.get("qf", [])) for y in D}
+qf_office_unmatched = []
+for f in sorted((root / "data/qf_office").glob("*.txt")):
+    yr = int(f.stem)
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        name, office = line.split("|")
+        name = unicodedata.normalize("NFKC", name).replace("\ufe0e", "")
+        cands = [name, QF_ALIAS.get(name, name)] + [old for new, until, old in QF_RENAMED if name == new and yr <= until]
+        hits = [n for n in cands if n in qf_names.get(yr, ())]
+        if not hits:
+            qf_office_unmatched.append(f"{yr} {name}")
+        for n in hits:
+            dated.setdefault((yr, n), ("/".join(short(o) for o in office.split("/")), None))
 # M-1公式サイトのコンビページ（2026年12月取得）：所属は2026年大会のもの
 for line in (root / "data/info_raw/official_2026.txt").read_text(encoding="utf-8").splitlines():
     if not line or line.startswith("#"):
@@ -108,3 +132,5 @@ for y in D:
     y["info"] = info
 path.write_text(json.dumps(D, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"準々決勝の延べ{total}組のうち、結成年あり {withf}、当時の所属あり {witho}")
+if qf_office_unmatched:
+    print("準々決勝の公式一覧で照合できなかった組:", ", ".join(qf_office_unmatched))
