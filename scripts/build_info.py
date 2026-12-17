@@ -48,6 +48,13 @@ QF_ALIAS = {"天狗": "てんぐ", "しゃもじ": "ハンジロウ", "ニュー
             "まちるだ": "マチルダ", "牛ぺぺ": "牛ペペ"}
 QF_RENAMED = [("令和ロマン", 2018, "魔人無骨"), ("カーネーション", 2023, "THIS IS パン"),
               ("ちょんまげラーメン", 2024, "インディアンス")]
+# 公式の所属は現在のものなので、当時と違う組は overrides.tsv（各組のWikipedia記事の移籍歴などで確認）で当時の所属に直す
+QF_OVERRIDE = {}
+for line in (root / "data/qf_office/overrides.tsv").read_text(encoding="utf-8").splitlines():
+    if line and not line.startswith("#"):
+        yr, name, office, _src = line.split("\t")
+        QF_OVERRIDE[(int(yr), unicodedata.normalize("NFKC", name))] = office
+qf_override_used = set()
 qf_names = {y["year"]: set(y.get("qf", [])) for y in D}
 qf_office_unmatched = []
 for f in sorted((root / "data/qf_office").glob("*.txt")):
@@ -61,6 +68,9 @@ for f in sorted((root / "data/qf_office").glob("*.txt")):
         hits = [n for n in cands if n in qf_names.get(yr, ())]
         if not hits:
             qf_office_unmatched.append(f"{yr} {name}")
+        if (yr, name) in QF_OVERRIDE:
+            office = QF_OVERRIDE[(yr, name)]
+            qf_override_used.add((yr, name))
         for n in hits:
             dated.setdefault((yr, n), ("/".join(short(o) for o in office.split("/")), None))
 # M-1公式サイトのコンビページ（2026年12月取得）：所属は2026年大会のもの
@@ -132,5 +142,7 @@ for y in D:
     y["info"] = info
 path.write_text(json.dumps(D, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"準々決勝の延べ{total}組のうち、結成年あり {withf}、当時の所属あり {witho}")
+if set(QF_OVERRIDE) - qf_override_used:
+    print("使われなかった補正:", sorted(set(QF_OVERRIDE) - qf_override_used))
 if qf_office_unmatched:
     print("準々決勝の公式一覧で照合できなかった組:", ", ".join(qf_office_unmatched))
