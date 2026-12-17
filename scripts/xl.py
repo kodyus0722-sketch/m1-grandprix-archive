@@ -44,8 +44,9 @@ for y in D:
         if n in fin: r=("優勝" if fin[n]["rank"]==1 else (f"決勝{fin[n]['rank']}位" if fin[n]["rank"] else "決勝進出"))
         elif n in sem: r="準決勝"+("（ワイルドカード）" if sem[n]["wildcard"] else "")
         else: r="準々決勝敗退"
-        rows.append([y["year"],n,r])
-sheet(wb.create_sheet(),"準々決勝進出者",["年","コンビ名","最終到達"],rows,[7,24,20])
+        o,fm=(y.get("info",{}).get(n) or [None,None])
+        rows.append([y["year"],n,r,fm,(y["year"]-fm) if fm else None,o])
+sheet(wb.create_sheet(),"準々決勝進出者",["年","コンビ名","最終到達","結成年","結成年数","所属（当時）"],rows,[7,24,20,8,8,18])
 # コンビ別戦績
 C=defaultdict(lambda:{"semi":[],"fin":[]})
 for y in D:
