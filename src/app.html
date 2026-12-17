@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>M-1グランプリ全記録</title>
-<meta name="claude:search" content="M-1グランプリの2001年から2026年までの大会データを見られるアプリ。年度を選ぶと決勝の順位・点数・最終決戦の票と準決勝進出者が表示され、コンビ名をタップするとその場で歴代の成績表が開き、公式サイトのコンビ情報へもリンクする。歴代最高得点・出番順・敗者復活組の成績などの記録とTipsのページもある。黒と赤の舞台に金色のアクセントの画面で、漫才の賞レースの成績表・データベースのようなもの。">
+<meta name="claude:search" content="M-1グランプリの2001年から2026年までの大会データを見られるアプリ。年度を選ぶと決勝の順位・点数・最終決戦の票と準決勝進出者が表示され、コンビ名をタップするとその場で歴代の成績表が開き、公式サイトのコンビ情報へもリンクする。歴代最高得点・出番順・敗者復活組の成績などの記録とTipsのページもある。2015年以降の準々決勝の出場者一覧もある。黒と赤の舞台に金色のアクセントの画面で、漫才の賞レースの成績表・データベースのようなもの。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -41,8 +41,9 @@ header::before{content:"";position:absolute;inset:0;background:repeating-conic-g
 .top{position:relative;display:flex;align-items:flex-end;gap:12px;padding-block:22px 12px}
 .logo{font-size:clamp(40px,9vw,64px);color:var(--gold);letter-spacing:-.02em;text-shadow:0 2px 0 #7a0a0a}
 .logo span{color:var(--ink);font-size:.38em;display:block;letter-spacing:0;text-shadow:none;margin-top:4px}
-.tabs{position:relative;display:flex;gap:6px;padding-bottom:12px}
-.tabs button{flex:1;padding-inline:4px;min-height:44px;border:1px solid var(--line);background:rgba(0,0,0,.35);border-radius:999px;font-weight:700;font-size:15px}
+.tabs{position:relative;display:flex;gap:6px;padding-bottom:12px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1 0 auto;padding-inline:9px;min-height:44px;border:1px solid var(--line);background:rgba(0,0,0,.35);border-radius:999px;font-weight:700;font-size:14px}
 .tabs button[aria-selected=true]{background:var(--red);border-color:var(--red)}
 .years{position:relative;display:flex;gap:6px;overflow-x:auto;padding:4px 0 16px;scrollbar-width:none}
 .years::-webkit-scrollbar{display:none}
@@ -57,6 +58,7 @@ header::before{content:"";position:absolute;inset:0;background:repeating-conic-g
       <button role="tab" id="t-year" aria-selected="true">大会別</button>
       <button role="tab" id="t-combo" aria-selected="false">コンビ</button>
       <button role="tab" id="t-hist" aria-selected="false">歴代</button>
+      <button role="tab" id="t-qf" aria-selected="false">準々決勝</button>
       <button role="tab" id="t-rec" aria-selected="false">記録・Tips</button>
     </div>
     <div class="years" id="years" aria-label="年度"></div>
@@ -125,8 +127,8 @@ section.view[hidden]{display:none}
 .hits{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .prof{margin-top:22px}
 .prof .name{font-size:clamp(32px,7vw,48px)}
-.pstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
-@media(max-width:520px){.pstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pstats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:14px}
+@media(max-width:520px){.pstats{grid-template-columns:repeat(2,minmax(0,1fr))}.pstats .stat:first-child{grid-column:1/-1}}
 .tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;margin-top:12px}
 .yr{border-radius:10px;border:1px solid var(--line);padding:6px 4px;text-align:center;font-size:12px;color:#6d5650;min-height:56px;background:transparent}
 .yr b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:15px;color:inherit}
@@ -134,6 +136,7 @@ section.view[hidden]{display:none}
 .yr.f{color:#1a0b0c;background:var(--gold2);border-color:var(--gold2)}
 .yr.c{color:#1a0b0c;background:var(--gold);border-color:var(--gold)}
 .yr.r{color:var(--ink);background:var(--red);border-color:var(--red)}
+.yr.q{color:var(--dim);border-style:dashed;border-color:var(--dim)}
 .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--dim);margin-top:8px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}
 .empty{color:var(--dim);margin-top:16px}
@@ -212,6 +215,32 @@ section.view[hidden]{display:none}
 .tips li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px;font-size:15px}
 .tips li b{color:var(--gold2)}
 </style>
+<style>
+#qyears{display:flex;gap:6px;overflow-x:auto;padding:4px 0 6px;margin-top:10px;scrollbar-width:none}
+#qyears::-webkit-scrollbar{display:none}
+#qyears button{flex:none;min-width:58px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:15px}
+#qyears button[aria-pressed=true]{background:var(--gold);color:#1a0b0c;border-color:var(--gold)}
+.funnel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.funnel .stat b{font-size:26px}
+.qctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.qctl input{flex:1 1 220px;min-height:44px;font-size:16px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:8px 12px}
+.qg{margin-top:18px}
+.qg h3{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:15px;color:var(--dim);margin-bottom:8px}
+.chip .r{font-size:12px;font-weight:700;padding:0 6px;border-radius:999px;background:var(--gold);color:#1a0b0c}
+.chip .nw{font-size:11px;font-weight:700;color:var(--gold2);border:1px solid var(--gold2);border-radius:4px;padding:0 4px}
+</style>
+<section class="view" id="v-qf" hidden>
+  <h2 style="font-size:28px">準々決勝の出場者</h2>
+  <p class="lead" style="color:var(--dim);margin:6px 0 0">2015年以降の各大会で準々決勝に出たコンビ。名前をタップすると成績表が開きます。</p>
+  <div id="qyears" aria-label="年度"></div>
+  <div class="funnel" id="qfun"></div>
+  <div class="qctl">
+    <input id="qq" type="search" placeholder="この年の出場者から探す" autocomplete="off" aria-label="この年の出場者から探す">
+    <div class="seg" role="group" aria-label="表示する組" style="margin-top:0"><button id="qa" aria-pressed="true">全員</button><button id="qs" aria-pressed="false">準決勝以上</button><button id="qx" aria-pressed="false">準々決勝敗退</button></div>
+  </div>
+  <div id="qlist"></div>
+  <p class="note" id="qnote"></p>
+</section>
 <section class="view" id="v-rec" hidden>
   <h2 style="font-size:28px">記録・Tips</h2>
   <nav class="jump" aria-label="記録の目次">
@@ -233,7 +262,7 @@ section.view[hidden]{display:none}
   <div class="rec" id="r-entry"><h2>エントリー数の推移</h2><p class="lead">記録がある大会のみ。</p><div id="entry"></div></div>
   <div class="rec" id="r-tips"><h2>M-1 Tips</h2><ul class="tips" id="tips"></ul></div>
 </section>
-<p class="src">出典：M-1グランプリ公式サイトのアーカイブ、各大会のWikipedia記事、報道。2001〜2010年の出番・所属・結成年は未収録。2026年は決勝（12月20日）前のデータ。点数は審査員の人数が年によって違うため、年をまたいだ比較には注意。</p>
+<p class="src">出典：M-1グランプリ公式サイトのアーカイブ、各大会のWikipedia記事、報道（準々決勝の出場者はお笑いナタリー、オリコンなどの発表）。2001〜2010年の出番・所属・結成年は未収録。2026年は決勝（12月20日）前のデータ。点数は審査員の人数が年によって違うため、年をまたいだ比較には注意。</p>
 </main>
 
 <style>
@@ -276,8 +305,9 @@ const cl=n=>`<button class="lnk" data-c="${esc(n)}">${esc(n)}</button>`;
 // combo index
 const C={};
 for(const y of Y){
-  for(const s of y.s){(C[s[0]]??={semi:{},fin:{}}).semi[y.y]=s[1]+(s[2]?'（ワイルドカード）':'')}
-  for(const f of y.fin){(C[f.name]??={semi:{},fin:{}}).fin[y.y]=f}
+  for(const q of y.q||[]){(C[q]??={semi:{},fin:{},qf:{}}).qf[y.y]=true}
+  for(const s of y.s){(C[s[0]]??={semi:{},fin:{},qf:{}}).semi[y.y]=s[1]+(s[2]?'（ワイルドカード）':'')}
+  for(const f of y.fin){(C[f.name]??={semi:{},fin:{},qf:{}}).fin[y.y]=f}
 }
 const names=Object.keys(C);
 
@@ -285,7 +315,7 @@ const names=Object.keys(C);
 $('#years').innerHTML=Y.map((y,i)=>(y.y===2015?'<span class="gap">中断</span>':'')+`<button data-y="${y.y}">${y.y}</button>`).join('');
 
 function tab(t){
-  for(const [id,v] of [['year','v-year'],['combo','v-combo'],['hist','v-hist'],['rec','v-rec']]){
+  for(const [id,v] of [['year','v-year'],['combo','v-combo'],['hist','v-hist'],['qf','v-qf'],['rec','v-rec']]){
     $('#t-'+id).setAttribute('aria-selected',id===t);$('#'+v).hidden=id!==t}
   $('#years').style.display=t==='year'?'':'none';
 }
@@ -310,10 +340,11 @@ function view(h){
   rendered=h;
   if(h==='combo'){tab('combo');renderCombo()}
   else if(h==='history'){tab('hist')}
+  else if(h==='qf'){tab('qf');renderQF()}
   else if(h==='records'){tab('rec')}
   else{const m=h.match(/^y(\d{4})$/);if(m&&byYear[+m[1]])cur=+m[1];tab('year');renderYear()}
 }
-const TITLE={combo:'コンビ検索',history:'歴代',records:'記録・Tips'};
+const TITLE={combo:'コンビ検索',history:'歴代',qf:'準々決勝の出場者',records:'記録・Tips'};
 function route(){
   let h=location.hash.slice(1);
   if(!h)h=stack.length?stack[0].h:'y'+cur;
@@ -396,7 +427,8 @@ function renderCombo(){
 
 const OFFICIAL={"真空ジェシカ":766,"ヤーレンズ":287,"豪快キャプテン":10102,"しんみ":42928,"ダンビラムーチョ":1511,"ミキ":648,"ジョックロック":18951,"空前メテオ":9803,"アインシュタイン":68,"ヨネダ2000":12971,"めぞん":3822,"ドンデコルテ":9926,"エバース":2751,"たくろう":4021,"ママタルト":4614};
 function profile(n){
-  const c=C[n],fy=Object.keys(c.fin).map(Number),sy=Object.keys(c.semi).map(Number);
+  const c=C[n],fy=Object.keys(c.fin).map(Number),sy=Object.keys(c.semi).map(Number),qy=Object.keys(c.qf).map(Number);
+  const qOnly=qy.filter(y=>!c.semi[y]&&!c.fin[y]);
   const ranks=fy.map(y=>c.fin[y].rank).filter(Boolean);
   const best=ranks.length?Math.min(...ranks):null,wins=ranks.filter(r=>r===1).length;
   const last=fy.sort((a,b)=>b-a).map(y=>c.fin[y]).find(f=>f.office||f.formed);
@@ -406,20 +438,22 @@ function profile(n){
   const cell=y=>{const f=c.fin[y],s=c.semi[y];
     if(f){const cls=f.rank===1?'c':f.rev?'r':'f';return `<button class="yr ${cls}" data-y="${y}" aria-label="${y}年 決勝${f.rank?f.rank+'位':''}"><b>${f.rank?f.rank+'位':'決勝'}</b>${y}</button>`}
     if(s)return `<button class="yr s" data-y="${y}" aria-label="${y}年 準決勝"><b>準決</b>${y}</button>`;
+    if(c.qf[y])return `<button class="yr q" data-y="${y}" aria-label="${y}年 準々決勝"><b>準々</b>${y}</button>`;
     return `<div class="yr"><b>·</b>${y}</div>`};
-  const years=[...new Set([...sy,...fy])].sort((a,b)=>b-a);
+  const years=[...new Set([...sy,...fy,...qOnly])].sort((a,b)=>b-a);
   const res=y=>{const f=c.fin[y];
     if(f){const head=f.rank===1?'<span class="tag g">優勝</span>':f.rank?`決勝 <b>${f.rank}位</b>`:'決勝進出（12/20）';
       const det=[f.rev?'敗者復活から決勝':'',f.score!=null?`ファーストラウンド ${f.score}点（${f.fr}位）`:'',f.votes!=null?`最終決戦 ${f.votes}票`:'',f.order?`出番${f.order}`:''].filter(Boolean).join('、');
       return [head,det]}
+    if(!c.semi[y])return ['準々決勝敗退',''];
     const r=c.semi[y];if(!r.startsWith('準決勝敗退'))return [esc(r),''];return ['準決勝敗退',esc(r.slice(5).split(/[（）]/).filter(Boolean).join('・'))]};
   const rows=years.map(y=>{const [h,d]=res(y);return `<tr><td><button class="lnk" data-y="${y}">${y}</button></td><td>${h}</td><td>${d}</td></tr>`}).join('');
   return `<h2 class="name" id="sh-title">${esc(n)}</h2>${info?`<div class="pinfo">${info}</div>`:''}
-  <div class="pstats">${[['準決勝進出',sy.length+'回'],['決勝進出',fy.length+'回'],['優勝',wins+'回'],['最高順位',best?best+'位':'—']].map(([l,v])=>`<div class="stat"><small>${l}</small><b>${v}</b></div>`).join('')}</div>
+  <div class="pstats">${[['準々決勝進出',qy.length?qy.length+'回':'—'],['準決勝進出',sy.length+'回'],['決勝進出',fy.length+'回'],['優勝',wins+'回'],['最高順位',best?best+'位':(sy.length?'準決勝':qy.length?'準々決勝':'—')]].map(([l,v])=>`<div class="stat"><small>${l}</small><b>${v}</b></div>`).join('')}</div>
   <div class="blk"><h2>大会成績 <small>年をタップでその大会へ</small></h2><div class="scroll"><table class="res"><thead><tr><th>年</th><th>結果</th><th>詳細</th></tr></thead><tbody>${rows}</tbody></table></div></div>
   <div class="blk"><h2>年ごとの到達ラウンド</h2><div class="tl">${Y.map(y=>cell(y.y)).join('')}</div>
-  <div class="legend"><span><i style="background:var(--gold)"></i>優勝</span><span><i style="background:var(--gold2)"></i>決勝</span><span><i style="background:var(--red)"></i>敗者復活で決勝</span><span><i style="background:#2a1513;border:1px solid var(--line)"></i>準決勝</span></div></div>
-  <div class="blk">${link}<p class="note">準決勝より前の回戦（1回戦〜準々決勝）の結果と、メンバーのプロフィールは公式サイトで見られます。</p></div>`;
+  <div class="legend"><span><i style="background:var(--gold)"></i>優勝</span><span><i style="background:var(--gold2)"></i>決勝</span><span><i style="background:var(--red)"></i>敗者復活で決勝</span><span><i style="background:#2a1513;border:1px solid var(--line)"></i>準決勝</span><span><i style="border:1px dashed var(--dim)"></i>準々決勝（2015年〜）</span></div></div>
+  <div class="blk">${link}<p class="note">準々決勝の記録は2015年以降です。1回戦〜3回戦の結果と、メンバーのプロフィールは公式サイトで見られます。</p></div>`;
 }
 function showSheet(n){
   combo=n;save();
@@ -517,6 +551,33 @@ function renderRec(){
   $('#tips').innerHTML=tips.map(t=>`<li>${t}</li>`).join('');
 }
 
+let qcur=2026,qmode='a';
+try{const v=+localStorage.getItem('m1-qy');if(v)qcur=v}catch(e){}
+function renderQF(){
+  const QY=Y.filter(y=>(y.q||[]).length);
+  if(!QY.some(y=>y.y===qcur))qcur=QY[QY.length-1].y;
+  $('#qyears').innerHTML=QY.map(y=>`<button data-qy="${y.y}" aria-pressed="${y.y===qcur}">${y.y}</button>`).join('');
+  {const b=$(`#qyears button[data-qy="${qcur}"]`);if(b)$('#qyears').scrollLeft=b.offsetLeft-$('#qyears').clientWidth/2+b.clientWidth/2}
+  const y=byYear[qcur],fin=Object.fromEntries(y.fin.map(f=>[f.name,f])),sem=Object.fromEntries(y.s.map(s=>[s[0],s]));
+  const prevQ=n=>Y.some(v=>v.y<qcur&&((v.q||[]).includes(n)||v.s.some(s=>s[0]===n)));
+  const items=y.q.map(n=>{const f=fin[n],s=sem[n];
+    const lv=f?3:s?2:1;return {n,lv,f,s,wc:s&&s[2],first:qcur>2015&&!prevQ(n)}});
+  const nf=items.filter(i=>i.lv===3).length,ns=items.filter(i=>i.lv>=2).length;
+  const wc=items.find(i=>i.wc);
+  $('#qfun').innerHTML=[['準々決勝',y.q.length+'組',''],['準決勝',ns+'組',wc?'ワイルドカード1組を含む':''],['決勝',nf+'組',qcur===2026?'＋敗者復活（12/20）':'敗者復活を含む']].map(([l,v,s])=>`<div class="stat"><small>${l}</small><b>${v}</b>${s?`<small>${s}</small>`:''}</div>`).join('');
+  for(const k of ['a','s','x'])$('#q'+k).setAttribute('aria-pressed',k===qmode);
+  const q=$('#qq').value.trim().toLowerCase();
+  const pass=i=>(qmode==='a'||(qmode==='s'?i.lv>=2:i.lv===1))&&(!q||i.n.toLowerCase().includes(q));
+  const chip=i=>{let r='';if(i.f)r=i.f.rank===1?'優勝':i.f.rank?i.f.rank+'位':'決勝';
+    return `<button class="chip${i.lv>=2?' f':''}" data-c="${esc(i.n)}">${esc(i.n)}${r?`<span class="r">${r}</span>`:''}${i.wc?'<span class="tag wc">WC</span>':''}${i.first?'<span class="nw">初</span>':''}</button>`};
+  const by=(a,b)=>a.n.localeCompare(b.n,'ja');
+  const groups=[['決勝進出',items.filter(i=>i.lv===3).sort((a,b)=>(a.f.rank||99)-(b.f.rank||99)||by(a,b))],['準決勝進出',items.filter(i=>i.lv===2).sort(by)],['準々決勝敗退',items.filter(i=>i.lv===1).sort(by)]]
+    .map(([h,a])=>[h,a.filter(pass)]).filter(([,a])=>a.length);
+  $('#qlist').innerHTML=groups.length?groups.map(([h,a])=>`<div class="qg"><h3>${h}（${a.length}）</h3><div class="chips">${a.map(chip).join('')}</div></div>`).join(''):'<div class="empty">該当するコンビがありません</div>';
+  const add=(y.qf_added||[]);
+  $('#qnote').textContent=(qcur>2015?'「初」はこのデータの範囲（2001〜2010年の準決勝と2015年以降の準々決勝）で初めて準々決勝以上に出た組。':'')+(qcur===2026?' 2026年は決勝前のため、決勝の順位は未定です。':'');
+}
+
 function renderHist(){
   let kp=1;try{kp=+localStorage.getItem('m1-kp')||1}catch(e){}
   const KT=['歴代優勝','歴代優勝・準優勝','歴代優勝・準優勝・3位'],ML=['優勝','準優勝','3位'];
@@ -540,13 +601,17 @@ document.addEventListener('click',e=>{
   if(e.target.closest('#sh-close')||e.target.id==='sheet'){closeSheet();return}
   const j=e.target.closest('[data-j]');if(j){e.preventDefault();document.getElementById(j.dataset.j).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
   const c=e.target.closest('[data-c]');if(c&&CID[c.dataset.c]){go(CID[c.dataset.c]);return}
+  const qy=e.target.closest('[data-qy]');if(qy){qcur=+qy.dataset.qy;try{localStorage.setItem('m1-qy',qcur)}catch(e){}$('#qq').value='';renderQF();return}
   const y=e.target.closest('[data-y]');if(y){cur=+y.dataset.y;go('y'+cur);return}
 });
 $('#t-year').onclick=()=>go('y'+cur);
 $('#t-combo').onclick=()=>go('combo');
 $('#t-hist').onclick=()=>go('history');
 $('#t-rec').onclick=()=>go('records');
+$('#t-qf').onclick=()=>go('qf');
 $('#q').addEventListener('input',renderCombo);
+$('#qq').addEventListener('input',renderQF);
+for(const k of ['a','s','x'])$('#q'+k).onclick=()=>{qmode=k;renderQF()};
 addEventListener('hashchange',route);
 $('#back').onclick=back;
 addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});

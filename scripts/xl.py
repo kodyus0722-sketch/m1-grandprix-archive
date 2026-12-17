@@ -36,6 +36,16 @@ for y in D:
     for s in y["semis"]:
         rows.append([y["year"],s["name"],s["result"],"○" if s["wildcard"] else ""])
 sheet(wb.create_sheet(),"準決勝進出者",["年","コンビ名","結果","ワイルドカード"],rows,[7,22,30,12])
+# 準々決勝進出者（2015年〜）
+rows=[]
+for y in D:
+    fin={f["name"]:f for f in y["finalists"]}; sem={s["name"]:s for s in y["semis"]}
+    for n in y.get("qf",[]):
+        if n in fin: r=("優勝" if fin[n]["rank"]==1 else (f"決勝{fin[n]['rank']}位" if fin[n]["rank"] else "決勝進出"))
+        elif n in sem: r="準決勝"+("（ワイルドカード）" if sem[n]["wildcard"] else "")
+        else: r="準々決勝敗退"
+        rows.append([y["year"],n,r])
+sheet(wb.create_sheet(),"準々決勝進出者",["年","コンビ名","最終到達"],rows,[7,24,20])
 # コンビ別戦績
 C=defaultdict(lambda:{"semi":[],"fin":[]})
 for y in D:
