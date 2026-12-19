@@ -88,10 +88,10 @@ for i,(y,(d,e,j,rows,votes,rev)) in enumerate(sorted(new.items())):
     rest=[f for f in fs if f["final_votes"] is None]
     for f in rest: f["rank"]=4+sum(1 for g in rest if g["score"]>f["score"])
     Y[y]["finalists"]=fs
-yr(2026,22,"2026-12-20",12663,"")
+yr(2026,22,"2026-12-20",12663,"海原ともこ, 柴田英嗣, 哲夫, 博多大吉, 塙宣之, 山内健司, 礼二, 後藤輝基, 駒場孝")  # 審査員は12/11発表（お笑いナタリー）
 for o,n in enumerate(["ジョックロック","ヤーレンズ","豪快キャプテン","空前メテオ","しんみ","ダンビラムーチョ","ミキ","アインシュタイン","真空ジェシカ"]):
     Y[2026]["finalists"].append(dict(order=None,name=n,office="",formed=None,score=None,fr_rank=None,final_votes=None,rank=None,revival=False))
-Y[2026]["note"]="決勝は2026年12月20日放送予定。敗者復活の1組と結果は未定"
+Y[2026]["note"]="決勝は2026年12月20日放送予定。敗者復活の1組と結果は未定。審査員は2025年と同じ9人（12月11日発表）"
 # ---- semifinalists
 S={
 2001:"飛石連休 カリカ おぎやはぎ アップダウン イザベルとベネ アンタッチャブル ダイノジ DonDokoDon COWCOW 号泣 タカアンドトシ ペナルティ 2丁拳銃 中川家 ニブンノゴ! レギュラー フットボールアワー りあるキッズ 麒麟 石田・花子 青空 華丸マル・大吉 チュートリアル ロザン ランディーズ キングコング サバンナ $10 ますだおかだ ビッキーズ シャンプーハット アメリカザリガニ ブラックマヨネーズ ハリガネロック ルート33",
@@ -149,7 +149,9 @@ for y,txt in S.items():
         if y in REV3:
             w,fr=REV3[y]
             if n in fr: r["result"]="準決勝敗退（敗者復活戦 最終審査）"
-        if y==2026 and n not in fin: r["result"]="準決勝敗退（敗者復活戦は12/20）"
+        if y==2026 and n not in fin:
+            # ワイルドカードで準決勝に出た組は敗者復活戦に出られない（2026年はエバース。日刊スポーツ12/18）
+            r["result"]="準決勝敗退（ワイルドカードのため敗者復活戦なし）" if n==WILD.get(y) else "準決勝敗退（敗者復活戦は12/20）"
         Y[y]["semis"].append(r)
 # check finalists in semis
 for y in Y:

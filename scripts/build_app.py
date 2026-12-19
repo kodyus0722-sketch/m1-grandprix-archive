@@ -15,6 +15,8 @@ for y in D:
     })
 compact = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 (root / "data/data.json").write_text(compact, encoding="utf-8")
-html = (root / "src/app.html").read_text(encoding="utf-8").replace("const D=__DATA__;", "const D=" + compact + ";")
+# 2026年大会の特設タブ用（敗者復活戦のブロック、審査員、放送情報など。出典つき）
+live = json.dumps(json.loads((root / "data/m1_2026.json").read_text(encoding="utf-8")), ensure_ascii=False, separators=(",", ":"))
+html = (root / "src/app.html").read_text(encoding="utf-8").replace("const D=__DATA__;", "const D=" + compact + ";").replace("const L=__LIVE__;", "const L=" + live + ";")
 (root / "index.html").write_text(html, encoding="utf-8")
 print("index.html を更新しました")
