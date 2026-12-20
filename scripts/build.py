@@ -178,6 +178,19 @@ for y,txt in S.items():
             R26={"ダブルヒガシ":"準決勝敗退（敗者復活戦 最終審査・1票）","ママタルト":"準決勝敗退（敗者復活戦 最終審査・0票）"}
             r["result"]="準決勝敗退（ワイルドカードのため敗者復活戦なし）" if n==WILD.get(y) else R26.get(n,"準決勝敗退")
         Y[y]["semis"].append(r)
+# エントリーNo.（全年）と、2001〜2010年の出番・所属・結成年（data/finalist_extra.tsv）
+_ex=__import__("os").path.join(__import__("os").path.dirname(__file__),"..","data","finalist_extra.tsv")
+for line in open(_ex,encoding="utf-8"):
+    if line.startswith("#") or not line.strip(): continue
+    yy,nn,no,od,off,fm=line.rstrip("\n").split("\t")
+    f=next(f for f in Y[int(yy)]["finalists"] if f["name"]==nn)
+    f["entry_no"]=int(no)
+    if od and f["order"] is None: f["order"]=int(od)
+    if off and not f["office"]: f["office"]=off
+    if fm and not f["formed"]: f["formed"]=int(fm)
+for y in Y:
+    for f in Y[y]["finalists"]:
+        if "entry_no" not in f: print("NO ENTRY",y,f["name"])
 # check finalists in semis
 for y in Y:
     sn={s["name"] for s in Y[y]["semis"]}

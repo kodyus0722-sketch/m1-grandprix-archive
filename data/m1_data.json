@@ -7,7 +7,7 @@
   "judges": "西川きよし, 青島幸男, 春風亭小朝, ラサール石井, 鴻上尚史, 松本人志, 島田紳助",
   "finalists": [
    {
-    "order": null,
+    "order": 1,
     "name": "中川家",
     "office": "吉本",
     "formed": 1992,
@@ -15,10 +15,11 @@
     "fr_rank": 1,
     "final_votes": 6,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 438
    },
    {
-    "order": null,
+    "order": 10,
     "name": "ハリガネロック",
     "office": "吉本",
     "formed": 1995,
@@ -26,10 +27,11 @@
     "fr_rank": 2,
     "final_votes": 1,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 94
    },
    {
-    "order": null,
+    "order": 4,
     "name": "アメリカザリガニ",
     "office": "松竹芸能",
     "formed": 1994,
@@ -37,84 +39,92 @@
     "fr_rank": 3,
     "final_votes": null,
     "rank": 3,
-    "revival": false
+    "revival": false,
+    "entry_no": 1118
    },
    {
-    "order": null,
+    "order": 8,
     "name": "ますだおかだ",
-    "office": "",
-    "formed": null,
+    "office": "松竹芸能",
+    "formed": 1993,
     "score": 770,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 713
    },
    {
-    "order": null,
+    "order": 7,
     "name": "麒麟",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1999,
     "score": 741,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 1034
    },
    {
-    "order": null,
+    "order": 2,
     "name": "フットボールアワー",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1999,
     "score": 726,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": false
+    "revival": false,
+    "entry_no": 1181
    },
    {
-    "order": null,
+    "order": 6,
     "name": "キングコング",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1999,
     "score": 707,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 209
    },
    {
-    "order": null,
+    "order": 3,
     "name": "チュートリアル",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1998,
     "score": 637,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 80
    },
    {
-    "order": null,
+    "order": 9,
     "name": "DonDokoDon",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1994,
     "score": 614,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 859
    },
    {
-    "order": null,
+    "order": 5,
     "name": "おぎやはぎ",
-    "office": "",
-    "formed": null,
+    "office": "人力舎",
+    "formed": 1995,
     "score": 540,
     "fr_rank": 10,
     "final_votes": null,
     "rank": 10,
-    "revival": false
+    "revival": false,
+    "entry_no": 855
    }
   ],
   "semis": [
@@ -298,49 +308,73 @@
   "note": "第1回は審査方式が他年度と異なる（出典の得票をそのまま記載）",
   "qf": [],
   "info": {
-   "アメリカザリガニ": [
-    "松竹芸能",
-    1994
-   ],
-   "キングコング": [
-    null,
-    1999
-   ],
-   "チュートリアル": [
-    null,
-    1998
-   ],
-   "麒麟": [
-    null,
-    1999
-   ],
-   "号泣": [
-    null,
-    2020
-   ],
-   "アンタッチャブル": [
+   "ダイノジ": [
     null,
     1994
    ],
-   "フットボールアワー": [
-    null,
-    1999
-   ],
-   "中川家": [
+   "DonDokoDon": [
     "吉本",
-    1992
-   ],
-   "ハリガネロック": [
-    "吉本",
-    1995
+    1994
    ],
    "ブラックマヨネーズ": [
     null,
     1998
    ],
+   "号泣": [
+    null,
+    2020
+   ],
+   "タカアンドトシ": [
+    null,
+    1994
+   ],
+   "キングコング": [
+    "吉本",
+    1999
+   ],
+   "ハリガネロック": [
+    "吉本",
+    1995
+   ],
+   "中川家": [
+    "吉本",
+    1992
+   ],
+   "りあるキッズ": [
+    null,
+    1996
+   ],
    "ますだおかだ": [
+    "松竹芸能",
+    1993
+   ],
+   "アンタッチャブル": [
+    null,
+    1994
+   ],
+   "2丁拳銃": [
     null,
     1993
+   ],
+   "チュートリアル": [
+    "吉本",
+    1998
+   ],
+   "麒麟": [
+    "吉本",
+    1999
+   ],
+   "フットボールアワー": [
+    "吉本",
+    1999
+   ],
+   "おぎやはぎ": [
+    "人力舎",
+    1995
+   ],
+   "アメリカザリガニ": [
+    "松竹芸能",
+    1994
    ]
   }
  },
@@ -352,7 +386,7 @@
   "judges": "立川談志, 中田カウス, 島田洋七, ラサール石井, 大竹まこと, 松本人志, 島田紳助",
   "finalists": [
    {
-    "order": null,
+    "order": 2,
     "name": "ますだおかだ",
     "office": "松竹芸能",
     "formed": 1993,
@@ -360,10 +394,11 @@
     "fr_rank": 2,
     "final_votes": 5,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 1754
    },
    {
-    "order": null,
+    "order": 5,
     "name": "フットボールアワー",
     "office": "吉本",
     "formed": 1999,
@@ -371,10 +406,11 @@
     "fr_rank": 1,
     "final_votes": 2,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 1726
    },
    {
-    "order": null,
+    "order": 6,
     "name": "笑い飯",
     "office": "吉本",
     "formed": 2000,
@@ -382,73 +418,80 @@
     "fr_rank": 3,
     "final_votes": 0,
     "rank": 3,
-    "revival": false
+    "revival": false,
+    "entry_no": 166
    },
    {
-    "order": null,
+    "order": 7,
     "name": "おぎやはぎ",
-    "office": "",
-    "formed": null,
+    "office": "人力舎",
+    "formed": 1995,
     "score": 561,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 1755
    },
    {
-    "order": null,
+    "order": 1,
     "name": "ハリガネロック",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1995,
     "score": 545,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 1739
    },
    {
-    "order": null,
+    "order": 4,
     "name": "テツandトモ",
-    "office": "",
-    "formed": null,
+    "office": "ニチエンプロダクション",
+    "formed": 1998,
     "score": 539,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": false
+    "revival": false,
+    "entry_no": 746
    },
    {
-    "order": null,
+    "order": 9,
     "name": "スピードワゴン",
-    "office": "",
-    "formed": null,
+    "office": "M2カンパニー",
+    "formed": 1998,
     "score": 535,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": true
+    "revival": true,
+    "entry_no": 821
    },
    {
-    "order": null,
+    "order": 3,
     "name": "ダイノジ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1994,
     "score": 534,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 1740
    },
    {
-    "order": null,
+    "order": 8,
     "name": "アメリカザリガニ",
-    "office": "",
-    "formed": null,
+    "office": "松竹芸能",
+    "formed": 1994,
     "score": 525,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 1751
    }
   ],
   "semis": [
@@ -742,61 +785,105 @@
   "note": "",
   "qf": [],
   "info": {
-   "アメリカザリガニ": [
+   "ダイノジ": [
+    "吉本",
+    1994
+   ],
+   "千鳥": [
+    null,
+    2000
+   ],
+   "ブラックマヨネーズ": [
+    null,
+    1998
+   ],
+   "笑い飯": [
+    "吉本",
+    2000
+   ],
+   "タカアンドトシ": [
     null,
     1994
    ],
+   "ハリガネロック": [
+    "吉本",
+    1995
+   ],
    "キングコング": [
     null,
+    1999
+   ],
+   "トータルテンボス": [
+    null,
+    1998
+   ],
+   "スピードワゴン": [
+    "M2カンパニー",
+    1998
+   ],
+   "りあるキッズ": [
+    null,
+    1996
+   ],
+   "ますだおかだ": [
+    "松竹芸能",
+    1993
+   ],
+   "2丁拳銃": [
+    null,
+    1993
+   ],
+   "アジアン": [
+    null,
+    2002
+   ],
+   "チュートリアル": [
+    null,
+    1998
+   ],
+   "ヘッドライト": [
+    null,
+    2000
+   ],
+   "NON STYLE": [
+    null,
+    2000
+   ],
+   "テツandトモ": [
+    "ニチエンプロダクション",
+    1998
+   ],
+   "ダイアン": [
+    null,
+    2000
+   ],
+   "麒麟": [
+    null,
+    1999
+   ],
+   "フットボールアワー": [
+    "吉本",
     1999
    ],
    "三拍子": [
     null,
     2001
    ],
-   "チュートリアル": [
+   "ライセンス": [
     null,
-    1998
+    1996
    ],
-   "麒麟": [
-    null,
-    1999
-   ],
-   "ダイアン": [
-    null,
-    2000
-   ],
-   "フットボールアワー": [
-    "吉本",
-    1999
-   ],
-   "ハリガネロック": [
+   "品川庄司": [
     null,
     1995
    ],
-   "ヘッドライト": [
-    null,
-    2000
+   "おぎやはぎ": [
+    "人力舎",
+    1995
    ],
-   "トータルテンボス": [
-    null,
-    1998
-   ],
-   "ブラックマヨネーズ": [
-    null,
-    1998
-   ],
-   "NON STYLE": [
-    null,
-    2000
-   ],
-   "笑い飯": [
-    "吉本",
-    2000
-   ],
-   "ますだおかだ": [
+   "アメリカザリガニ": [
     "松竹芸能",
-    1993
+    1994
    ]
   }
  },
@@ -808,7 +895,7 @@
   "judges": "中田カウス, 大竹まこと, ラサール石井, 島田洋七, 南原清隆, 松本人志, 島田紳助",
   "finalists": [
    {
-    "order": null,
+    "order": 7,
     "name": "フットボールアワー",
     "office": "吉本",
     "formed": 1999,
@@ -816,10 +903,11 @@
     "fr_rank": 1,
     "final_votes": 4,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 1895
    },
    {
-    "order": null,
+    "order": 4,
     "name": "笑い飯",
     "office": "吉本",
     "formed": 2000,
@@ -827,10 +915,11 @@
     "fr_rank": 2,
     "final_votes": 3,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 1906
    },
    {
-    "order": null,
+    "order": 9,
     "name": "アンタッチャブル",
     "office": "人力舎",
     "formed": 1994,
@@ -838,73 +927,80 @@
     "fr_rank": 3,
     "final_votes": 0,
     "rank": 3,
-    "revival": true
+    "revival": true,
+    "entry_no": 609
    },
    {
-    "order": null,
+    "order": 5,
     "name": "2丁拳銃",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1993,
     "score": 608,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 484
    },
    {
-    "order": null,
+    "order": 8,
     "name": "りあるキッズ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1996,
     "score": 601,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 1902
    },
    {
-    "order": null,
+    "order": 3,
     "name": "スピードワゴン",
-    "office": "",
-    "formed": null,
+    "office": "ホリプロコム",
+    "formed": 1998,
     "score": 572,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": false
+    "revival": false,
+    "entry_no": 1880
    },
    {
-    "order": null,
+    "order": 6,
     "name": "アメリカザリガニ",
-    "office": "",
-    "formed": null,
+    "office": "松竹芸能",
+    "formed": 1994,
     "score": 564,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 1888
    },
    {
-    "order": null,
+    "order": 2,
     "name": "麒麟",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1999,
     "score": 554,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 1870
    },
    {
-    "order": null,
+    "order": 1,
     "name": "千鳥",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 552,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 1885
    }
   ],
   "semis": [
@@ -1263,7 +1359,83 @@
   "note": "",
   "qf": [],
   "info": {
-   "アメリカザリガニ": [
+   "なすなかにし": [
+    null,
+    2001
+   ],
+   "タイムマシーン3号": [
+    null,
+    2000
+   ],
+   "千鳥": [
+    "吉本",
+    2000
+   ],
+   "ブラックマヨネーズ": [
+    null,
+    1998
+   ],
+   "笑い飯": [
+    "吉本",
+    2000
+   ],
+   "ハリガネロック": [
+    null,
+    1995
+   ],
+   "トータルテンボス": [
+    null,
+    1998
+   ],
+   "スピードワゴン": [
+    "ホリプロコム",
+    1998
+   ],
+   "2丁拳銃": [
+    "吉本",
+    1993
+   ],
+   "ザ・プラン9": [
+    null,
+    2001
+   ],
+   "麒麟": [
+    "吉本",
+    1999
+   ],
+   "フットボールアワー": [
+    "吉本",
+    1999
+   ],
+   "磁石": [
+    null,
+    2000
+   ],
+   "ライセンス": [
+    null,
+    1996
+   ],
+   "流れ星": [
+    null,
+    2000
+   ],
+   "オジンオズボーン": [
+    null,
+    1999
+   ],
+   "ダイノジ": [
+    null,
+    1994
+   ],
+   "とろサーモン": [
+    null,
+    2002
+   ],
+   "号泣": [
+    null,
+    2020
+   ],
+   "タカアンドトシ": [
     null,
     1994
    ],
@@ -1271,35 +1443,27 @@
     null,
     1999
    ],
-   "チュートリアル": [
-    null,
-    1998
-   ],
-   "麒麟": [
-    null,
-    1999
-   ],
-   "とろサーモン": [
-    null,
-    2002
+   "りあるキッズ": [
+    "吉本",
+    1996
    ],
    "アンタッチャブル": [
     "人力舎",
     1994
    ],
-   "ヘッドライト": [
+   "パンクブーブー": [
+    null,
+    2001
+   ],
+   "U字工事": [
     null,
     2000
    ],
-   "トータルテンボス": [
+   "チュートリアル": [
     null,
     1998
    ],
-   "ブラックマヨネーズ": [
-    null,
-    1998
-   ],
-   "タイムマシーン3号": [
+   "ヘッドライト": [
     null,
     2000
    ],
@@ -1307,53 +1471,21 @@
     null,
     2003
    ],
-   "笑い飯": [
-    "吉本",
+   "POISON GIRL BAND": [
+    null,
     2000
-   ],
-   "なすなかにし": [
-    null,
-    2001
-   ],
-   "号泣": [
-    null,
-    2020
    ],
    "ダイアン": [
     null,
     2000
    ],
-   "フットボールアワー": [
-    "吉本",
-    1999
-   ],
-   "パンクブーブー": [
-    null,
-    2001
-   ],
-   "ザ・プラン9": [
-    null,
-    2001
-   ],
-   "ハリガネロック": [
+   "おぎやはぎ": [
     null,
     1995
    ],
-   "オジンオズボーン": [
-    null,
-    1999
-   ],
-   "磁石": [
-    null,
-    2000
-   ],
-   "流れ星": [
-    null,
-    2000
-   ],
-   "POISON GIRL BAND": [
-    null,
-    2000
+   "アメリカザリガニ": [
+    "松竹芸能",
+    1994
    ]
   }
  },
@@ -1365,7 +1497,7 @@
   "judges": "中田カウス, ラサール石井, 春風亭小朝, 島田洋七, 大竹まこと, 南原清隆, 西川きよし",
   "finalists": [
    {
-    "order": null,
+    "order": 8,
     "name": "アンタッチャブル",
     "office": "人力舎",
     "formed": 1994,
@@ -1373,10 +1505,11 @@
     "fr_rank": 1,
     "final_votes": 6,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 2560
    },
    {
-    "order": null,
+    "order": 5,
     "name": "南海キャンディーズ",
     "office": "吉本",
     "formed": 2003,
@@ -1384,10 +1517,11 @@
     "fr_rank": 2,
     "final_votes": 1,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 2598
    },
    {
-    "order": null,
+    "order": 9,
     "name": "麒麟",
     "office": "吉本",
     "formed": 1999,
@@ -1395,73 +1529,80 @@
     "fr_rank": 3,
     "final_votes": 0,
     "rank": 3,
-    "revival": true
+    "revival": true,
+    "entry_no": 2566
    },
    {
-    "order": null,
+    "order": 2,
     "name": "タカアンドトシ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1994,
     "score": 615,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 2584
    },
    {
-    "order": null,
+    "order": 7,
     "name": "笑い飯",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 615,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 2617
    },
    {
-    "order": null,
+    "order": 6,
     "name": "POISON GIRL BAND",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 603,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": false
+    "revival": false,
+    "entry_no": 2604
    },
    {
-    "order": null,
+    "order": 4,
     "name": "トータルテンボス",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1997,
     "score": 587,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 2591
    },
    {
-    "order": null,
+    "order": 3,
     "name": "東京ダイナマイト",
-    "office": "",
-    "formed": null,
+    "office": "オフィス北野",
+    "formed": 2001,
     "score": 583,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 898
    },
    {
-    "order": null,
+    "order": 1,
     "name": "千鳥",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 582,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 2585
    }
   ],
   "semis": [
@@ -1800,81 +1941,129 @@
   "note": "",
   "qf": [],
   "info": {
-   "キングコング": [
-    null,
-    1999
-   ],
-   "チュートリアル": [
-    null,
-    1998
-   ],
-   "麒麟": [
-    "吉本",
-    1999
-   ],
-   "とろサーモン": [
-    null,
-    2002
-   ],
-   "アンタッチャブル": [
-    "人力舎",
-    1994
-   ],
-   "東京ダイナマイト": [
+   "なすなかにし": [
     null,
     2001
-   ],
-   "トータルテンボス": [
-    null,
-    1998
-   ],
-   "ブラックマヨネーズ": [
-    null,
-    1998
    ],
    "タイムマシーン3号": [
     null,
     2000
    ],
-   "南海キャンディーズ": [
+   "千鳥": [
     "吉本",
-    2003
+    2000
+   ],
+   "ブラックマヨネーズ": [
+    null,
+    1998
    ],
    "笑い飯": [
-    null,
+    "吉本",
     2000
    ],
-   "なすなかにし": [
-    null,
-    2001
+   "トータルテンボス": [
+    "吉本",
+    1997
    ],
-   "スマイル": [
+   "スピードワゴン": [
+    null,
+    1998
+   ],
+   "ハリセンボン": [
     null,
     2003
-   ],
-   "カナリア": [
-    null,
-    2003
-   ],
-   "ダイアン": [
-    null,
-    2000
-   ],
-   "パンクブーブー": [
-    null,
-    2001
    ],
    "ザ・プラン9": [
     null,
     2001
    ],
+   "ザブングル": [
+    null,
+    1999
+   ],
+   "麒麟": [
+    "吉本",
+    1999
+   ],
    "磁石": [
     null,
     2000
    ],
-   "POISON GIRL BAND": [
+   "ライセンス": [
+    null,
+    1996
+   ],
+   "東京ダイナマイト": [
+    "オフィス北野",
+    2001
+   ],
+   "ダイノジ": [
+    null,
+    1994
+   ],
+   "ピース": [
+    null,
+    2003
+   ],
+   "とろサーモン": [
+    null,
+    2002
+   ],
+   "キングコング": [
+    null,
+    1999
+   ],
+   "タカアンドトシ": [
+    "吉本",
+    1994
+   ],
+   "りあるキッズ": [
+    null,
+    1996
+   ],
+   "アンタッチャブル": [
+    "人力舎",
+    1994
+   ],
+   "パンクブーブー": [
+    null,
+    2001
+   ],
+   "U字工事": [
     null,
     2000
+   ],
+   "スマイル": [
+    null,
+    2003
+   ],
+   "アジアン": [
+    null,
+    2002
+   ],
+   "チュートリアル": [
+    null,
+    1998
+   ],
+   "南海キャンディーズ": [
+    "吉本",
+    2003
+   ],
+   "POISON GIRL BAND": [
+    "吉本",
+    2000
+   ],
+   "ダイアン": [
+    null,
+    2000
+   ],
+   "品川庄司": [
+    null,
+    1995
+   ],
+   "カナリア": [
+    null,
+    2003
    ]
   }
  },
@@ -1886,7 +2075,7 @@
   "judges": "中田カウス, ラサール石井, 島田洋七, 大竹まこと, 渡辺正行, 松本人志, 島田紳助",
   "finalists": [
    {
-    "order": null,
+    "order": 5,
     "name": "ブラックマヨネーズ",
     "office": "吉本",
     "formed": 1998,
@@ -1894,10 +2083,11 @@
     "fr_rank": 1,
     "final_votes": 4,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 3365
    },
    {
-    "order": null,
+    "order": 1,
     "name": "笑い飯",
     "office": "吉本",
     "formed": 2000,
@@ -1905,10 +2095,11 @@
     "fr_rank": 3,
     "final_votes": 3,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 3378
    },
    {
-    "order": null,
+    "order": 8,
     "name": "麒麟",
     "office": "吉本",
     "formed": 1999,
@@ -1916,73 +2107,80 @@
     "fr_rank": 2,
     "final_votes": 0,
     "rank": 3,
-    "revival": false
+    "revival": false,
+    "entry_no": 3330
    },
    {
-    "order": null,
+    "order": 6,
     "name": "品川庄司",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1995,
     "score": 626,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 3338
    },
    {
-    "order": null,
+    "order": 4,
     "name": "チュートリアル",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1998,
     "score": 622,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 3349
    },
    {
-    "order": null,
+    "order": 9,
     "name": "千鳥",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 607,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": true
+    "revival": true,
+    "entry_no": 3348
    },
    {
-    "order": null,
+    "order": 7,
     "name": "タイムマシーン3号",
-    "office": "",
-    "formed": null,
+    "office": "アップフロントエージェンシー",
+    "formed": 2000,
     "score": 571,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 3347
    },
    {
-    "order": null,
+    "order": 2,
     "name": "アジアン",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2002,
     "score": 564,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 3319
    },
    {
-    "order": null,
+    "order": 3,
     "name": "南海キャンディーズ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2003,
     "score": 552,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 3357
    }
   ],
   "semis": [
@@ -2326,117 +2524,149 @@
   "note": "",
   "qf": [],
   "info": {
-   "三拍子": [
+   "なすなかにし": [
     null,
     2001
    ],
-   "チュートリアル": [
-    null,
+   "タイムマシーン3号": [
+    "アップフロントエージェンシー",
+    2000
+   ],
+   "千鳥": [
+    "吉本",
+    2000
+   ],
+   "ブラックマヨネーズ": [
+    "吉本",
     1998
    ],
-   "麒麟": [
+   "笑い飯": [
     "吉本",
-    1999
-   ],
-   "変ホ長調": [
-    null,
-    2005
-   ],
-   "とろサーモン": [
-    null,
-    2002
-   ],
-   "チーモンチョーチュウ": [
-    null,
-    2001
-   ],
-   "東京ダイナマイト": [
-    null,
-    2001
-   ],
-   "ヘッドライト": [
-    null,
     2000
+   ],
+   "ハリガネロック": [
+    null,
+    1995
    ],
    "トータルテンボス": [
     null,
     1998
    ],
-   "ブラックマヨネーズ": [
-    "吉本",
+   "サンドウィッチマン": [
+    null,
     1998
    ],
    "我が家": [
     null,
     2003
    ],
-   "タイムマシーン3号": [
+   "ザブングル": [
     null,
-    2000
-   ],
-   "南海キャンディーズ": [
-    null,
-    2003
-   ],
-   "笑い飯": [
-    "吉本",
-    2000
-   ],
-   "学天即": [
-    null,
-    2005
-   ],
-   "なすなかにし": [
-    null,
-    2001
-   ],
-   "カナリア": [
-    null,
-    2003
-   ],
-   "号泣": [
-    null,
-    2020
-   ],
-   "ダイアン": [
-    null,
-    2000
+    1999
    ],
    "ザ・プラン9": [
     null,
     2001
    ],
-   "天竺鼠": [
-    null,
-    2004
-   ],
-   "ハリガネロック": [
-    null,
-    1995
-   ],
-   "オジンオズボーン": [
-    null,
+   "麒麟": [
+    "吉本",
     1999
    ],
    "磁石": [
     null,
     2000
    ],
+   "ライセンス": [
+    null,
+    1996
+   ],
+   "東京ダイナマイト": [
+    null,
+    2001
+   ],
    "流れ星": [
     null,
     2000
+   ],
+   "オジンオズボーン": [
+    null,
+    1999
+   ],
+   "とろサーモン": [
+    null,
+    2002
+   ],
+   "号泣": [
+    null,
+    2020
+   ],
+   "りあるキッズ": [
+    null,
+    1996
+   ],
+   "変ホ長調": [
+    null,
+    2005
+   ],
+   "U字工事": [
+    null,
+    2000
+   ],
+   "学天即": [
+    null,
+    2005
+   ],
+   "アジアン": [
+    "吉本",
+    2002
+   ],
+   "チュートリアル": [
+    "吉本",
+    1998
+   ],
+   "ヘッドライト": [
+    null,
+    2000
+   ],
+   "天竺鼠": [
+    null,
+    2004
+   ],
+   "南海キャンディーズ": [
+    "吉本",
+    2003
    ],
    "NON STYLE": [
     null,
     2000
    ],
-   "サンドウィッチマン": [
-    null,
-    1998
-   ],
    "POISON GIRL BAND": [
     null,
     2000
+   ],
+   "ダイアン": [
+    null,
+    2000
+   ],
+   "ザ・パンチ": [
+    null,
+    1998
+   ],
+   "三拍子": [
+    null,
+    2001
+   ],
+   "品川庄司": [
+    "吉本",
+    1995
+   ],
+   "カナリア": [
+    null,
+    2003
+   ],
+   "チーモンチョーチュウ": [
+    null,
+    2001
    ]
   }
  },
@@ -2448,7 +2678,7 @@
   "judges": "中田カウス, 大竹まこと, 島田洋七, 渡辺正行, 南原清隆, 松本人志, 島田紳助",
   "finalists": [
    {
-    "order": null,
+    "order": 6,
     "name": "チュートリアル",
     "office": "吉本",
     "formed": 1998,
@@ -2456,10 +2686,11 @@
     "fr_rank": 1,
     "final_votes": 7,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 3895
    },
    {
-    "order": null,
+    "order": 2,
     "name": "フットボールアワー",
     "office": "吉本",
     "formed": 1999,
@@ -2467,10 +2698,11 @@
     "fr_rank": 2,
     "final_votes": 0,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 3909
    },
    {
-    "order": null,
+    "order": 4,
     "name": "麒麟",
     "office": "吉本",
     "formed": 1999,
@@ -2478,73 +2710,80 @@
     "fr_rank": 3,
     "final_votes": 0,
     "rank": 3,
-    "revival": false
+    "revival": false,
+    "entry_no": 3877
    },
    {
-    "order": null,
+    "order": 8,
     "name": "笑い飯",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 626,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 3922
    },
    {
-    "order": null,
+    "order": 5,
     "name": "トータルテンボス",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1997,
     "score": 613,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 3899
    },
    {
-    "order": null,
+    "order": 9,
     "name": "ライセンス",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1996,
     "score": 609,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": true
+    "revival": true,
+    "entry_no": 3917
    },
    {
-    "order": null,
+    "order": 3,
     "name": "ザ・プラン9",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2001,
     "score": 597,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 3882
    },
    {
-    "order": null,
+    "order": 7,
     "name": "変ホ長調",
-    "office": "",
-    "formed": null,
+    "office": "アマチュア",
+    "formed": 2005,
     "score": 576,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 3912
    },
    {
-    "order": null,
+    "order": 1,
     "name": "POISON GIRL BAND",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 570,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 3913
    }
   ],
   "semis": [
@@ -2868,11 +3107,11 @@
   "note": "",
   "qf": [],
   "info": {
-   "ギャロップ": [
+   "流れ星": [
     null,
-    2003
+    2000
    ],
-   "スマイル": [
+   "プラス・マイナス": [
     null,
     2003
    ],
@@ -2880,91 +3119,123 @@
     null,
     2001
    ],
-   "三拍子": [
+   "タイムマシーン3号": [
     null,
-    2001
+    2000
    ],
-   "カナリア": [
+   "千鳥": [
     null,
-    2003
-   ],
-   "チュートリアル": [
-    "吉本",
-    1998
-   ],
-   "麒麟": [
-    "吉本",
-    1999
-   ],
-   "変ホ長調": [
-    null,
-    2005
-   ],
-   "プラス・マイナス": [
-    null,
-    2003
+    2000
    ],
    "とろサーモン": [
     null,
     2002
    ],
-   "ダイアン": [
-    null,
+   "笑い飯": [
+    "吉本",
     2000
    ],
-   "フットボールアワー": [
+   "トータルテンボス": [
     "吉本",
-    1999
+    1997
+   ],
+   "りあるキッズ": [
+    null,
+    1996
+   ],
+   "サンドウィッチマン": [
+    null,
+    1998
+   ],
+   "変ホ長調": [
+    "アマチュア",
+    2005
+   ],
+   "ジャルジャル": [
+    null,
+    2003
    ],
    "パンクブーブー": [
     null,
     2001
    ],
-   "ザ・プラン9": [
-    null,
-    2001
-   ],
-   "天竺鼠": [
-    null,
-    2004
-   ],
-   "チーモンチョーチュウ": [
-    null,
-    2001
-   ],
-   "東京ダイナマイト": [
-    null,
-    2001
-   ],
-   "ヘッドライト": [
+   "U字工事": [
     null,
     2000
    ],
-   "銀シャリ": [
+   "スマイル": [
     null,
-    2005
+    2003
    ],
-   "トータルテンボス": [
+   "アジアン": [
     null,
+    2002
+   ],
+   "チュートリアル": [
+    "吉本",
     1998
-   ],
-   "えんにち": [
-    null,
-    2006
-   ],
-   "磁石": [
-    null,
-    2000
-   ],
-   "流れ星": [
-    null,
-    2000
    ],
    "我が家": [
     null,
     2003
    ],
+   "銀シャリ": [
+    null,
+    2005
+   ],
+   "ヘッドライト": [
+    null,
+    2000
+   ],
+   "天竺鼠": [
+    null,
+    2004
+   ],
    "NON STYLE": [
+    null,
+    2000
+   ],
+   "ザブングル": [
+    null,
+    1999
+   ],
+   "ザ・プラン9": [
+    "吉本",
+    2001
+   ],
+   "POISON GIRL BAND": [
+    "吉本",
+    2000
+   ],
+   "えんにち": [
+    null,
+    2006
+   ],
+   "ダイアン": [
+    null,
+    2000
+   ],
+   "ギャロップ": [
+    null,
+    2003
+   ],
+   "麒麟": [
+    "吉本",
+    1999
+   ],
+   "フットボールアワー": [
+    "吉本",
+    1999
+   ],
+   "ザ・パンチ": [
+    null,
+    1998
+   ],
+   "三拍子": [
+    null,
+    2001
+   ],
+   "磁石": [
     null,
     2000
    ],
@@ -2972,25 +3243,21 @@
     null,
     2005
    ],
-   "タイムマシーン3号": [
-    null,
-    2000
+   "ライセンス": [
+    "吉本",
+    1996
    ],
-   "サンドウィッチマン": [
+   "東京ダイナマイト": [
     null,
-    1998
+    2001
    ],
-   "ジャルジャル": [
+   "カナリア": [
     null,
     2003
    ],
-   "笑い飯": [
+   "チーモンチョーチュウ": [
     null,
-    2000
-   ],
-   "POISON GIRL BAND": [
-    null,
-    2000
+    2001
    ]
   }
  },
@@ -3002,7 +3269,7 @@
   "judges": "中田カウス, 大竹まこと, オール巨人, ラサール石井, 上沼恵美子, 松本人志, 島田紳助",
   "finalists": [
    {
-    "order": null,
+    "order": 9,
     "name": "サンドウィッチマン",
     "office": "フラットファイヴ",
     "formed": 1998,
@@ -3010,10 +3277,11 @@
     "fr_rank": 1,
     "final_votes": 4,
     "rank": 1,
-    "revival": true
+    "revival": true,
+    "entry_no": 4201
    },
    {
-    "order": null,
+    "order": 5,
     "name": "トータルテンボス",
     "office": "吉本",
     "formed": 1998,
@@ -3021,10 +3289,11 @@
     "fr_rank": 3,
     "final_votes": 2,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 4216
    },
    {
-    "order": null,
+    "order": 6,
     "name": "キングコング",
     "office": "吉本",
     "formed": 1999,
@@ -3032,73 +3301,80 @@
     "fr_rank": 2,
     "final_votes": 1,
     "rank": 3,
-    "revival": false
+    "revival": false,
+    "entry_no": 2735
    },
    {
-    "order": null,
+    "order": 7,
     "name": "ハリセンボン",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2003,
     "score": 608,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 3567
    },
    {
-    "order": null,
+    "order": 1,
     "name": "笑い飯",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 604,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 4239
    },
    {
-    "order": null,
+    "order": 3,
     "name": "ザブングル",
-    "office": "",
-    "formed": null,
+    "office": "ワタナベ",
+    "formed": 1999,
     "score": 597,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": false
+    "revival": false,
+    "entry_no": 4200
    },
    {
-    "order": null,
+    "order": 8,
     "name": "ダイアン",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 593,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 4207
    },
    {
-    "order": null,
+    "order": 4,
     "name": "千鳥",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 580,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 4210
    },
    {
-    "order": null,
+    "order": 2,
     "name": "POISON GIRL BAND",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 577,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 4230
    }
   ],
   "semis": [
@@ -3442,79 +3718,7 @@
   "note": "",
   "qf": [],
   "info": {
-   "キングコング": [
-    "吉本",
-    1999
-   ],
-   "三拍子": [
-    null,
-    2001
-   ],
-   "span!": [
-    null,
-    2004
-   ],
-   "麒麟": [
-    null,
-    1999
-   ],
-   "とろサーモン": [
-    null,
-    2002
-   ],
-   "ナイツ": [
-    null,
-    2001
-   ],
-   "チーモンチョーチュウ": [
-    null,
-    2001
-   ],
-   "東京ダイナマイト": [
-    null,
-    2001
-   ],
-   "ヘッドライト": [
-    null,
-    2000
-   ],
-   "トータルテンボス": [
-    "吉本",
-    1998
-   ],
-   "えんにち": [
-    null,
-    2006
-   ],
-   "我が家": [
-    null,
-    2003
-   ],
-   "藤崎マーケット": [
-    null,
-    2005
-   ],
-   "タイムマシーン3号": [
-    null,
-    2000
-   ],
-   "笑い飯": [
-    null,
-    2000
-   ],
-   "ギャロップ": [
-    null,
-    2003
-   ],
-   "モンスターエンジン": [
-    null,
-    2007
-   ],
-   "オードリー": [
-    null,
-    2000
-   ],
-   "スマイル": [
+   "プラス・マイナス": [
     null,
     2003
    ],
@@ -3522,43 +3726,27 @@
     null,
     2001
    ],
-   "カナリア": [
-    null,
-    2003
-   ],
-   "プラス・マイナス": [
-    null,
-    2003
-   ],
-   "ダイアン": [
+   "タイムマシーン3号": [
     null,
     2000
    ],
-   "パンクブーブー": [
-    null,
-    2001
-   ],
-   "ザ・プラン9": [
-    null,
-    2001
-   ],
-   "天竺鼠": [
-    null,
-    2004
-   ],
-   "ハイキングウォーキング": [
-    null,
-    2001
-   ],
-   "磁石": [
-    null,
+   "千鳥": [
+    "吉本",
     2000
    ],
-   "流れ星": [
-    null,
+   "笑い飯": [
+    "吉本",
     2000
    ],
-   "NON STYLE": [
+   "トータルテンボス": [
+    "吉本",
+    1998
+   ],
+   "スピードワゴン": [
+    null,
+    1998
+   ],
+   "オードリー": [
     null,
     2000
    ],
@@ -3566,13 +3754,133 @@
     "フラットファイヴ",
     1998
    ],
+   "我が家": [
+    null,
+    2003
+   ],
+   "ハリセンボン": [
+    "吉本",
+    2003
+   ],
+   "ザブングル": [
+    "ワタナベ",
+    1999
+   ],
+   "ザ・プラン9": [
+    null,
+    2001
+   ],
+   "ナイツ": [
+    null,
+    2001
+   ],
+   "麒麟": [
+    null,
+    1999
+   ],
+   "磁石": [
+    null,
+    2000
+   ],
+   "東京ダイナマイト": [
+    null,
+    2001
+   ],
+   "流れ星": [
+    null,
+    2000
+   ],
+   "ピース": [
+    null,
+    2003
+   ],
+   "とろサーモン": [
+    null,
+    2002
+   ],
+   "キングコング": [
+    "吉本",
+    1999
+   ],
+   "モンスターエンジン": [
+    null,
+    2007
+   ],
    "ジャルジャル": [
     null,
     2003
    ],
-   "POISON GIRL BAND": [
+   "パンクブーブー": [
+    null,
+    2001
+   ],
+   "U字工事": [
     null,
     2000
+   ],
+   "スマイル": [
+    null,
+    2003
+   ],
+   "アジアン": [
+    null,
+    2002
+   ],
+   "span!": [
+    null,
+    2004
+   ],
+   "ヘッドライト": [
+    null,
+    2000
+   ],
+   "天竺鼠": [
+    null,
+    2004
+   ],
+   "NON STYLE": [
+    null,
+    2000
+   ],
+   "POISON GIRL BAND": [
+    "吉本",
+    2000
+   ],
+   "えんにち": [
+    null,
+    2006
+   ],
+   "ダイアン": [
+    "吉本",
+    2000
+   ],
+   "ギャロップ": [
+    null,
+    2003
+   ],
+   "ザ・パンチ": [
+    null,
+    1998
+   ],
+   "三拍子": [
+    null,
+    2001
+   ],
+   "藤崎マーケット": [
+    null,
+    2005
+   ],
+   "ハイキングウォーキング": [
+    null,
+    2001
+   ],
+   "カナリア": [
+    null,
+    2003
+   ],
+   "チーモンチョーチュウ": [
+    null,
+    2001
    ]
   }
  },
@@ -3584,7 +3892,7 @@
   "judges": "中田カウス, 大竹まこと, オール巨人, 渡辺正行, 上沼恵美子, 松本人志, 島田紳助",
   "finalists": [
    {
-    "order": null,
+    "order": 7,
     "name": "NON STYLE",
     "office": "吉本",
     "formed": 2000,
@@ -3592,10 +3900,11 @@
     "fr_rank": 2,
     "final_votes": 5,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 4467
    },
    {
-    "order": null,
+    "order": 9,
     "name": "オードリー",
     "office": "ケイダッシュステージ",
     "formed": 2000,
@@ -3603,10 +3912,11 @@
     "fr_rank": 1,
     "final_votes": 2,
     "rank": 2,
-    "revival": true
+    "revival": true,
+    "entry_no": 4431
    },
    {
-    "order": null,
+    "order": 4,
     "name": "ナイツ",
     "office": "マセキ芸能社",
     "formed": 2000,
@@ -3614,73 +3924,80 @@
     "fr_rank": 3,
     "final_votes": 0,
     "rank": 3,
-    "revival": false
+    "revival": false,
+    "entry_no": 4464
    },
    {
-    "order": null,
+    "order": 2,
     "name": "笑い飯",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 637,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 4489
    },
    {
-    "order": null,
+    "order": 5,
     "name": "U字工事",
-    "office": "",
-    "formed": null,
+    "office": "アミー・パーク",
+    "formed": 2000,
     "score": 623,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 4486
    },
    {
-    "order": null,
+    "order": 1,
     "name": "ダイアン",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2000,
     "score": 619,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": false
+    "revival": false,
+    "entry_no": 4455
    },
    {
-    "order": null,
+    "order": 3,
     "name": "モンスターエンジン",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2007,
     "score": 614,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 4485
    },
    {
-    "order": null,
+    "order": 8,
     "name": "キングコング",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1999,
     "score": 612,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 4440
    },
    {
-    "order": null,
+    "order": 6,
     "name": "ザ・パンチ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 1998,
     "score": 591,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 4441
    }
   ],
   "semis": [
@@ -4019,91 +4336,7 @@
   "note": "",
   "qf": [],
   "info": {
-   "キングコング": [
-    null,
-    1999
-   ],
-   "麒麟": [
-    null,
-    1999
-   ],
-   "とろサーモン": [
-    null,
-    2002
-   ],
-   "ハライチ": [
-    null,
-    2006
-   ],
-   "風藤松原": [
-    null,
-    2004
-   ],
-   "ナイツ": [
-    "マセキ芸能社",
-    2000
-   ],
-   "ゆったり感": [
-    null,
-    2004
-   ],
-   "チーモンチョーチュウ": [
-    null,
-    2001
-   ],
-   "東京ダイナマイト": [
-    null,
-    2001
-   ],
-   "ヘッドライト": [
-    null,
-    2000
-   ],
-   "銀シャリ": [
-    null,
-    2005
-   ],
-   "囲碁将棋": [
-    null,
-    2004
-   ],
-   "我が家": [
-    null,
-    2003
-   ],
-   "藤崎マーケット": [
-    null,
-    2005
-   ],
-   "タイムマシーン3号": [
-    null,
-    2000
-   ],
-   "南海キャンディーズ": [
-    null,
-    2003
-   ],
-   "笑い飯": [
-    null,
-    2000
-   ],
-   "ギャロップ": [
-    null,
-    2003
-   ],
-   "モンスターエンジン": [
-    null,
-    2007
-   ],
-   "スマイル": [
-    null,
-    2003
-   ],
-   "オードリー": [
-    "ケイダッシュステージ",
-    2000
-   ],
-   "カナリア": [
+   "スーパーマラドーナ": [
     null,
     2003
    ],
@@ -4111,11 +4344,83 @@
     null,
     2003
    ],
-   "ダイアン": [
+   "タイムマシーン3号": [
     null,
     2000
    ],
-   "スーパーマラドーナ": [
+   "千鳥": [
+    null,
+    2000
+   ],
+   "笑い飯": [
+    "吉本",
+    2000
+   ],
+   "スピードワゴン": [
+    null,
+    1998
+   ],
+   "オードリー": [
+    "ケイダッシュステージ",
+    2000
+   ],
+   "ハライチ": [
+    null,
+    2006
+   ],
+   "銀シャリ": [
+    null,
+    2005
+   ],
+   "我が家": [
+    null,
+    2003
+   ],
+   "ハリセンボン": [
+    null,
+    2003
+   ],
+   "ナイツ": [
+    "マセキ芸能社",
+    2000
+   ],
+   "麒麟": [
+    null,
+    1999
+   ],
+   "磁石": [
+    null,
+    2000
+   ],
+   "東京ダイナマイト": [
+    null,
+    2001
+   ],
+   "流れ星": [
+    null,
+    2000
+   ],
+   "ピース": [
+    null,
+    2003
+   ],
+   "ゆったり感": [
+    null,
+    2004
+   ],
+   "とろサーモン": [
+    null,
+    2002
+   ],
+   "キングコング": [
+    "吉本",
+    1999
+   ],
+   "モンスターエンジン": [
+    "吉本",
+    2007
+   ],
+   "ジャルジャル": [
     null,
     2003
    ],
@@ -4123,37 +4428,77 @@
     null,
     2001
    ],
+   "U字工事": [
+    "アミー・パーク",
+    2000
+   ],
+   "スマイル": [
+    null,
+    2003
+   ],
+   "アジアン": [
+    null,
+    2002
+   ],
+   "ヘッドライト": [
+    null,
+    2000
+   ],
    "天竺鼠": [
     null,
     2004
    ],
-   "ハイキングウォーキング": [
+   "南海キャンディーズ": [
     null,
-    2001
-   ],
-   "磁石": [
-    null,
-    2000
-   ],
-   "流れ星": [
-    null,
-    2000
+    2003
    ],
    "NON STYLE": [
     "吉本",
+    2000
+   ],
+   "POISON GIRL BAND": [
+    null,
     2000
    ],
    "マヂカルラブリー": [
     null,
     2007
    ],
-   "ジャルジャル": [
+   "ダイアン": [
+    "吉本",
+    2000
+   ],
+   "風藤松原": [
+    null,
+    2004
+   ],
+   "囲碁将棋": [
+    null,
+    2004
+   ],
+   "ギャロップ": [
     null,
     2003
    ],
-   "POISON GIRL BAND": [
+   "ザ・パンチ": [
+    "吉本",
+    1998
+   ],
+   "藤崎マーケット": [
     null,
-    2000
+    2005
+   ],
+   "ハイキングウォーキング": [
+    null,
+    2001
+   ],
+   "カナリア": [
+    null,
+    2003
+   ],
+   "チーモンチョーチュウ": [
+    null,
+    2001
    ]
   }
  },
@@ -4165,7 +4510,7 @@
   "judges": "中田カウス, 渡辺正行, オール巨人, 東国原英夫, 上沼恵美子, 松本人志, 島田紳助",
   "finalists": [
    {
-    "order": null,
+    "order": 8,
     "name": "パンクブーブー",
     "office": "吉本",
     "formed": 2001,
@@ -4173,10 +4518,11 @@
     "fr_rank": 2,
     "final_votes": 7,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 4610
    },
    {
-    "order": null,
+    "order": 5,
     "name": "笑い飯",
     "office": "吉本",
     "formed": 2000,
@@ -4184,10 +4530,11 @@
     "fr_rank": 1,
     "final_votes": 0,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 4629
    },
    {
-    "order": null,
+    "order": 9,
     "name": "NON STYLE",
     "office": "吉本",
     "formed": 2000,
@@ -4195,73 +4542,80 @@
     "fr_rank": 3,
     "final_votes": 0,
     "rank": 3,
-    "revival": true
+    "revival": true,
+    "entry_no": 4603
    },
    {
-    "order": null,
+    "order": 1,
     "name": "ナイツ",
-    "office": "",
-    "formed": null,
+    "office": "マセキ芸能社",
+    "formed": 2001,
     "score": 634,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 4600
    },
    {
-    "order": null,
+    "order": 6,
     "name": "ハライチ",
-    "office": "",
-    "formed": null,
+    "office": "ワタナベ",
+    "formed": 2006,
     "score": 628,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 4608
    },
    {
-    "order": null,
+    "order": 3,
     "name": "東京ダイナマイト",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2001,
     "score": 614,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": false
+    "revival": false,
+    "entry_no": 4598
    },
    {
-    "order": null,
+    "order": 7,
     "name": "モンスターエンジン",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2007,
     "score": 610,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 4624
    },
    {
-    "order": null,
+    "order": 2,
     "name": "南海キャンディーズ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2003,
     "score": 607,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 4602
    },
    {
-    "order": null,
+    "order": 4,
     "name": "ハリセンボン",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2003,
     "score": 595,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 4609
    }
   ],
   "semis": [
@@ -4610,117 +4964,9 @@
   "note": "",
   "qf": [],
   "info": {
-   "かまいたち": [
-    null,
-    2004
-   ],
-   "キングコング": [
-    null,
-    1999
-   ],
-   "三拍子": [
-    null,
-    2001
-   ],
-   "とろサーモン": [
-    null,
-    2002
-   ],
-   "ハライチ": [
-    null,
-    2006
-   ],
-   "風藤松原": [
-    null,
-    2004
-   ],
-   "ナイツ": [
-    null,
-    2001
-   ],
-   "ゆったり感": [
-    null,
-    2004
-   ],
-   "コマンダンテ": [
-    null,
-    2008
-   ],
-   "チーモンチョーチュウ": [
-    null,
-    2001
-   ],
-   "東京ダイナマイト": [
-    null,
-    2001
-   ],
-   "ヘッドライト": [
-    null,
-    2000
-   ],
-   "銀シャリ": [
-    null,
-    2005
-   ],
-   "囲碁将棋": [
-    null,
-    2004
-   ],
-   "さらば青春の光": [
-    null,
-    2008
-   ],
-   "見取り図": [
-    null,
-    2007
-   ],
-   "我が家": [
+   "スーパーマラドーナ": [
     null,
     2003
-   ],
-   "藤崎マーケット": [
-    null,
-    2005
-   ],
-   "タイムマシーン3号": [
-    null,
-    2000
-   ],
-   "南海キャンディーズ": [
-    null,
-    2003
-   ],
-   "井下好井": [
-    null,
-    2007
-   ],
-   "笑い飯": [
-    "吉本",
-    2000
-   ],
-   "ギャロップ": [
-    null,
-    2003
-   ],
-   "モンスターエンジン": [
-    null,
-    2007
-   ],
-   "スマイル": [
-    null,
-    2003
-   ],
-   "カナリア": [
-    null,
-    2003
-   ],
-   "和牛": [
-    null,
-    2006
-   ],
-   "トレンディエンジェル": [
-    null,
-    2005
    ],
    "プラス・マイナス": [
     null,
@@ -4730,49 +4976,173 @@
     null,
     2006
    ],
-   "ダイアン": [
+   "タイムマシーン3号": [
     null,
     2000
    ],
-   "スーパーマラドーナ": [
+   "コマンダンテ": [
     null,
-    2003
+    2008
    ],
-   "スリムクラブ": [
+   "千鳥": [
+    null,
+    2000
+   ],
+   "笑い飯": [
+    "吉本",
+    2000
+   ],
+   "ハライチ": [
+    "ワタナベ",
+    2006
+   ],
+   "見取り図": [
+    null,
+    2007
+   ],
+   "和牛": [
+    null,
+    2006
+   ],
+   "銀シャリ": [
     null,
     2005
    ],
-   "パンクブーブー": [
+   "我が家": [
+    null,
+    2003
+   ],
+   "ハリセンボン": [
     "吉本",
+    2003
+   ],
+   "ナイツ": [
+    "マセキ芸能社",
     2001
    ],
-   "天竺鼠": [
+   "かまいたち": [
     null,
     2004
    ],
-   "ハイキングウォーキング": [
+   "井下好井": [
     null,
-    2001
+    2007
    ],
    "磁石": [
     null,
     2000
    ],
+   "東京ダイナマイト": [
+    "吉本",
+    2001
+   ],
    "流れ星": [
     null,
     2000
    ],
-   "NON STYLE": [
+   "ゆったり感": [
+    null,
+    2004
+   ],
+   "トレンディエンジェル": [
+    null,
+    2005
+   ],
+   "とろサーモン": [
+    null,
+    2002
+   ],
+   "キングコング": [
+    null,
+    1999
+   ],
+   "モンスターエンジン": [
     "吉本",
-    2000
+    2007
+   ],
+   "さらば青春の光": [
+    null,
+    2008
    ],
    "ジャルジャル": [
     null,
     2003
    ],
+   "パンクブーブー": [
+    "吉本",
+    2001
+   ],
+   "U字工事": [
+    null,
+    2000
+   ],
+   "スマイル": [
+    null,
+    2003
+   ],
+   "アジアン": [
+    null,
+    2002
+   ],
+   "ヘッドライト": [
+    null,
+    2000
+   ],
+   "天竺鼠": [
+    null,
+    2004
+   ],
+   "南海キャンディーズ": [
+    "吉本",
+    2003
+   ],
+   "NON STYLE": [
+    "吉本",
+    2000
+   ],
    "POISON GIRL BAND": [
     null,
     2000
+   ],
+   "スリムクラブ": [
+    null,
+    2005
+   ],
+   "ダイアン": [
+    null,
+    2000
+   ],
+   "風藤松原": [
+    null,
+    2004
+   ],
+   "囲碁将棋": [
+    null,
+    2004
+   ],
+   "ギャロップ": [
+    null,
+    2003
+   ],
+   "三拍子": [
+    null,
+    2001
+   ],
+   "藤崎マーケット": [
+    null,
+    2005
+   ],
+   "ハイキングウォーキング": [
+    null,
+    2001
+   ],
+   "カナリア": [
+    null,
+    2003
+   ],
+   "チーモンチョーチュウ": [
+    null,
+    2001
    ]
   }
  },
@@ -4784,7 +5154,7 @@
   "judges": "中田カウス, 宮迫博之, 渡辺正行, 大竹まこと, 南原清隆, 松本人志, 島田紳助",
   "finalists": [
    {
-    "order": null,
+    "order": 6,
     "name": "笑い飯",
     "office": "吉本",
     "formed": 2000,
@@ -4792,10 +5162,11 @@
     "fr_rank": 1,
     "final_votes": 4,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 4835
    },
    {
-    "order": null,
+    "order": 3,
     "name": "スリムクラブ",
     "office": "吉本",
     "formed": 2005,
@@ -4803,10 +5174,11 @@
     "fr_rank": 3,
     "final_votes": 3,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 4802
    },
    {
-    "order": null,
+    "order": 9,
     "name": "パンクブーブー",
     "office": "吉本",
     "formed": 2001,
@@ -4814,73 +5186,80 @@
     "fr_rank": 1,
     "final_votes": 0,
     "rank": 3,
-    "revival": true
+    "revival": true,
+    "entry_no": 4820
    },
    {
-    "order": null,
+    "order": 8,
     "name": "ピース",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2003,
     "score": 629,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 3036
    },
    {
-    "order": null,
+    "order": 4,
     "name": "銀シャリ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2005,
     "score": 627,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 4792
    },
    {
-    "order": null,
+    "order": 5,
     "name": "ナイツ",
-    "office": "",
-    "formed": null,
+    "office": "マセキ芸能社",
+    "formed": 2001,
     "score": 626,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": false
+    "revival": false,
+    "entry_no": 4816
    },
    {
-    "order": null,
+    "order": 7,
     "name": "ハライチ",
-    "office": "",
-    "formed": null,
+    "office": "ワタナベ",
+    "formed": 2006,
     "score": 620,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 4818
    },
    {
-    "order": null,
+    "order": 2,
     "name": "ジャルジャル",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2003,
     "score": 606,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 4797
    },
    {
-    "order": null,
+    "order": 1,
     "name": "カナリア",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2003,
     "score": 592,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 4789
    }
   ],
   "semis": [
@@ -5009,81 +5388,89 @@
   "note": "",
   "qf": [],
   "info": {
-   "ゆったり感": [
+   "ピース": [
+    "吉本",
+    2003
+   ],
+   "我が家": [
     null,
-    2004
+    2003
+   ],
+   "タイムマシーン3号": [
+    null,
+    2000
+   ],
+   "銀シャリ": [
+    "吉本",
+    2005
    ],
    "笑撃戦隊": [
     null,
     2008
    ],
-   "モンスターエンジン": [
+   "ゆったり感": [
     null,
-    2007
+    2004
+   ],
+   "千鳥": [
+    null,
+    2000
    ],
    "パンクブーブー": [
     "吉本",
     2001
    ],
-   "チーモンチョーチュウ": [
-    null,
+   "ナイツ": [
+    "マセキ芸能社",
     2001
    ],
-   "東京ダイナマイト": [
-    null,
-    2001
+   "笑い飯": [
+    "吉本",
+    2000
    ],
-   "銀シャリ": [
+   "POISON GIRL BAND": [
     null,
+    2000
+   ],
+   "マヂカルラブリー": [
+    null,
+    2007
+   ],
+   "スリムクラブ": [
+    "吉本",
     2005
    ],
    "囲碁将棋": [
     null,
     2004
    ],
-   "カナリア": [
+   "チーモンチョーチュウ": [
     null,
-    2003
+    2001
+   ],
+   "モンスターエンジン": [
+    null,
+    2007
+   ],
+   "ハライチ": [
+    "ワタナベ",
+    2006
    ],
    "磁石": [
     null,
     2000
    ],
-   "我が家": [
-    null,
-    2003
-   ],
-   "マヂカルラブリー": [
-    null,
-    2007
-   ],
-   "タイムマシーン3号": [
-    null,
-    2000
-   ],
-   "ハライチ": [
-    null,
-    2006
-   ],
-   "ジャルジャル": [
-    null,
-    2003
-   ],
-   "スリムクラブ": [
-    "吉本",
-    2005
-   ],
-   "笑い飯": [
-    "吉本",
-    2000
-   ],
-   "ナイツ": [
+   "東京ダイナマイト": [
     null,
     2001
    ],
-   "POISON GIRL BAND": [
-    null,
-    2000
+   "カナリア": [
+    "吉本",
+    2003
+   ],
+   "ジャルジャル": [
+    "吉本",
+    2003
    ]
   }
  },
@@ -5103,7 +5490,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": false,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 878
    },
    {
     "order": 2,
@@ -5114,7 +5502,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 390
    },
    {
     "order": 3,
@@ -5125,7 +5514,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 634
    },
    {
     "order": 4,
@@ -5136,7 +5526,8 @@
     "fr_rank": 6,
     "final_votes": null,
     "revival": false,
-    "rank": 6
+    "rank": 6,
+    "entry_no": 73
    },
    {
     "order": 5,
@@ -5147,7 +5538,8 @@
     "fr_rank": 1,
     "final_votes": 1,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 2021
    },
    {
     "order": 6,
@@ -5158,7 +5550,8 @@
     "fr_rank": 3,
     "final_votes": 2,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 1928
    },
    {
     "order": 7,
@@ -5169,7 +5562,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": false,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 2929
    },
    {
     "order": 8,
@@ -5180,7 +5574,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": false,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 1128
    },
    {
     "order": 9,
@@ -5191,7 +5586,8 @@
     "fr_rank": 2,
     "final_votes": 6,
     "revival": true,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 2311
    }
   ],
   "semis": [
@@ -5451,41 +5847,45 @@
   ],
   "qf_added": [],
   "info": {
-   "まっかちん": [
+   "LLR": [
     "吉本",
-    2012
+    2002
    ],
-   "かまいたち": [
+   "スーパーマラドーナ": [
     "吉本",
-    2004
+    2003
    ],
-   "ダイタク": [
+   "二遊間": [
     "吉本",
-    2009
+    2015
    ],
-   "ザ・パーフェクト": [
-    "サンミュージック",
-    2013
+   "プラス・マイナス": [
+    "吉本",
+    2003
    ],
-   "Aマッソ": [
+   "ジャングルポケット": [
+    "吉本",
+    2006
+   ],
+   "タイムマシーン3号": [
+    "太田プロ",
+    2000
+   ],
+   "笑撃戦隊": [
     "ワタナベ",
-    2010
+    2007
    ],
    "どんぐり兄弟": [
     "松竹芸能",
     2008
    ],
-   "錦鯉": [
-    "SMA",
-    2012
-   ],
-   "三拍子": [
-    "サンミュージック",
-    2001
-   ],
-   "てんぐ": [
+   "相席スタート": [
     "吉本",
-    2004
+    2013
+   ],
+   "田畑藤本": [
+    "吉本",
+    2007
    ],
    "ヤーレンズ": [
     "ケイダッシュステージ",
@@ -5495,31 +5895,15 @@
     "太田プロ",
     2006
    ],
-   "ボーイフレンド": [
-    "吉本",
-    2007
-   ],
-   "とろサーモン": [
-    "吉本",
-    2002
-   ],
-   "ドドん": [
-    "浅井企画",
-    2009
-   ],
    "ハライチ": [
     "ワタナベ",
     2006
    ],
-   "風藤松原": [
-    "太田プロ",
-    2004
+   "ラフ次元": [
+    "吉本",
+    2006
    ],
-   "ナイツ": [
-    "マセキ芸能社",
-    2001
-   ],
-   "金属バット": [
+   "見取り図": [
     "吉本",
     2007
    ],
@@ -5527,27 +5911,99 @@
     "サンミュージック",
     2010
    ],
-   "メイプル超合金": [
-    "サンミュージック",
-    2012
-   ],
-   "マユリカ": [
+   "タナからイケダ": [
     "吉本",
-    2011
+    2005
    ],
    "トップリード": [
     "太田プロ",
     2001
    ],
-   "ラフ次元": [
+   "メイプル超合金": [
+    "サンミュージック",
+    2012
+   ],
+   "からし蓮根": [
+    "吉本",
+    2013
+   ],
+   "和牛": [
     "吉本",
     2006
    ],
-   "吉田たち": [
+   "エレファントジョン": [
+    "人力舎",
+    2004
+   ],
+   "ジャムファミリア": [
+    "吉本",
+    2014
+   ],
+   "錦鯉": [
+    "SMA",
+    2012
+   ],
+   "フレミング": [
+    "吉本",
+    2011
+   ],
+   "アイロンヘッド": [
     "吉本",
     2007
    ],
-   "ニューヨーク": [
+   "令和喜多みな実": [
+    "吉本",
+    2008
+   ],
+   "まっかちん": [
+    "吉本",
+    2012
+   ],
+   "我が家": [
+    "ワタナベ",
+    2003
+   ],
+   "銀シャリ": [
+    "吉本",
+    2005
+   ],
+   "ヒガシ逢ウサカ": [
+    "吉本",
+    2010
+   ],
+   "馬鹿よ貴方は": [
+    "オフィス北野",
+    2008
+   ],
+   "ザ・プラン9": [
+    "吉本",
+    2001
+   ],
+   "ナイツ": [
+    "マセキ芸能社",
+    2001
+   ],
+   "アキナ": [
+    "吉本",
+    2012
+   ],
+   "かまいたち": [
+    "吉本",
+    2004
+   ],
+   "井下好井": [
+    "吉本",
+    2007
+   ],
+   "磁石": [
+    "ホリプロコム",
+    2000
+   ],
+   "ダンビラムーチョ": [
+    "吉本",
+    2011
+   ],
+   "ヨコハマホームラン": [
     "吉本",
     2010
    ],
@@ -5555,113 +6011,89 @@
     "吉本",
     2004
    ],
-   "ハンジロウ": [
-    "マセキ芸能社",
-    2003
-   ],
-   "チーモンチョーチュウ": [
-    "吉本",
-    2001
-   ],
    "東京ダイナマイト": [
     "吉本",
     2001
    ],
-   "ヘッドライト": [
-    "吉本",
-    2000
-   ],
-   "銀シャリ": [
-    "吉本",
-    2005
-   ],
-   "アイロンヘッド": [
-    "吉本",
-    2007
-   ],
-   "囲碁将棋": [
-    "吉本",
-    2004
-   ],
-   "さらば青春の光": [
-    "ザ・森東",
-    2008
-   ],
-   "えんにち": [
-    "吉本",
-    2006
-   ],
-   "ジャムファミリア": [
-    "吉本",
-    2014
-   ],
-   "見取り図": [
-    "吉本",
-    2007
-   ],
-   "我が家": [
+   "Aマッソ": [
     "ワタナベ",
-    2003
-   ],
-   "藤崎マーケット": [
-    "吉本",
-    2005
-   ],
-   "タイムマシーン3号": [
-    "太田プロ",
-    2000
-   ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "ジャイアントジャイアン": [
-    "浅井企画",
-    2013
-   ],
-   "ヒガシ逢ウサカ": [
-    "吉本",
     2010
    ],
-   "井下好井": [
-    "吉本",
-    2007
-   ],
-   "からし蓮根": [
+   "ニッポンの社長": [
     "吉本",
     2013
    ],
-   "二遊間": [
-    "吉本",
-    2015
+   "流れ星": [
+    "浅井企画",
+    2000
    ],
-   "タモンズ": [
+   "金属バット": [
     "吉本",
-    2006
-   ],
-   "LLR": [
-    "吉本",
-    2002
-   ],
-   "タナからイケダ": [
-    "吉本",
-    2005
-   ],
-   "笑撃戦隊": [
-    "ワタナベ",
     2007
+   ],
+   "オジンオズボーン": [
+    "松竹芸能",
+    1999
+   ],
+   "ザ・パーフェクト": [
+    "サンミュージック",
+    2013
+   ],
+   "ミキ": [
+    "吉本",
+    2012
+   ],
+   "アインシュタイン": [
+    "吉本",
+    2011
    ],
    "尼神インター": [
     "吉本",
     2007
    ],
-   "てんしとあくま": [
+   "トレンディエンジェル": [
     "吉本",
-    2008
+    2005
+   ],
+   "マユリカ": [
+    "吉本",
+    2011
+   ],
+   "とろサーモン": [
+    "吉本",
+    2002
+   ],
+   "ダイタク": [
+    "吉本",
+    2009
    ],
    "モンスターエンジン": [
     "吉本",
     2007
+   ],
+   "さらば青春の光": [
+    "ザ・森東",
+    2008
+   ],
+   "てんしとあくま": [
+    "吉本",
+    2008
+   ],
+   "三四郎": [
+    "マセキ芸能社",
+    2005
+   ],
+   "ジャルジャル": [
+    "吉本",
+    2003
+   ],
+   "ボーイフレンド": [
+    "吉本",
+    2007
+   ],
+   "セルライトスパ": [
+    "吉本",
+    2009
    ],
    "学天即": [
     "吉本",
@@ -5671,129 +6103,93 @@
     "ケイダッシュステージ",
     2001
    ],
-   "アインシュタイン": [
-    "吉本",
-    2011
-   ],
-   "セバスチャン": [
-    "松竹芸能",
-    2009
-   ],
-   "和牛": [
-    "吉本",
-    2006
-   ],
-   "トレンディエンジェル": [
-    "吉本",
-    2005
-   ],
-   "プラス・マイナス": [
-    "吉本",
-    2003
-   ],
-   "三四郎": [
-    "マセキ芸能社",
-    2005
-   ],
-   "ジャングルポケット": [
-    "吉本",
-    2006
-   ],
-   "馬鹿よ貴方は": [
-    "オフィス北野",
-    2008
-   ],
-   "ダイアン": [
+   "ヘッドライト": [
     "吉本",
     2000
-   ],
-   "スーパーマラドーナ": [
-    "吉本",
-    2003
-   ],
-   "ヨコハマホームラン": [
-    "吉本",
-    2010
-   ],
-   "スリムクラブ": [
-    "吉本",
-    2005
-   ],
-   "ダンビラムーチョ": [
-    "吉本",
-    2011
-   ],
-   "相席スタート": [
-    "吉本",
-    2013
-   ],
-   "ニッポンの社長": [
-    "吉本",
-    2013
-   ],
-   "ザ・プラン9": [
-    "吉本",
-    2001
    ],
    "天竺鼠": [
     "吉本",
     2004
    ],
-   "ハイキングウォーキング": [
+   "吉田たち": [
     "吉本",
-    2001
+    2007
    ],
-   "センサールマン": [
-    "スパンキープロダクション",
-    2012
-   ],
-   "ミキ": [
+   "ニューヨーク": [
     "吉本",
-    2012
+    2010
    ],
-   "アキナ": [
+   "タモンズ": [
     "吉本",
-    2012
+    2006
    ],
-   "令和喜多みな実": [
-    "吉本",
-    2008
-   ],
-   "フレミング": [
-    "吉本",
-    2011
-   ],
-   "オジンオズボーン": [
+   "セバスチャン": [
     "松竹芸能",
-    1999
+    2009
    ],
-   "エレファントジョン": [
-    "人力舎",
-    2004
+   "ハンジロウ": [
+    "マセキ芸能社",
+    2003
    ],
-   "磁石": [
-    "ホリプロコム",
-    2000
-   ],
-   "流れ星": [
-    "浅井企画",
+   "POISON GIRL BAND": [
+    "吉本",
     2000
    ],
    "マヂカルラブリー": [
     "吉本",
     2007
    ],
-   "田畑藤本": [
+   "スリムクラブ": [
     "吉本",
-    2007
+    2005
    ],
-   "ジャルジャル": [
+   "えんにち": [
     "吉本",
-    2003
+    2006
    ],
-   "POISON GIRL BAND": [
+   "ダイアン": [
     "吉本",
     2000
+   ],
+   "風藤松原": [
+    "太田プロ",
+    2004
+   ],
+   "囲碁将棋": [
+    "吉本",
+    2004
+   ],
+   "ジャイアントジャイアン": [
+    "浅井企画",
+    2013
+   ],
+   "三拍子": [
+    "サンミュージック",
+    2001
+   ],
+   "藤崎マーケット": [
+    "吉本",
+    2005
+   ],
+   "センサールマン": [
+    "スパンキープロダクション",
+    2012
+   ],
+   "ハイキングウォーキング": [
+    "吉本",
+    2001
+   ],
+   "てんぐ": [
+    "吉本",
+    2004
+   ],
+   "ドドん": [
+    "浅井企画",
+    2009
+   ],
+   "チーモンチョーチュウ": [
+    "吉本",
+    2001
    ]
   }
  },
@@ -5813,7 +6209,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 231
    },
    {
     "order": 2,
@@ -5824,7 +6221,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": false,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 73
    },
    {
     "order": 3,
@@ -5835,7 +6233,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": false,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 1843
    },
    {
     "order": 4,
@@ -5846,7 +6245,8 @@
     "fr_rank": 1,
     "final_votes": 3,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 1949
    },
    {
     "order": 5,
@@ -5857,7 +6257,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": false,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 2453
    },
    {
     "order": 6,
@@ -5868,7 +6269,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 1888
    },
    {
     "order": 7,
@@ -5879,7 +6281,8 @@
     "fr_rank": 3,
     "final_votes": 1,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 171
    },
    {
     "order": 8,
@@ -5890,7 +6293,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": false,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 2479
    },
    {
     "order": 9,
@@ -5901,7 +6305,8 @@
     "fr_rank": 2,
     "final_votes": 1,
     "revival": true,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 1796
    }
   ],
   "semis": [
@@ -6178,35 +6583,187 @@
    "インディアンス"
   ],
   "info": {
-   "ゆにばーす": [
+   "スーパーマラドーナ": [
+    "吉本",
+    2003
+   ],
+   "ラニーノーズ": [
+    "吉本",
+    2012
+   ],
+   "シンクロック": [
+    "吉本",
+    2011
+   ],
+   "プラス・マイナス": [
+    "吉本",
+    2003
+   ],
+   "ジュリエッタ": [
     "吉本",
     2013
+   ],
+   "なすなかにし": [
+    "松竹芸能",
+    2001
+   ],
+   "デルマパンゲ": [
+    "吉本",
+    2009
+   ],
+   "コマンダンテ": [
+    "吉本",
+    2008
+   ],
+   "笑撃戦隊": [
+    "ワタナベ",
+    2008
+   ],
+   "相席スタート": [
+    "吉本",
+    2013
+   ],
+   "テゴネハンバーグ": [
+    "吉本",
+    2009
+   ],
+   "アルコ&ピース": [
+    "太田プロ",
+    2006
+   ],
+   "ハライチ": [
+    "ワタナベ",
+    2006
+   ],
+   "ラフ次元": [
+    "吉本",
+    2006
+   ],
+   "見取り図": [
+    "吉本",
+    2007
+   ],
+   "ペンギンズ": [
+    "サンミュージック",
+    2015
+   ],
+   "タナからイケダ": [
+    "吉本",
+    2005
+   ],
+   "メイプル超合金": [
+    "サンミュージック",
+    2012
+   ],
+   "からし蓮根": [
+    "吉本",
+    2013
+   ],
+   "和牛": [
+    "吉本",
+    2006
+   ],
+   "エレファントジョン": [
+    "人力舎",
+    2004
+   ],
+   "錦鯉": [
+    "SMA",
+    2012
+   ],
+   "大自然": [
+    "吉本",
+    2015
+   ],
+   "アイロンヘッド": [
+    "吉本",
+    2007
+   ],
+   "令和喜多みな実": [
+    "吉本",
+    2008
+   ],
+   "ダンシングヒーロー": [
+    "SMA",
+    2015
+   ],
+   "銀シャリ": [
+    "吉本",
+    2005
+   ],
+   "にゅ~くれ~ぷ": [
+    "浅井企画",
+    2008
+   ],
+   "マテンロウ": [
+    "吉本",
+    2009
+   ],
+   "馬鹿よ貴方は": [
+    "オフィス北野",
+    2008
+   ],
+   "ザ・プラン9": [
+    "吉本",
+    2001
+   ],
+   "ヘンダーソン": [
+    "吉本",
+    2008
+   ],
+   "プリンセス金魚": [
+    "ワタナベ",
+    2005
+   ],
+   "アキナ": [
+    "吉本",
+    2012
    ],
    "かまいたち": [
     "吉本",
     2004
    ],
-   "ピーマンズスタンダード": [
-    "松竹芸能",
-    2005
+   "パニーニ": [
+    "太田プロ",
+    2007
+   ],
+   "カナリア": [
+    "吉本",
+    2003
+   ],
+   "インディアンス": [
+    "吉本",
+    2010
+   ],
+   "東京ダイナマイト": [
+    "吉本",
+    2001
+   ],
+   "マッハスピード豪速球": [
+    "オフィス北野",
+    2010
+   ],
+   "Aマッソ": [
+    "ワタナベ",
+    2010
+   ],
+   "ギンナナ": [
+    "吉本",
+    2010
+   ],
+   "湘南デストラーデ": [
+    "SMA",
+    2009
+   ],
+   "すゑひろがりず": [
+    "吉本",
+    2011
    ],
    "ロングコートダディ": [
     "吉本",
     2009
    ],
-   "ダイタク": [
-    "吉本",
-    2009
-   ],
-   "ネイビーズアフロ": [
-    "吉本",
-    2011
-   ],
-   "まめのき": [
-    "SMA",
-    2016
-   ],
-   "ミルクボーイ": [
+   "金属バット": [
     "吉本",
     2007
    ],
@@ -6214,81 +6771,125 @@
     "サンミュージック",
     2013
    ],
-   "Aマッソ": [
-    "ワタナベ",
-    2010
-   ],
-   "錦鯉": [
-    "SMA",
+   "ミキ": [
+    "吉本",
     2012
    ],
-   "晴天サンティ": [
-    "アマチュア",
+   "カミナリ": [
+    "グレープカンパニー",
+    2011
+   ],
+   "まめのき": [
+    "SMA",
     2016
    ],
-   "三拍子": [
-    "サンミュージック",
-    2001
-   ],
-   "ななまがり": [
-    "吉本",
-    2008
-   ],
-   "アルコ&ピース": [
-    "太田プロ",
-    2006
-   ],
-   "霜降り明星": [
+   "ゆにばーす": [
     "吉本",
     2013
    ],
-   "ダンシングヒーロー": [
-    "SMA",
-    2015
-   ],
-   "とろサーモン": [
+   "ムニムニヤエバ": [
     "吉本",
-    2002
+    2013
    ],
-   "ドドん": [
-    "浅井企画",
-    2009
-   ],
-   "ハライチ": [
-    "ワタナベ",
-    2006
-   ],
-   "たぬきごはん": [
-    "松竹芸能",
+   "アインシュタイン": [
+    "吉本",
     2011
    ],
-   "金属バット": [
+   "尼神インター": [
     "吉本",
     2007
    ],
-   "ちょんまげラーメン": [
+   "武者武者": [
     "吉本",
-    2010
-   ],
-   "メイプル超合金": [
-    "サンミュージック",
-    2012
+    2009
    ],
    "マユリカ": [
     "吉本",
     2011
    ],
-   "湘南デストラーデ": [
-    "SMA",
-    2009
+   "霜降り明星": [
+    "吉本",
+    2013
    ],
-   "ヘンダーソン": [
+   "とろサーモン": [
+    "吉本",
+    2002
+   ],
+   "すっきりソング": [
+    "SMA",
+    2015
+   ],
+   "ななまがり": [
     "吉本",
     2008
    ],
-   "ラフ次元": [
+   "ダイタク": [
     "吉本",
-    2006
+    2009
+   ],
+   "男性ブランコ": [
+    "吉本",
+    2011
+   ],
+   "コーンスターチ": [
+    "吉本",
+    2007
+   ],
+   "ランジャタイ": [
+    "オフィス北野",
+    2007
+   ],
+   "モンスターエンジン": [
+    "吉本",
+    2007
+   ],
+   "ウエストランド": [
+    "タイタン",
+    2008
+   ],
+   "さらば青春の光": [
+    "ザ・森東",
+    2008
+   ],
+   "アントワネット": [
+    "ワタナベ",
+    2013
+   ],
+   "てんしとあくま": [
+    "吉本",
+    2008
+   ],
+   "三四郎": [
+    "マセキ芸能社",
+    2005
+   ],
+   "ジャルジャル": [
+    "吉本",
+    2003
+   ],
+   "セルライトスパ": [
+    "吉本",
+    2009
+   ],
+   "学天即": [
+    "吉本",
+    2005
+   ],
+   "祇園": [
+    "吉本",
+    2008
+   ],
+   "ネイビーズアフロ": [
+    "吉本",
+    2011
+   ],
+   "たぬきごはん": [
+    "松竹芸能",
+    2011
+   ],
+   "天竺鼠": [
+    "吉本",
+    2004
    ],
    "吉田たち": [
     "吉本",
@@ -6298,277 +6899,81 @@
     "吉本",
     2010
    ],
-   "ランジャタイ": [
-    "オフィス北野",
-    2007
-   ],
-   "コマンダンテ": [
-    "吉本",
-    2008
-   ],
-   "バッドナイス": [
-    "ワタナベ",
-    2013
-   ],
-   "チーモンチョーチュウ": [
-    "吉本",
-    2001
-   ],
-   "東京ダイナマイト": [
-    "吉本",
-    2001
-   ],
-   "アントワネット": [
-    "ワタナベ",
-    2013
-   ],
-   "インディアンス": [
-    "吉本",
-    2010
-   ],
-   "銀シャリ": [
-    "吉本",
+   "ピーマンズスタンダード": [
+    "松竹芸能",
     2005
    ],
-   "アイロンヘッド": [
+   "ミルクボーイ": [
     "吉本",
     2007
-   ],
-   "囲碁将棋": [
-    "吉本",
-    2004
-   ],
-   "ジュリエッタ": [
-    "吉本",
-    2013
-   ],
-   "カミナリ": [
-    "グレープカンパニー",
-    2011
-   ],
-   "さらば青春の光": [
-    "ザ・森東",
-    2008
-   ],
-   "ラニーノーズ": [
-    "吉本",
-    2012
-   ],
-   "えんにち": [
-    "吉本",
-    2006
-   ],
-   "見取り図": [
-    "吉本",
-    2007
-   ],
-   "藤崎マーケット": [
-    "吉本",
-    2005
-   ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "ジャイアントジャイアン": [
-    "浅井企画",
-    2013
    ],
    "南海キャンディーズ": [
     "吉本",
     2003
    ],
-   "大自然": [
-    "吉本",
-    2015
-   ],
-   "プリンセス金魚": [
-    "ワタナベ",
-    2005
-   ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "ウエストランド": [
-    "タイタン",
-    2008
-   ],
-   "ギャロップ": [
-    "吉本",
-    2003
-   ],
-   "武者武者": [
-    "吉本",
-    2009
-   ],
-   "パニーニ": [
-    "太田プロ",
-    2007
-   ],
-   "タナからイケダ": [
-    "吉本",
-    2005
-   ],
-   "笑撃戦隊": [
-    "ワタナベ",
-    2008
-   ],
-   "尼神インター": [
+   "マヂカルラブリー": [
     "吉本",
     2007
    ],
-   "てんしとあくま": [
-    "吉本",
-    2008
-   ],
-   "モンスターエンジン": [
-    "吉本",
-    2007
-   ],
-   "学天即": [
-    "吉本",
-    2005
-   ],
-   "なすなかにし": [
-    "松竹芸能",
-    2001
-   ],
-   "マッハスピード豪速球": [
-    "オフィス北野",
-    2010
-   ],
-   "アインシュタイン": [
-    "吉本",
-    2011
-   ],
-   "シンクロック": [
-    "吉本",
-    2011
-   ],
-   "カナリア": [
-    "吉本",
-    2003
-   ],
-   "デルマパンゲ": [
-    "吉本",
-    2009
-   ],
-   "和牛": [
-    "吉本",
-    2006
-   ],
-   "すっきりソング": [
-    "SMA",
-    2015
-   ],
-   "プラス・マイナス": [
-    "吉本",
-    2003
-   ],
-   "祇園": [
-    "吉本",
-    2008
-   ],
-   "三四郎": [
-    "マセキ芸能社",
-    2005
-   ],
-   "馬鹿よ貴方は": [
-    "オフィス北野",
-    2008
-   ],
-   "スーパーマラドーナ": [
-    "吉本",
-    2003
-   ],
-   "ギンナナ": [
-    "吉本",
-    2010
+   "晴天サンティ": [
+    "アマチュア",
+    2016
    ],
    "スリムクラブ": [
     "吉本",
     2005
    ],
-   "にゅ~くれ~ぷ": [
-    "浅井企画",
-    2008
-   ],
-   "ロングロング": [
-    "ケイマックス",
-    2005
-   ],
-   "相席スタート": [
+   "えんにち": [
     "吉本",
-    2013
-   ],
-   "すゑひろがりず": [
-    "吉本",
-    2011
-   ],
-   "ザ・プラン9": [
-    "吉本",
-    2001
-   ],
-   "天竺鼠": [
-    "吉本",
-    2004
-   ],
-   "センサールマン": [
-    "スパンキープロダクション",
-    2012
-   ],
-   "ミキ": [
-    "吉本",
-    2012
-   ],
-   "男性ブランコ": [
-    "吉本",
-    2011
-   ],
-   "アキナ": [
-    "吉本",
-    2012
-   ],
-   "令和喜多みな実": [
-    "吉本",
-    2008
-   ],
-   "エレファントジョン": [
-    "人力舎",
-    2004
-   ],
-   "マテンロウ": [
-    "吉本",
-    2009
+    2006
    ],
    "トット": [
     "吉本",
     2009
    ],
-   "コーンスターチ": [
+   "囲碁将棋": [
     "吉本",
-    2007
+    2004
    ],
-   "ペンギンズ": [
-    "サンミュージック",
-    2015
+   "バッドナイス": [
+    "ワタナベ",
+    2013
    ],
-   "マヂカルラブリー": [
-    "吉本",
-    2007
-   ],
-   "ジャルジャル": [
+   "ギャロップ": [
     "吉本",
     2003
    ],
-   "テゴネハンバーグ": [
+   "ジャイアントジャイアン": [
+    "浅井企画",
+    2013
+   ],
+   "ロングロング": [
+    "ケイマックス",
+    2005
+   ],
+   "三拍子": [
+    "サンミュージック",
+    2001
+   ],
+   "藤崎マーケット": [
     "吉本",
+    2005
+   ],
+   "センサールマン": [
+    "スパンキープロダクション",
+    2012
+   ],
+   "ちょんまげラーメン": [
+    "吉本",
+    2010
+   ],
+   "ドドん": [
+    "浅井企画",
     2009
    ],
-   "ムニムニヤエバ": [
+   "チーモンチョーチュウ": [
     "吉本",
-    2013
+    2001
    ]
   }
  },
@@ -6588,7 +6993,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 776
    },
    {
     "order": 2,
@@ -6599,7 +7005,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": false,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 3642
    },
    {
     "order": 3,
@@ -6610,7 +7017,8 @@
     "fr_rank": 3,
     "final_votes": 4,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 2465
    },
    {
     "order": 4,
@@ -6621,7 +7029,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": true,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 2000
    },
    {
     "order": 5,
@@ -6632,7 +7041,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": false,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 37
    },
    {
     "order": 6,
@@ -6643,7 +7053,8 @@
     "fr_rank": 10,
     "final_votes": null,
     "revival": false,
-    "rank": 10
+    "rank": 10,
+    "entry_no": 777
    },
    {
     "order": 7,
@@ -6654,7 +7065,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": false,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 1346
    },
    {
     "order": 8,
@@ -6665,7 +7077,8 @@
     "fr_rank": 2,
     "final_votes": 0,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 1826
    },
    {
     "order": 9,
@@ -6676,7 +7089,8 @@
     "fr_rank": 1,
     "final_votes": 3,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 2467
    },
    {
     "order": 10,
@@ -6687,7 +7101,8 @@
     "fr_rank": 6,
     "final_votes": null,
     "revival": false,
-    "rank": 6
+    "rank": 6,
+    "entry_no": 2831
    }
   ],
   "semis": [
@@ -6976,277 +7391,321 @@
   ],
   "qf_added": [],
   "info": {
-   "三日月マンハッタン": [
-    "松竹芸能",
-    2002
+   "スーパーマラドーナ": [
+    "吉本",
+    2003
    ],
-   "ゆにばーす": [
+   "プラス・マイナス": [
+    "吉本",
+    2003
+   ],
+   "ジュリエッタ": [
     "吉本",
     2013
    ],
-   "かまいたち": [
-    "吉本",
-    2004
+   "東京ホテイソン": [
+    "グレープカンパニー",
+    2015
    ],
-   "ピーマンズスタンダード": [
-    "松竹芸能",
-    2005
-   ],
-   "ロングコートダディ": [
-    "吉本",
-    2009
-   ],
-   "ダイタク": [
-    "吉本",
-    2009
-   ],
-   "ネイビーズアフロ": [
-    "吉本",
-    2011
-   ],
-   "ミルクボーイ": [
-    "吉本",
-    2007
-   ],
-   "Aマッソ": [
-    "ワタナベ",
-    2010
-   ],
-   "素敵じゃないか": [
-    "吉本",
-    2014
-   ],
-   "錦鯉": [
-    "SMA",
-    2012
-   ],
-   "四千頭身": [
-    "ワタナベ",
-    2016
-   ],
-   "真空ジェシカ": [
-    "人力舎",
-    2012
-   ],
-   "ななまがり": [
+   "コマンダンテ": [
     "吉本",
     2008
    ],
-   "span!": [
-    "吉本",
-    2004
+   "笑撃戦隊": [
+    "ワタナベ",
+    2008
    ],
-   "鬼越トマホーク": [
+   "相席スタート": [
     "吉本",
-    2010
+    2013
    ],
-   "キャタピラーズ": [
+   "スーパー土瓶": [
     "吉本",
-    2017
+    2015
+   ],
+   "田畑藤本": [
+    "吉本",
+    2007
    ],
    "ヤーレンズ": [
     "ケイダッシュステージ",
     2011
    ],
+   "タイーク": [
+    "松竹芸能",
+    2011
+   ],
+   "テゴネハンバーグ": [
+    "吉本",
+    2009
+   ],
+   "オフ": [
+    "太田プロ",
+    2017
+   ],
+   "マルセイユ": [
+    "吉本",
+    2013
+   ],
    "アルコ&ピース": [
     "太田プロ",
     2006
    ],
-   "霜降り明星": [
+   "丸亀じゃんご": [
     "吉本",
-    2013
+    2014
    ],
-   "ダンシングヒーロー": [
-    "SMA",
-    2015
-   ],
-   "とろサーモン": [
-    "吉本",
-    2002
-   ],
-   "ネルソンズ": [
-    "吉本",
-    2010
+   "真空ジェシカ": [
+    "人力舎",
+    2012
    ],
    "ハライチ": [
     "ワタナベ",
     2006
    ],
+   "見取り図": [
+    "吉本",
+    2007
+   ],
+   "トム・ブラウン": [
+    "ケイダッシュステージ",
+    2009
+   ],
+   "GAG": [
+    "吉本",
+    2006
+   ],
+   "ペンギンズ": [
+    "サンミュージック",
+    2015
+   ],
+   "タナからイケダ": [
+    "吉本",
+    2005
+   ],
+   "からし蓮根": [
+    "吉本",
+    2013
+   ],
+   "和牛": [
+    "吉本",
+    2006
+   ],
+   "いい塩梅": [
+    "SMA",
+    2017
+   ],
+   "錦鯉": [
+    "SMA",
+    2012
+   ],
+   "大自然": [
+    "吉本",
+    2015
+   ],
+   "アイロンヘッド": [
+    "吉本",
+    2007
+   ],
+   "令和喜多みな実": [
+    "吉本",
+    2008
+   ],
+   "ダンシングヒーロー": [
+    "SMA",
+    2015
+   ],
+   "たくろう": [
+    "吉本",
+    2016
+   ],
+   "ヒガシ逢ウサカ": [
+    "吉本",
+    2010
+   ],
    "モグライダー": [
     "マセキ芸能社",
     2009
    ],
-   "風藤松原": [
-    "太田プロ",
-    2004
-   ],
-   "金属バット": [
-    "吉本",
-    2007
-   ],
-   "ちょんまげラーメン": [
-    "吉本",
-    2010
-   ],
-   "ダブルヒガシ": [
-    "吉本",
-    2014
-   ],
-   "マユリカ": [
-    "吉本",
-    2011
-   ],
-   "湘南デストラーデ": [
-    "SMA",
-    2009
-   ],
-   "ヘンダーソン": [
-    "吉本",
+   "にゅ~くれ~ぷ": [
+    "浅井企画",
     2008
    ],
-   "コットン": [
+   "フースーヤ": [
     "吉本",
-    2012
+    2016
+   ],
+   "馬鹿よ貴方は": [
+    "オフィス北野",
+    2008
    ],
    "ストレッチーズ": [
     "太田プロ",
     2014
    ],
-   "ニューヨーク": [
+   "ヘンダーソン": [
     "吉本",
-    2010
+    2008
    ],
-   "吉田たち": [
+   "アキナ": [
     "吉本",
+    2012
+   ],
+   "かまいたち": [
+    "吉本",
+    2004
+   ],
+   "パニーニ": [
+    "太田プロ",
     2007
    ],
-   "ランジャタイ": [
-    "オフィス北野",
+   "井下好井": [
+    "吉本",
     2007
    ],
    "クロスバー直撃": [
     "吉本",
     2004
    ],
-   "コマンダンテ": [
+   "コットン": [
     "吉本",
-    2008
+    2012
    ],
-   "バッドナイス": [
+   "ダブルヒガシ": [
+    "吉本",
+    2014
+   ],
+   "Aマッソ": [
     "ワタナベ",
+    2010
+   ],
+   "アイデンティティ": [
+    "太田プロ",
+    2004
+   ],
+   "湘南デストラーデ": [
+    "SMA",
+    2009
+   ],
+   "ニッポンの社長": [
+    "吉本",
     2013
    ],
-   "アントワネット": [
-    "ワタナベ",
-    2013
+   "ロングコートダディ": [
+    "吉本",
+    2009
    ],
-   "アイロンヘッド": [
+   "ネルソンズ": [
+    "吉本",
+    2010
+   ],
+   "金属バット": [
     "吉本",
     2007
    ],
-   "囲碁将棋": [
+   "ミキ": [
     "吉本",
-    2004
-   ],
-   "ジュリエッタ": [
-    "吉本",
-    2013
+    2012
    ],
    "カミナリ": [
     "グレープカンパニー",
     2011
    ],
-   "さらば青春の光": [
-    "ザ・森東",
-    2008
-   ],
-   "見取り図": [
-    "吉本",
-    2007
-   ],
-   "藤崎マーケット": [
-    "吉本",
-    2005
-   ],
-   "マルセイユ": [
+   "ゆにばーす": [
     "吉本",
     2013
    ],
-   "オフ": [
-    "太田プロ",
-    2017
+   "チャーミング": [
+    "SMA",
+    2004
    ],
-   "コウテイ": [
+   "アインシュタイン": [
     "吉本",
-    2013
-   ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "ジャイアントジャイアン": [
-    "浅井企画",
-    2013
-   ],
-   "南海キャンディーズ": [
-    "吉本",
-    2003
-   ],
-   "大自然": [
-    "吉本",
-    2015
-   ],
-   "ヒガシ逢ウサカ": [
-    "吉本",
-    2010
-   ],
-   "井下好井": [
-    "吉本",
-    2007
-   ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "丸亀じゃんご": [
-    "吉本",
-    2014
-   ],
-   "ウエストランド": [
-    "タイタン",
-    2008
-   ],
-   "完熟フレッシュ": [
-    "不明",
-    2016
-   ],
-   "ギャロップ": [
-    "吉本",
-    2003
-   ],
-   "パニーニ": [
-    "太田プロ",
-    2007
-   ],
-   "タナからイケダ": [
-    "吉本",
-    2005
-   ],
-   "笑撃戦隊": [
-    "ワタナベ",
-    2008
+    2011
    ],
    "尼神インター": [
     "吉本",
     2007
    ],
-   "てんしとあくま": [
+   "マユリカ": [
+    "吉本",
+    2011
+   ],
+   "霜降り明星": [
+    "吉本",
+    2013
+   ],
+   "とろサーモン": [
+    "吉本",
+    2002
+   ],
+   "すっきりソング": [
+    "SMA",
+    2015
+   ],
+   "ななまがり": [
     "吉本",
     2008
+   ],
+   "素敵じゃないか": [
+    "吉本",
+    2014
+   ],
+   "ダイタク": [
+    "吉本",
+    2009
+   ],
+   "さや香": [
+    "吉本",
+    2014
+   ],
+   "四千頭身": [
+    "ワタナベ",
+    2016
+   ],
+   "ランジャタイ": [
+    "オフィス北野",
+    2007
    ],
    "モンスターエンジン": [
     "吉本",
     2007
+   ],
+   "完熟フレッシュ": [
+    "不明",
+    2016
+   ],
+   "ウエストランド": [
+    "タイタン",
+    2008
+   ],
+   "さらば青春の光": [
+    "ザ・森東",
+    2008
+   ],
+   "アントワネット": [
+    "ワタナベ",
+    2013
+   ],
+   "てんしとあくま": [
+    "吉本",
+    2008
+   ],
+   "三日月マンハッタン": [
+    "松竹芸能",
+    2002
+   ],
+   "三四郎": [
+    "マセキ芸能社",
+    2005
+   ],
+   "ジャルジャル": [
+    "吉本",
+    2003
+   ],
+   "セルライトスパ": [
+    "吉本",
+    2009
    ],
    "学天即": [
     "吉本",
@@ -7256,145 +7715,101 @@
     "吉本",
     2003
    ],
-   "アインシュタイン": [
-    "吉本",
-    2011
-   ],
-   "GAG": [
-    "吉本",
-    2006
-   ],
-   "たくろう": [
-    "吉本",
-    2016
-   ],
-   "和牛": [
-    "吉本",
-    2006
-   ],
-   "すっきりソング": [
-    "SMA",
-    2015
-   ],
-   "プラス・マイナス": [
-    "吉本",
-    2003
-   ],
    "祇園": [
     "吉本",
     2008
    ],
-   "三四郎": [
-    "マセキ芸能社",
-    2005
-   ],
-   "馬鹿よ貴方は": [
-    "オフィス北野",
-    2008
-   ],
-   "チャーミング": [
-    "SMA",
-    2004
-   ],
-   "スーパーマラドーナ": [
+   "ネイビーズアフロ": [
     "吉本",
-    2003
-   ],
-   "スリムクラブ": [
-    "吉本",
-    2005
-   ],
-   "タイーク": [
-    "松竹芸能",
     2011
    ],
-   "にゅ~くれ~ぷ": [
-    "浅井企画",
-    2008
-   ],
-   "ロングロング": [
-    "ケイマックス",
-    2005
-   ],
-   "相席スタート": [
+   "span!": [
     "吉本",
-    2013
-   ],
-   "ニッポンの社長": [
-    "吉本",
-    2013
+    2004
    ],
    "天竺鼠": [
     "吉本",
     2004
    ],
-   "ミキ": [
+   "吉田たち": [
     "吉本",
-    2012
+    2007
    ],
-   "フースーヤ": [
+   "ニューヨーク": [
     "吉本",
-    2016
+    2010
    ],
-   "アキナ": [
+   "キャタピラーズ": [
     "吉本",
-    2012
+    2017
    ],
-   "東京ホテイソン": [
-    "グレープカンパニー",
-    2015
+   "ピーマンズスタンダード": [
+    "松竹芸能",
+    2005
    ],
-   "スーパー土瓶": [
+   "南海キャンディーズ": [
     "吉本",
-    2015
+    2003
    ],
-   "令和喜多みな実": [
+   "ミルクボーイ": [
     "吉本",
-    2008
+    2007
    ],
-   "ツートライブ": [
+   "コウテイ": [
     "吉本",
-    2008
-   ],
-   "トット": [
-    "吉本",
-    2009
-   ],
-   "ペンギンズ": [
-    "サンミュージック",
-    2015
+    2013
    ],
    "マヂカルラブリー": [
     "吉本",
     2007
    ],
-   "田畑藤本": [
+   "スリムクラブ": [
     "吉本",
-    2007
+    2005
    ],
-   "ジャルジャル": [
+   "トット": [
+    "吉本",
+    2009
+   ],
+   "風藤松原": [
+    "太田プロ",
+    2004
+   ],
+   "囲碁将棋": [
+    "吉本",
+    2004
+   ],
+   "バッドナイス": [
+    "ワタナベ",
+    2013
+   ],
+   "ギャロップ": [
     "吉本",
     2003
    ],
-   "さや香": [
+   "ジャイアントジャイアン": [
+    "浅井企画",
+    2013
+   ],
+   "ロングロング": [
+    "ケイマックス",
+    2005
+   ],
+   "藤崎マーケット": [
     "吉本",
-    2014
+    2005
    ],
-   "テゴネハンバーグ": [
+   "鬼越トマホーク": [
     "吉本",
-    2009
+    2010
    ],
-   "いい塩梅": [
-    "SMA",
-    2017
+   "ちょんまげラーメン": [
+    "吉本",
+    2010
    ],
-   "トム・ブラウン": [
-    "ケイダッシュステージ",
-    2009
-   ],
-   "アイデンティティ": [
-    "太田プロ",
-    2004
+   "ツートライブ": [
+    "吉本",
+    2008
    ]
   }
  },
@@ -7414,7 +7829,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": false,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 2197
    },
    {
     "order": 2,
@@ -7425,7 +7841,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": false,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 843
    },
    {
     "order": 3,
@@ -7436,7 +7853,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 2851
    },
    {
     "order": 4,
@@ -7447,7 +7865,8 @@
     "fr_rank": 3,
     "final_votes": 0,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 3933
    },
    {
     "order": 5,
@@ -7458,7 +7877,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 2077
    },
    {
     "order": 6,
@@ -7469,7 +7889,8 @@
     "fr_rank": 10,
     "final_votes": null,
     "revival": false,
-    "rank": 10
+    "rank": 10,
+    "entry_no": 2852
    },
    {
     "order": 7,
@@ -7480,7 +7901,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": true,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 2071
    },
    {
     "order": 8,
@@ -7491,7 +7913,8 @@
     "fr_rank": 6,
     "final_votes": null,
     "revival": false,
-    "rank": 6
+    "rank": 6,
+    "entry_no": 919
    },
    {
     "order": 9,
@@ -7502,7 +7925,8 @@
     "fr_rank": 1,
     "final_votes": 4,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 349
    },
    {
     "order": 10,
@@ -7513,7 +7937,8 @@
     "fr_rank": 2,
     "final_votes": 3,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 1206
    }
   ],
   "semis": [
@@ -7777,317 +8202,37 @@
    "インディアンス"
   ],
   "info": {
-   "ゆにばーす": [
+   "スーパーマラドーナ": [
     "吉本",
-    2013
-   ],
-   "かまいたち": [
-    "吉本",
-    2004
-   ],
-   "キュウ": [
-    "タイタン",
-    2013
-   ],
-   "やさしいズ": [
-    "吉本",
-    2011
-   ],
-   "漫画家": [
-    "アマチュア",
-    2018
-   ],
-   "ロングコートダディ": [
-    "吉本",
-    2009
-   ],
-   "ダイタク": [
-    "吉本",
-    2009
-   ],
-   "ミルクボーイ": [
-    "吉本",
-    2007
-   ],
-   "デニス": [
-    "吉本",
-    2010
-   ],
-   "ザ・パーフェクト": [
-    "サンミュージック",
-    2013
-   ],
-   "Aマッソ": [
-    "ワタナベ",
-    2010
-   ],
-   "錦鯉": [
-    "SMA",
-    2012
-   ],
-   "四千頭身": [
-    "ワタナベ",
-    2016
-   ],
-   "絶対的7%": [
-    "松竹芸能",
-    2016
-   ],
-   "ななまがり": [
-    "吉本",
-    2008
+    2003
    ],
    "魔人無骨": [
     "吉本",
     2018
    ],
-   "ヤーレンズ": [
-    "ケイダッシュステージ",
-    2011
-   ],
-   "霜降り明星": [
-    "吉本",
-    2013
-   ],
-   "八田荘": [
-    "ワタナベ",
-    2008
-   ],
-   "黒帯": [
-    "吉本",
-    2010
-   ],
-   "がじゅまる": [
-    "浅井企画",
-    2012
-   ],
-   "モグライダー": [
-    "マセキ芸能社",
-    2009
-   ],
-   "金属バット": [
-    "吉本",
-    2007
-   ],
-   "ちょんまげラーメン": [
-    "吉本",
-    2010
-   ],
-   "ダブルヒガシ": [
-    "吉本",
-    2014
-   ],
-   "マユリカ": [
-    "吉本",
-    2011
-   ],
-   "シンクロニシティ": [
-    "フリー",
-    2017
-   ],
-   "ラフ次元": [
-    "吉本",
-    2006
-   ],
-   "コットン": [
-    "吉本",
-    2012
-   ],
-   "ストレッチーズ": [
-    "太田プロ",
-    2014
-   ],
-   "ニューヨーク": [
-    "吉本",
-    2010
-   ],
-   "吉田たち": [
-    "吉本",
-    2007
-   ],
-   "ランジャタイ": [
-    "フリー",
-    2007
-   ],
-   "コマンダンテ": [
-    "吉本",
-    2008
-   ],
-   "バッドナイス": [
-    "ワタナベ",
-    2013
-   ],
-   "インディアンス": [
-    "吉本",
-    2010
-   ],
-   "アイロンヘッド": [
-    "吉本",
-    2007
-   ],
-   "囲碁将棋": [
-    "吉本",
-    2004
-   ],
-   "さらば青春の光": [
-    "ザ・森東",
-    2008
-   ],
-   "ありんくりん": [
-    "吉本",
-    2014
-   ],
    "ラニーノーズ": [
     "吉本",
     2012
-   ],
-   "ガーベラガーデン": [
-    "アマチュア",
-    2007
-   ],
-   "百恵": [
-    "サンミュージック",
-    2016
-   ],
-   "見取り図": [
-    "吉本",
-    2007
-   ],
-   "藤崎マーケット": [
-    "吉本",
-    2005
-   ],
-   "マルセイユ": [
-    "吉本",
-    2013
-   ],
-   "わらふぢなるお": [
-    "グレープカンパニー",
-    2010
-   ],
-   "シシガシラ": [
-    "吉本",
-    2018
-   ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "ヒガシ逢ウサカ": [
-    "吉本",
-    2010
-   ],
-   "大自然": [
-    "吉本",
-    2015
-   ],
-   "井下好井": [
-    "吉本",
-    2007
-   ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "丸亀じゃんご": [
-    "吉本",
-    2014
-   ],
-   "ウエストランド": [
-    "タイタン",
-    2008
-   ],
-   "マドンナ。": [
-    "吉本",
-    2011
-   ],
-   "ダイヤモンド": [
-    "吉本",
-    2017
-   ],
-   "ギャロップ": [
-    "吉本",
-    2003
-   ],
-   "武者武者": [
-    "吉本",
-    2009
-   ],
-   "学天即": [
-    "吉本",
-    2005
-   ],
-   "てんしとあくま": [
-    "吉本",
-    2008
-   ],
-   "モンスターエンジン": [
-    "吉本",
-    2007
-   ],
-   "アインシュタイン": [
-    "吉本",
-    2011
-   ],
-   "たくろう": [
-    "吉本",
-    2016
-   ],
-   "和牛": [
-    "吉本",
-    2006
-   ],
-   "ジソンシン": [
-    "吉本",
-    2013
-   ],
-   "のばしぼん。": [
-    "ワタナベ",
-    2013
    ],
    "プラス・マイナス": [
     "吉本",
     2003
    ],
-   "祇園": [
+   "東京ホテイソン": [
+    "グレープカンパニー",
+    2015
+   ],
+   "コマンダンテ": [
     "吉本",
     2008
    ],
-   "三四郎": [
-    "マセキ芸能社",
-    2005
-   ],
-   "スーパーマラドーナ": [
-    "吉本",
-    2003
-   ],
-   "スリムクラブ": [
-    "吉本",
-    2005
+   "絶対的7%": [
+    "松竹芸能",
+    2016
    ],
    "Dr.ハインリッヒ": [
     "吉本",
     2004
-   ],
-   "にゅ~くれ~ぷ": [
-    "浅井企画",
-    2008
-   ],
-   "ダンビラムーチョ": [
-    "吉本",
-    2011
-   ],
-   "ロングロング": [
-    "ケイマックス",
-    2005
-   ],
-   "インポッシブル": [
-    "吉本",
-    2005
-   ],
-   "納言": [
-    "太田プロ",
-    2017
    ],
    "相席スタート": [
     "吉本",
@@ -8097,6 +8242,158 @@
     "人力舎",
     2007
    ],
+   "田畑藤本": [
+    "吉本",
+    2007
+   ],
+   "ヤーレンズ": [
+    "ケイダッシュステージ",
+    2011
+   ],
+   "マルセイユ": [
+    "吉本",
+    2013
+   ],
+   "ダイヤモンド": [
+    "吉本",
+    2017
+   ],
+   "丸亀じゃんご": [
+    "吉本",
+    2014
+   ],
+   "がじゅまる": [
+    "浅井企画",
+    2012
+   ],
+   "ありんくりん": [
+    "吉本",
+    2014
+   ],
+   "ラフ次元": [
+    "吉本",
+    2006
+   ],
+   "見取り図": [
+    "吉本",
+    2007
+   ],
+   "トム・ブラウン": [
+    "ケイダッシュステージ",
+    2009
+   ],
+   "納言": [
+    "太田プロ",
+    2017
+   ],
+   "からし蓮根": [
+    "吉本",
+    2013
+   ],
+   "和牛": [
+    "吉本",
+    2006
+   ],
+   "漫画家": [
+    "アマチュア",
+    2018
+   ],
+   "いい塩梅": [
+    "SMA",
+    2017
+   ],
+   "錦鯉": [
+    "SMA",
+    2012
+   ],
+   "大自然": [
+    "吉本",
+    2015
+   ],
+   "シンクロニシティ": [
+    "フリー",
+    2017
+   ],
+   "アイロンヘッド": [
+    "吉本",
+    2007
+   ],
+   "令和喜多みな実": [
+    "吉本",
+    2008
+   ],
+   "たくろう": [
+    "吉本",
+    2016
+   ],
+   "ヒガシ逢ウサカ": [
+    "吉本",
+    2010
+   ],
+   "モグライダー": [
+    "マセキ芸能社",
+    2009
+   ],
+   "にゅ~くれ~ぷ": [
+    "浅井企画",
+    2008
+   ],
+   "ストレッチーズ": [
+    "太田プロ",
+    2014
+   ],
+   "アキナ": [
+    "吉本",
+    2012
+   ],
+   "かまいたち": [
+    "吉本",
+    2004
+   ],
+   "シシガシラ": [
+    "吉本",
+    2018
+   ],
+   "井下好井": [
+    "吉本",
+    2007
+   ],
+   "ぺこぱ": [
+    "オスカープロモーション",
+    2008
+   ],
+   "インディアンス": [
+    "吉本",
+    2010
+   ],
+   "ダンビラムーチョ": [
+    "吉本",
+    2011
+   ],
+   "コットン": [
+    "吉本",
+    2012
+   ],
+   "ダブルヒガシ": [
+    "吉本",
+    2014
+   ],
+   "Aマッソ": [
+    "ワタナベ",
+    2010
+   ],
+   "アイデンティティ": [
+    "太田プロ",
+    2004
+   ],
+   "ガーベラガーデン": [
+    "アマチュア",
+    2007
+   ],
+   "のばしぼん。": [
+    "ワタナベ",
+    2013
+   ],
    "すゑひろがりず": [
     "吉本",
     2011
@@ -8105,85 +8402,213 @@
     "吉本",
     2013
    ],
-   "天竺鼠": [
+   "ロングコートダディ": [
     "吉本",
-    2004
+    2009
    ],
-   "チョコレートプラネット": [
+   "八田荘": [
+    "ワタナベ",
+    2008
+   ],
+   "金属バット": [
     "吉本",
-    2006
+    2007
+   ],
+   "ザ・パーフェクト": [
+    "サンミュージック",
+    2013
    ],
    "ミキ": [
     "吉本",
     2012
    ],
-   "男性ブランコ": [
+   "ゆにばーす": [
     "吉本",
-    2011
-   ],
-   "もも": [
-    "吉本",
-    2017
-   ],
-   "アキナ": [
-    "吉本",
-    2012
-   ],
-   "東京ホテイソン": [
-    "グレープカンパニー",
-    2015
-   ],
-   "ぺこぱ": [
-    "オスカープロモーション",
-    2008
-   ],
-   "令和喜多みな実": [
-    "吉本",
-    2008
+    2013
    ],
    "LOVE": [
     "吉本",
     2014
    ],
-   "ツートライブ": [
+   "チョコレートプラネット": [
     "吉本",
-    2008
+    2006
    ],
-   "トット": [
+   "アインシュタイン": [
+    "吉本",
+    2011
+   ],
+   "武者武者": [
     "吉本",
     2009
    ],
-   "マヂカルラブリー": [
+   "マユリカ": [
     "吉本",
-    2007
+    2011
    ],
-   "侍スライス": [
+   "霜降り明星": [
     "吉本",
-    2017
+    2013
    ],
-   "田畑藤本": [
+   "黒帯": [
     "吉本",
-    2007
+    2010
    ],
-   "ジャルジャル": [
+   "ななまがり": [
     "吉本",
-    2003
+    2008
+   ],
+   "ダイタク": [
+    "吉本",
+    2009
    ],
    "さや香": [
     "吉本",
     2014
    ],
-   "いい塩梅": [
-    "SMA",
+   "男性ブランコ": [
+    "吉本",
+    2011
+   ],
+   "四千頭身": [
+    "ワタナベ",
+    2016
+   ],
+   "ランジャタイ": [
+    "フリー",
+    2007
+   ],
+   "もも": [
+    "吉本",
     2017
    ],
-   "トム・ブラウン": [
-    "ケイダッシュステージ",
+   "モンスターエンジン": [
+    "吉本",
+    2007
+   ],
+   "やさしいズ": [
+    "吉本",
+    2011
+   ],
+   "デニス": [
+    "吉本",
+    2010
+   ],
+   "ウエストランド": [
+    "タイタン",
+    2008
+   ],
+   "インポッシブル": [
+    "吉本",
+    2005
+   ],
+   "侍スライス": [
+    "吉本",
+    2017
+   ],
+   "さらば青春の光": [
+    "ザ・森東",
+    2008
+   ],
+   "てんしとあくま": [
+    "吉本",
+    2008
+   ],
+   "三四郎": [
+    "マセキ芸能社",
+    2005
+   ],
+   "ジャルジャル": [
+    "吉本",
+    2003
+   ],
+   "セルライトスパ": [
+    "吉本",
     2009
    ],
-   "アイデンティティ": [
-    "太田プロ",
+   "学天即": [
+    "吉本",
+    2005
+   ],
+   "祇園": [
+    "吉本",
+    2008
+   ],
+   "天竺鼠": [
+    "吉本",
     2004
+   ],
+   "吉田たち": [
+    "吉本",
+    2007
+   ],
+   "ニューヨーク": [
+    "吉本",
+    2010
+   ],
+   "ミルクボーイ": [
+    "吉本",
+    2007
+   ],
+   "マヂカルラブリー": [
+    "吉本",
+    2007
+   ],
+   "スリムクラブ": [
+    "吉本",
+    2005
+   ],
+   "トット": [
+    "吉本",
+    2009
+   ],
+   "囲碁将棋": [
+    "吉本",
+    2004
+   ],
+   "バッドナイス": [
+    "ワタナベ",
+    2013
+   ],
+   "ギャロップ": [
+    "吉本",
+    2003
+   ],
+   "キュウ": [
+    "タイタン",
+    2013
+   ],
+   "ロングロング": [
+    "ケイマックス",
+    2005
+   ],
+   "藤崎マーケット": [
+    "吉本",
+    2005
+   ],
+   "ちょんまげラーメン": [
+    "吉本",
+    2010
+   ],
+   "わらふぢなるお": [
+    "グレープカンパニー",
+    2010
+   ],
+   "マドンナ。": [
+    "吉本",
+    2011
+   ],
+   "ツートライブ": [
+    "吉本",
+    2008
+   ],
+   "ジソンシン": [
+    "吉本",
+    2013
+   ],
+   "百恵": [
+    "サンミュージック",
+    2016
    ]
   }
  },
@@ -8203,7 +8628,8 @@
     "fr_rank": 10,
     "final_votes": null,
     "revival": false,
-    "rank": 10
+    "rank": 10,
+    "entry_no": 2594
    },
    {
     "order": 2,
@@ -8214,7 +8640,8 @@
     "fr_rank": 2,
     "final_votes": 1,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 4440
    },
    {
     "order": 3,
@@ -8225,7 +8652,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": true,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 4547
    },
    {
     "order": 4,
@@ -8236,7 +8664,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 1365
    },
    {
     "order": 5,
@@ -8247,7 +8676,8 @@
     "fr_rank": 6,
     "final_votes": null,
     "revival": false,
-    "rank": 6
+    "rank": 6,
+    "entry_no": 189
    },
    {
     "order": 6,
@@ -8258,7 +8688,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 3659
    },
    {
     "order": 7,
@@ -8269,7 +8700,8 @@
     "fr_rank": 1,
     "final_votes": 6,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 297
    },
    {
     "order": 8,
@@ -8280,7 +8712,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": false,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 1178
    },
    {
     "order": 9,
@@ -8291,7 +8724,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": false,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 3328
    },
    {
     "order": 10,
@@ -8302,7 +8736,8 @@
     "fr_rank": 3,
     "final_votes": 0,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 846
    }
   ],
   "semis": [
@@ -8571,263 +9006,23 @@
    "インディアンス"
   ],
   "info": {
-   "ゆにばーす": [
+   "紅しょうが": [
     "吉本",
-    2013
+    2014
    ],
-   "かまいたち": [
-    "吉本",
-    2004
-   ],
-   "ロングコートダディ": [
-    "吉本",
-    2009
-   ],
-   "ダイタク": [
-    "吉本",
-    2009
-   ],
-   "ネイビーズアフロ": [
-    "吉本",
-    2011
-   ],
-   "令和ロマン": [
-    "吉本",
-    2018
-   ],
-   "シカゴ実業": [
-    "吉本",
-    2016
-   ],
-   "ミルクボーイ": [
-    "吉本",
-    2007
-   ],
-   "ザ・パーフェクト": [
-    "サンミュージック",
-    2013
-   ],
-   "宮下草薙": [
-    "太田プロ",
-    2016
-   ],
-   "ナミダバシ": [
-    "吉本",
-    2017
-   ],
-   "錦鯉": [
-    "SMA",
-    2012
-   ],
-   "ビスケットブラザーズ": [
-    "吉本",
-    2011
-   ],
-   "四千頭身": [
-    "ワタナベ",
-    2016
-   ],
-   "真空ジェシカ": [
-    "人力舎",
-    2012
-   ],
-   "ななまがり": [
-    "吉本",
-    2008
-   ],
-   "THIS IS パン": [
-    "吉本",
-    2017
-   ],
-   "鬼越トマホーク": [
-    "吉本",
-    2010
-   ],
-   "くらげ": [
-    "吉本",
-    2018
-   ],
-   "変ホ長調": [
-    "アマチュア",
-    2005
-   ],
-   "ヤーレンズ": [
-    "ケイダッシュステージ",
-    2011
-   ],
-   "キャタピラーズ": [
-    "吉本",
-    2017
-   ],
-   "黒帯": [
-    "吉本",
-    2010
+   "東京ホテイソン": [
+    "グレープカンパニー",
+    2015
    ],
    "オズワルド": [
     "吉本",
     2014
    ],
-   "銀河ゆめゆめ": [
-    "吉本",
-    2011
-   ],
-   "モグライダー": [
-    "マセキ芸能社",
-    2009
-   ],
-   "金属バット": [
-    "吉本",
-    2007
-   ],
-   "ちょんまげラーメン": [
-    "吉本",
-    2010
-   ],
-   "ダブルヒガシ": [
-    "吉本",
-    2014
-   ],
-   "TEAM BANANA": [
-    "吉本",
-    2005
-   ],
-   "ゆったり感": [
-    "吉本",
-    2004
-   ],
-   "マユリカ": [
-    "吉本",
-    2011
-   ],
-   "シンクロニシティ": [
-    "フリー",
-    2017
-   ],
-   "にぼしいわし": [
-    "スパンキープロダクション",
-    2013
-   ],
-   "コットン": [
-    "吉本",
-    2012
-   ],
-   "ラフ次元": [
-    "吉本",
-    2006
-   ],
-   "ストレッチーズ": [
-    "太田プロ",
-    2014
-   ],
-   "ニューヨーク": [
-    "吉本",
-    2010
-   ],
-   "ドンデコルテ": [
-    "吉本",
-    2019
-   ],
-   "吉田たち": [
-    "吉本",
-    2007
-   ],
-   "ランジャタイ": [
-    "グレープカンパニー",
-    2007
-   ],
-   "アーネスト": [
-    "吉本",
-    2013
-   ],
-   "インディアンス": [
-    "吉本",
-    2010
-   ],
-   "アイロンヘッド": [
-    "吉本",
-    2007
-   ],
-   "囲碁将棋": [
-    "吉本",
-    2004
-   ],
-   "カミナリ": [
-    "グレープカンパニー",
-    2011
-   ],
-   "滝音": [
+   "しんぼる": [
     "吉本",
     2016
    ],
-   "カラタチ": [
-    "吉本",
-    2011
-   ],
-   "ガーベラガーデン": [
-    "アマチュア",
-    2007
-   ],
-   "見取り図": [
-    "吉本",
-    2007
-   ],
-   "わらふぢなるお": [
-    "グレープカンパニー",
-    2010
-   ],
-   "コウテイ": [
-    "吉本",
-    2013
-   ],
-   "シシガシラ": [
-    "吉本",
-    2018
-   ],
-   "天才ピアニスト": [
-    "吉本",
-    2016
-   ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "タチマチ": [
-    "吉本",
-    2018
-   ],
-   "ヒガシ逢ウサカ": [
-    "吉本",
-    2010
-   ],
-   "大自然": [
-    "吉本",
-    2015
-   ],
-   "じぐざぐ": [
-    "人力舎",
-    2010
-   ],
-   "井下好井": [
-    "吉本",
-    2007
-   ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "ウエストランド": [
-    "タイタン",
-    2008
-   ],
-   "ダイヤモンド": [
-    "吉本",
-    2017
-   ],
-   "華山": [
-    "吉本",
-    2011
-   ],
-   "武者武者": [
+   "デルマパンゲ": [
     "吉本",
     2009
    ],
@@ -8835,169 +9030,409 @@
     "ワタナベ",
     2008
    ],
-   "てんしとあくま": [
-    "吉本",
-    2008
-   ],
-   "モンスターエンジン": [
-    "吉本",
-    2007
-   ],
-   "ダニエルズ": [
-    "タイタン",
-    2016
-   ],
-   "アインシュタイン": [
-    "吉本",
-    2011
-   ],
-   "たくろう": [
-    "吉本",
-    2016
-   ],
-   "ドーナツ・ピーナツ": [
-    "吉本",
-    2014
-   ],
-   "デルマパンゲ": [
-    "吉本",
-    2009
-   ],
-   "和牛": [
-    "吉本",
-    2006
-   ],
-   "赤もみじ": [
-    "マセキ芸能社",
-    2016
-   ],
-   "三四郎": [
-    "マセキ芸能社",
-    2005
-   ],
-   "馬鹿よ貴方は": [
-    "サンミュージック",
-    2008
-   ],
-   "紅しょうが": [
-    "吉本",
-    2014
-   ],
-   "たらちね": [
-    "松竹芸能",
-    2018
-   ],
-   "スリムクラブ": [
-    "吉本",
-    2005
-   ],
    "Dr.ハインリッヒ": [
     "吉本",
     2004
-   ],
-   "パーティーパーティー": [
-    "吉本",
-    2015
-   ],
-   "EXIT": [
-    "吉本",
-    2017
-   ],
-   "ダンビラムーチョ": [
-    "吉本",
-    2011
-   ],
-   "ロングロング": [
-    "ワタナベ",
-    2005
-   ],
-   "インポッシブル": [
-    "吉本",
-    2005
-   ],
-   "納言": [
-    "太田プロ",
-    2017
    ],
    "ういろうプリン": [
     "人力舎",
     2007
    ],
-   "すゑひろがりず": [
-    "吉本",
-    2011
-   ],
-   "ニッポンの社長": [
-    "吉本",
-    2013
-   ],
-   "天竺鼠": [
-    "吉本",
-    2004
-   ],
-   "ミキ": [
-    "吉本",
-    2012
-   ],
-   "もも": [
-    "吉本",
-    2017
-   ],
-   "東京ホテイソン": [
-    "グレープカンパニー",
-    2015
-   ],
-   "ぺこぱ": [
-    "サンミュージック",
-    2008
-   ],
-   "ドッチモドッチ": [
-    "吉本",
-    2015
-   ],
-   "蛙亭": [
-    "吉本",
-    2012
-   ],
-   "ツートライブ": [
-    "吉本",
-    2008
-   ],
-   "マヂカルラブリー": [
-    "吉本",
-    2007
-   ],
-   "侍スライス": [
-    "吉本",
-    2017
-   ],
-   "しんぼる": [
+   "天才ピアニスト": [
     "吉本",
     2016
    ],
-   "リンダカラー": [
-    "ワタナベ",
+   "カラタチ": [
+    "吉本",
+    2011
+   ],
+   "令和ロマン": [
+    "吉本",
+    2018
+   ],
+   "ビスケットブラザーズ": [
+    "吉本",
+    2011
+   ],
+   "タチマチ": [
+    "吉本",
+    2018
+   ],
+   "ヤーレンズ": [
+    "ケイダッシュステージ",
+    2011
+   ],
+   "赤もみじ": [
+    "マセキ芸能社",
+    2016
+   ],
+   "EXIT": [
+    "吉本",
     2017
    ],
-   "ラランド": [
-    "アマチュア",
-    2014
-   ],
-   "さや香": [
+   "ダイヤモンド": [
     "吉本",
-    2014
+    2017
    ],
-   "リニア": [
+   "真空ジェシカ": [
     "人力舎",
-    2008
+    2012
+   ],
+   "滝音": [
+    "吉本",
+    2016
+   ],
+   "宮下草薙": [
+    "太田プロ",
+    2016
+   ],
+   "ラフ次元": [
+    "吉本",
+    2006
+   ],
+   "見取り図": [
+    "吉本",
+    2007
    ],
    "トム・ブラウン": [
     "ケイダッシュステージ",
     2009
    ],
+   "ナミダバシ": [
+    "吉本",
+    2017
+   ],
+   "パーティーパーティー": [
+    "吉本",
+    2015
+   ],
+   "ドンデコルテ": [
+    "吉本",
+    2019
+   ],
+   "納言": [
+    "太田プロ",
+    2017
+   ],
+   "からし蓮根": [
+    "吉本",
+    2013
+   ],
+   "和牛": [
+    "吉本",
+    2006
+   ],
+   "錦鯉": [
+    "SMA",
+    2012
+   ],
+   "大自然": [
+    "吉本",
+    2015
+   ],
+   "シンクロニシティ": [
+    "フリー",
+    2017
+   ],
+   "アイロンヘッド": [
+    "吉本",
+    2007
+   ],
+   "たくろう": [
+    "吉本",
+    2016
+   ],
+   "蛙亭": [
+    "吉本",
+    2012
+   ],
+   "TEAM BANANA": [
+    "吉本",
+    2005
+   ],
+   "ヒガシ逢ウサカ": [
+    "吉本",
+    2010
+   ],
+   "モグライダー": [
+    "マセキ芸能社",
+    2009
+   ],
+   "馬鹿よ貴方は": [
+    "サンミュージック",
+    2008
+   ],
+   "ストレッチーズ": [
+    "太田プロ",
+    2014
+   ],
+   "リンダカラー": [
+    "ワタナベ",
+    2017
+   ],
+   "たらちね": [
+    "松竹芸能",
+    2018
+   ],
+   "かまいたち": [
+    "吉本",
+    2004
+   ],
+   "にぼしいわし": [
+    "スパンキープロダクション",
+    2013
+   ],
+   "シシガシラ": [
+    "吉本",
+    2018
+   ],
+   "井下好井": [
+    "吉本",
+    2007
+   ],
+   "ぺこぱ": [
+    "サンミュージック",
+    2008
+   ],
+   "インディアンス": [
+    "吉本",
+    2010
+   ],
+   "ダンビラムーチョ": [
+    "吉本",
+    2011
+   ],
+   "コットン": [
+    "吉本",
+    2012
+   ],
+   "ダブルヒガシ": [
+    "吉本",
+    2014
+   ],
+   "銀河ゆめゆめ": [
+    "吉本",
+    2011
+   ],
    "アイデンティティ": [
     "太田プロ",
     2004
+   ],
+   "ガーベラガーデン": [
+    "アマチュア",
+    2007
+   ],
+   "くらげ": [
+    "吉本",
+    2018
+   ],
+   "ニッポンの社長": [
+    "吉本",
+    2013
+   ],
+   "すゑひろがりず": [
+    "吉本",
+    2011
+   ],
+   "ロングコートダディ": [
+    "吉本",
+    2009
+   ],
+   "金属バット": [
+    "吉本",
+    2007
+   ],
+   "ザ・パーフェクト": [
+    "サンミュージック",
+    2013
+   ],
+   "ミキ": [
+    "吉本",
+    2012
+   ],
+   "カミナリ": [
+    "グレープカンパニー",
+    2011
+   ],
+   "ゆにばーす": [
+    "吉本",
+    2013
+   ],
+   "ダニエルズ": [
+    "タイタン",
+    2016
+   ],
+   "ドッチモドッチ": [
+    "吉本",
+    2015
+   ],
+   "THIS IS パン": [
+    "吉本",
+    2017
+   ],
+   "シカゴ実業": [
+    "吉本",
+    2016
+   ],
+   "華山": [
+    "吉本",
+    2011
+   ],
+   "ゆったり感": [
+    "吉本",
+    2004
+   ],
+   "アインシュタイン": [
+    "吉本",
+    2011
+   ],
+   "じぐざぐ": [
+    "人力舎",
+    2010
+   ],
+   "武者武者": [
+    "吉本",
+    2009
+   ],
+   "マユリカ": [
+    "吉本",
+    2011
+   ],
+   "黒帯": [
+    "吉本",
+    2010
+   ],
+   "ななまがり": [
+    "吉本",
+    2008
+   ],
+   "ダイタク": [
+    "吉本",
+    2009
+   ],
+   "さや香": [
+    "吉本",
+    2014
+   ],
+   "四千頭身": [
+    "ワタナベ",
+    2016
+   ],
+   "ランジャタイ": [
+    "グレープカンパニー",
+    2007
+   ],
+   "もも": [
+    "吉本",
+    2017
+   ],
+   "モンスターエンジン": [
+    "吉本",
+    2007
+   ],
+   "ウエストランド": [
+    "タイタン",
+    2008
+   ],
+   "インポッシブル": [
+    "吉本",
+    2005
+   ],
+   "侍スライス": [
+    "吉本",
+    2017
+   ],
+   "てんしとあくま": [
+    "吉本",
+    2008
+   ],
+   "ラランド": [
+    "アマチュア",
+    2014
+   ],
+   "三四郎": [
+    "マセキ芸能社",
+    2005
+   ],
+   "変ホ長調": [
+    "アマチュア",
+    2005
+   ],
+   "セルライトスパ": [
+    "吉本",
+    2009
+   ],
+   "ネイビーズアフロ": [
+    "吉本",
+    2011
+   ],
+   "リニア": [
+    "人力舎",
+    2008
+   ],
+   "天竺鼠": [
+    "吉本",
+    2004
+   ],
+   "吉田たち": [
+    "吉本",
+    2007
+   ],
+   "ニューヨーク": [
+    "吉本",
+    2010
+   ],
+   "キャタピラーズ": [
+    "吉本",
+    2017
+   ],
+   "ミルクボーイ": [
+    "吉本",
+    2007
+   ],
+   "コウテイ": [
+    "吉本",
+    2013
+   ],
+   "マヂカルラブリー": [
+    "吉本",
+    2007
+   ],
+   "アーネスト": [
+    "吉本",
+    2013
+   ],
+   "スリムクラブ": [
+    "吉本",
+    2005
+   ],
+   "囲碁将棋": [
+    "吉本",
+    2004
+   ],
+   "ロングロング": [
+    "ワタナベ",
+    2005
+   ],
+   "鬼越トマホーク": [
+    "吉本",
+    2010
+   ],
+   "ちょんまげラーメン": [
+    "吉本",
+    2010
+   ],
+   "わらふぢなるお": [
+    "グレープカンパニー",
+    2010
+   ],
+   "ツートライブ": [
+    "吉本",
+    2008
+   ],
+   "ドーナツ・ピーナツ": [
+    "吉本",
+    2014
    ]
   }
  },
@@ -9017,7 +9452,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": true,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 3182
    },
    {
     "order": 2,
@@ -9028,7 +9464,8 @@
     "fr_rank": 10,
     "final_votes": null,
     "revival": false,
-    "rank": 10
+    "rank": 10,
+    "entry_no": 3000
    },
    {
     "order": 3,
@@ -9039,7 +9476,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 1602
    },
    {
     "order": 4,
@@ -9050,7 +9488,8 @@
     "fr_rank": 3,
     "final_votes": 2,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 3474
    },
    {
     "order": 5,
@@ -9061,7 +9500,8 @@
     "fr_rank": 1,
     "final_votes": 2,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 2178
    },
    {
     "order": 6,
@@ -9072,7 +9512,8 @@
     "fr_rank": 2,
     "final_votes": 3,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 2617
    },
    {
     "order": 7,
@@ -9083,7 +9524,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 728
    },
    {
     "order": 8,
@@ -9094,7 +9536,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 3006
    },
    {
     "order": 9,
@@ -9105,7 +9548,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": false,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 3471
    },
    {
     "order": 10,
@@ -9116,7 +9560,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 3473
    }
   ],
   "semis": [
@@ -9392,381 +9837,233 @@
    "インディアンス"
   ],
   "info": {
-   "ガッツマン": [
-    "ワタナベ",
-    2011
-   ],
-   "隣人": [
-    "吉本",
-    2013
-   ],
-   "ぎょうぶ": [
-    "吉本",
-    2018
-   ],
-   "ゆにばーす": [
-    "吉本",
-    2013
-   ],
-   "キュウ": [
-    "タイタン",
-    2013
-   ],
-   "ロングコートダディ": [
-    "吉本",
-    2009
-   ],
-   "ダイタク": [
-    "吉本",
-    2009
-   ],
-   "令和ロマン": [
-    "吉本",
-    2018
-   ],
-   "9番街レトロ": [
-    "吉本",
-    2018
-   ],
-   "デニス": [
-    "吉本",
-    2010
-   ],
-   "Aマッソ": [
-    "ワタナベ",
-    2010
-   ],
-   "素敵じゃないか": [
+   "紅しょうが": [
     "吉本",
     2014
    ],
-   "錦鯉": [
-    "SMA",
-    2012
-   ],
-   "ビスケットブラザーズ": [
-    "吉本",
-    2011
-   ],
-   "四千頭身": [
-    "ワタナベ",
-    2016
-   ],
-   "真空ジェシカ": [
-    "人力舎",
-    2012
-   ],
-   "ななまがり": [
-    "吉本",
-    2008
-   ],
-   "くらげ": [
-    "吉本",
-    2018
-   ],
-   "カナメストーン": [
-    "マセキ芸能社",
-    2010
-   ],
-   "ヤーレンズ": [
-    "ケイダッシュステージ",
-    2011
-   ],
-   "キャタピラーズ": [
-    "吉本",
-    2017
-   ],
-   "コロコロチキチキペッパーズ": [
-    "吉本",
-    2012
-   ],
-   "ネイチャーバーガー": [
-    "吉本",
-    2015
-   ],
-   "ボーイフレンド": [
-    "吉本",
-    2007
-   ],
-   "ぼる塾": [
-    "吉本",
-    2019
-   ],
-   "ワラバランス": [
-    "吉本",
-    2012
-   ],
-   "風穴あけるズ": [
-    "松竹芸能",
-    2015
-   ],
-   "黒帯": [
-    "吉本",
-    2010
-   ],
-   "オズワルド": [
-    "吉本",
-    2014
-   ],
-   "シマッシュレコード": [
-    "吉本",
-    2010
-   ],
-   "モグライダー": [
-    "マセキ芸能社",
-    2009
-   ],
-   "演芸おんせん": [
-    "マセキ芸能社",
-    2011
-   ],
-   "ちょんまげラーメン": [
-    "吉本",
-    2010
-   ],
-   "金属バット": [
-    "吉本",
-    2007
-   ],
-   "ダブルヒガシ": [
-    "吉本",
-    2014
-   ],
-   "マユリカ": [
-    "吉本",
-    2011
-   ],
-   "シンクロニシティ": [
-    "フリー",
-    2017
-   ],
-   "にぼしいわし": [
-    "フリー",
-    2013
-   ],
-   "コットン": [
-    "吉本",
-    2012
-   ],
-   "ラフ次元": [
-    "吉本",
-    2006
-   ],
-   "ストレッチーズ": [
-    "太田プロ",
-    2014
-   ],
-   "ニューヨーク": [
-    "吉本",
-    2010
-   ],
-   "ドンデコルテ": [
-    "吉本",
-    2019
-   ],
-   "吉田たち": [
-    "吉本",
-    2007
-   ],
-   "ランジャタイ": [
+   "東京ホテイソン": [
     "グレープカンパニー",
-    2007
-   ],
-   "コマンダンテ": [
-    "吉本",
-    2008
+    2015
    ],
    "スナフキンズ": [
     "吉本",
     2017
    ],
-   "アーネスト": [
+   "オズワルド": [
     "吉本",
-    2013
+    2014
    ],
-   "インディアンス": [
+   "デルマパンゲ": [
     "吉本",
-    2010
+    2009
    ],
-   "ヒコロヒーとみなみかわ": [
-    "松竹芸能",
+   "コマンダンテ": [
+    "吉本",
+    2008
+   ],
+   "笑撃戦隊": [
+    "ワタナベ",
+    2008
+   ],
+   "Dr.ハインリッヒ": [
+    "吉本",
+    2004
+   ],
+   "ういろうプリン": [
+    "人力舎",
+    2007
+   ],
+   "令和ロマン": [
+    "吉本",
+    2018
+   ],
+   "ガッツマン": [
+    "ワタナベ",
+    2011
+   ],
+   "ぼる塾": [
+    "吉本",
     2019
+   ],
+   "タチマチ": [
+    "吉本",
+    2018
+   ],
+   "ビスケットブラザーズ": [
+    "吉本",
+    2011
+   ],
+   "ヤーレンズ": [
+    "ケイダッシュステージ",
+    2011
+   ],
+   "EXIT": [
+    "吉本",
+    2017
+   ],
+   "ダイヤモンド": [
+    "吉本",
+    2017
+   ],
+   "演芸おんせん": [
+    "マセキ芸能社",
+    2011
+   ],
+   "ワラバランス": [
+    "吉本",
+    2012
+   ],
+   "真空ジェシカ": [
+    "人力舎",
+    2012
    ],
    "滝音": [
     "吉本",
     2016
    ],
+   "ラフ次元": [
+    "吉本",
+    2006
+   ],
    "見取り図": [
     "吉本",
     2007
    ],
-   "藤崎マーケット": [
+   "トム・ブラウン": [
+    "ケイダッシュステージ",
+    2009
+   ],
+   "おいでやすこが": [
     "吉本",
-    2005
+    2019
    ],
-   "わらふぢなるお": [
-    "グレープカンパニー",
-    2010
+   "パーティーパーティー": [
+    "吉本",
+    2015
    ],
-   "コウテイ": [
+   "GAG": [
+    "吉本",
+    2006
+   ],
+   "ドンデコルテ": [
+    "吉本",
+    2019
+   ],
+   "納言": [
+    "太田プロ",
+    2017
+   ],
+   "からし蓮根": [
     "吉本",
     2013
    ],
+   "錦鯉": [
+    "SMA",
+    2012
+   ],
+   "大自然": [
+    "吉本",
+    2015
+   ],
+   "シンクロニシティ": [
+    "フリー",
+    2017
+   ],
+   "タイムキーパー": [
+    "吉本",
+    2019
+   ],
+   "令和喜多みな実": [
+    "吉本",
+    2008
+   ],
+   "スーパートマト": [
+    "吉本",
+    2013
+   ],
+   "たくろう": [
+    "吉本",
+    2016
+   ],
+   "蛙亭": [
+    "吉本",
+    2012
+   ],
+   "モグライダー": [
+    "マセキ芸能社",
+    2009
+   ],
+   "フースーヤ": [
+    "吉本",
+    2016
+   ],
+   "隣人": [
+    "吉本",
+    2013
+   ],
+   "ストレッチーズ": [
+    "太田プロ",
+    2014
+   ],
+   "ひつじねいり": [
+    "マセキ芸能社",
+    2019
+   ],
    "なにわスワンキーズ": [
     "吉本",
+    2013
+   ],
+   "アキナ": [
+    "吉本",
+    2012
+   ],
+   "にぼしいわし": [
+    "フリー",
     2013
    ],
    "シシガシラ": [
     "吉本",
     2018
    ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "タチマチ": [
-    "吉本",
-    2018
-   ],
-   "ひつじねいり": [
-    "マセキ芸能社",
-    2019
-   ],
-   "大自然": [
-    "吉本",
-    2015
-   ],
-   "スーパートマト": [
-    "吉本",
-    2013
-   ],
-   "チェリー大作戦": [
-    "吉本",
-    2016
-   ],
-   "おいでやすこが": [
-    "吉本",
-    2019
-   ],
    "井下好井": [
     "吉本",
     2007
    ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "ウエストランド": [
-    "タイタン",
+   "ぺこぱ": [
+    "サンミュージック",
     2008
+   ],
+   "インディアンス": [
+    "吉本",
+    2010
+   ],
+   "コットン": [
+    "吉本",
+    2012
    ],
    "カベポスター": [
     "吉本",
     2014
    ],
-   "ダイヤモンド": [
-    "吉本",
-    2017
+   "ママタルト": [
+    "サンミュージック",
+    2016
    ],
-   "タモンズ": [
+   "ダブルヒガシ": [
     "吉本",
-    2006
+    2014
    ],
-   "華山": [
-    "吉本",
-    2011
-   ],
-   "学天即": [
-    "吉本",
-    2005
-   ],
-   "笑撃戦隊": [
+   "Aマッソ": [
     "ワタナベ",
-    2008
-   ],
-   "ライムギ": [
-    "吉本",
-    2019
+    2010
    ],
    "マッハスピード豪速球": [
     "ライジング・アップ",
     2010
    ],
-   "アインシュタイン": [
+   "くらげ": [
     "吉本",
-    2011
-   ],
-   "GAG": [
-    "吉本",
-    2006
-   ],
-   "たくろう": [
-    "吉本",
-    2016
-   ],
-   "デルマパンゲ": [
-    "吉本",
-    2009
-   ],
-   "ジソンシン": [
-    "吉本",
-    2013
-   ],
-   "号泣": [
-    "ホリプロコム",
-    2020
-   ],
-   "ママタルト": [
-    "サンミュージック",
-    2016
-   ],
-   "祇園": [
-    "吉本",
-    2008
-   ],
-   "三四郎": [
-    "マセキ芸能社",
-    2005
-   ],
-   "バビロン": [
-    "吉本",
-    2011
-   ],
-   "紅しょうが": [
-    "吉本",
-    2014
-   ],
-   "ブリキカラス": [
-    "松竹芸能",
-    2016
-   ],
-   "スリムクラブ": [
-    "吉本",
-    2005
-   ],
-   "Dr.ハインリッヒ": [
-    "吉本",
-    2004
-   ],
-   "パーティーパーティー": [
-    "吉本",
-    2015
-   ],
-   "EXIT": [
-    "吉本",
-    2017
-   ],
-   "インポッシブル": [
-    "吉本",
-    2005
-   ],
-   "納言": [
-    "太田プロ",
-    2017
-   ],
-   "ういろうプリン": [
-    "人力舎",
-    2007
+    2018
    ],
    "すゑひろがりず": [
     "吉本",
@@ -9776,81 +10073,229 @@
     "吉本",
     2013
    ],
-   "マイスイートメモリーズ": [
+   "ロングコートダディ": [
     "吉本",
-    2017
+    2009
+   ],
+   "金属バット": [
+    "吉本",
+    2007
    ],
    "ミキ": [
     "吉本",
     2012
    ],
-   "フースーヤ": [
+   "ゆにばーす": [
     "吉本",
+    2013
+   ],
+   "ブリキカラス": [
+    "松竹芸能",
     2016
    ],
-   "もも": [
+   "華山": [
     "吉本",
-    2017
+    2011
    ],
-   "アキナ": [
+   "アインシュタイン": [
     "吉本",
-    2012
+    2011
    ],
    "翠星チークダンス": [
     "吉本",
-    2014
-   ],
-   "東京ホテイソン": [
-    "グレープカンパニー",
-    2015
-   ],
-   "ぺこぱ": [
-    "サンミュージック",
-    2008
-   ],
-   "鬼としみちゃむ": [
-    "吉本",
-    2017
-   ],
-   "令和喜多みな実": [
-    "吉本",
-    2008
-   ],
-   "蛙亭": [
-    "吉本",
-    2012
-   ],
-   "ツートライブ": [
-    "吉本",
-    2008
-   ],
-   "タイムキーパー": [
-    "吉本",
-    2019
-   ],
-   "マヂカルラブリー": [
-    "吉本",
-    2007
-   ],
-   "侍スライス": [
-    "吉本",
-    2017
-   ],
-   "ラランド": [
-    "フリー",
     2014
    ],
    "20世紀": [
     "吉本",
     2014
    ],
+   "マユリカ": [
+    "吉本",
+    2011
+   ],
+   "チェリー大作戦": [
+    "吉本",
+    2016
+   ],
+   "ぎょうぶ": [
+    "吉本",
+    2018
+   ],
+   "黒帯": [
+    "吉本",
+    2010
+   ],
+   "素敵じゃないか": [
+    "吉本",
+    2014
+   ],
+   "ななまがり": [
+    "吉本",
+    2008
+   ],
+   "号泣": [
+    "ホリプロコム",
+    2020
+   ],
+   "ダイタク": [
+    "吉本",
+    2009
+   ],
    "さや香": [
     "吉本",
     2014
    ],
-   "トム・ブラウン": [
-    "ケイダッシュステージ",
+   "バビロン": [
+    "吉本",
+    2011
+   ],
+   "カナメストーン": [
+    "マセキ芸能社",
+    2010
+   ],
+   "四千頭身": [
+    "ワタナベ",
+    2016
+   ],
+   "もも": [
+    "吉本",
+    2017
+   ],
+   "ランジャタイ": [
+    "グレープカンパニー",
+    2007
+   ],
+   "デニス": [
+    "吉本",
+    2010
+   ],
+   "ウエストランド": [
+    "タイタン",
+    2008
+   ],
+   "インポッシブル": [
+    "吉本",
+    2005
+   ],
+   "侍スライス": [
+    "吉本",
+    2017
+   ],
+   "9番街レトロ": [
+    "吉本",
+    2018
+   ],
+   "ラランド": [
+    "フリー",
+    2014
+   ],
+   "三四郎": [
+    "マセキ芸能社",
+    2005
+   ],
+   "ボーイフレンド": [
+    "吉本",
+    2007
+   ],
+   "セルライトスパ": [
+    "吉本",
     2009
+   ],
+   "学天即": [
+    "吉本",
+    2005
+   ],
+   "鬼としみちゃむ": [
+    "吉本",
+    2017
+   ],
+   "祇園": [
+    "吉本",
+    2008
+   ],
+   "シマッシュレコード": [
+    "吉本",
+    2010
+   ],
+   "ネイチャーバーガー": [
+    "吉本",
+    2015
+   ],
+   "吉田たち": [
+    "吉本",
+    2007
+   ],
+   "ニューヨーク": [
+    "吉本",
+    2010
+   ],
+   "コウテイ": [
+    "吉本",
+    2013
+   ],
+   "キャタピラーズ": [
+    "吉本",
+    2017
+   ],
+   "マイスイートメモリーズ": [
+    "吉本",
+    2017
+   ],
+   "タモンズ": [
+    "吉本",
+    2006
+   ],
+   "マヂカルラブリー": [
+    "吉本",
+    2007
+   ],
+   "ライムギ": [
+    "吉本",
+    2019
+   ],
+   "アーネスト": [
+    "吉本",
+    2013
+   ],
+   "スリムクラブ": [
+    "吉本",
+    2005
+   ],
+   "コロコロチキチキペッパーズ": [
+    "吉本",
+    2012
+   ],
+   "キュウ": [
+    "タイタン",
+    2013
+   ],
+   "ヒコロヒーとみなみかわ": [
+    "松竹芸能",
+    2019
+   ],
+   "藤崎マーケット": [
+    "吉本",
+    2005
+   ],
+   "ちょんまげラーメン": [
+    "吉本",
+    2010
+   ],
+   "わらふぢなるお": [
+    "グレープカンパニー",
+    2010
+   ],
+   "ツートライブ": [
+    "吉本",
+    2008
+   ],
+   "風穴あけるズ": [
+    "松竹芸能",
+    2015
+   ],
+   "ジソンシン": [
+    "吉本",
+    2013
    ]
   }
  },
@@ -9870,7 +10315,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 635
    },
    {
     "order": 2,
@@ -9881,7 +10327,8 @@
     "fr_rank": 10,
     "final_votes": null,
     "revival": false,
-    "rank": 10
+    "rank": 10,
+    "entry_no": 3033
    },
    {
     "order": 3,
@@ -9892,7 +10339,8 @@
     "fr_rank": 6,
     "final_votes": null,
     "revival": false,
-    "rank": 6
+    "rank": 6,
+    "entry_no": 3355
    },
    {
     "order": 4,
@@ -9903,7 +10351,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": true,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 2179
    },
    {
     "order": 5,
@@ -9914,7 +10363,8 @@
     "fr_rank": 6,
     "final_votes": null,
     "revival": false,
-    "rank": 6
+    "rank": 6,
+    "entry_no": 76
    },
    {
     "order": 6,
@@ -9925,7 +10375,8 @@
     "fr_rank": 1,
     "final_votes": 1,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 2372
    },
    {
     "order": 7,
@@ -9936,7 +10387,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": false,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 4141
    },
    {
     "order": 8,
@@ -9947,7 +10399,8 @@
     "fr_rank": 2,
     "final_votes": 5,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 3761
    },
    {
     "order": 9,
@@ -9958,7 +10411,8 @@
     "fr_rank": 2,
     "final_votes": 1,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 3107
    },
    {
     "order": 10,
@@ -9969,7 +10423,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 6
    }
   ],
   "semis": [
@@ -10256,47 +10711,15 @@
   ],
   "qf_added": [],
   "info": {
-   "隣人": [
-    "吉本",
-    2013
+   "アン縫い": [
+    "人力舎",
+    2020
    ],
-   "ゆにばーす": [
-    "吉本",
-    2013
+   "東京ホテイソン": [
+    "グレープカンパニー",
+    2015
    ],
-   "キュウ": [
-    "タイタン",
-    2013
-   ],
-   "ロングコートダディ": [
-    "吉本",
-    2009
-   ],
-   "ダイタク": [
-    "吉本",
-    2009
-   ],
-   "令和ロマン": [
-    "吉本",
-    2018
-   ],
-   "ランパンプス": [
-    "吉本",
-    2010
-   ],
-   "9番街レトロ": [
-    "吉本",
-    2018
-   ],
-   "デニス": [
-    "吉本",
-    2010
-   ],
-   "素敵じゃないか": [
-    "吉本",
-    2014
-   ],
-   "イチオク": [
+   "スナフキンズ": [
     "吉本",
     2017
    ],
@@ -10304,35 +10727,31 @@
     "吉本",
     2012
    ],
-   "ナミダバシ": [
+   "オズワルド": [
     "吉本",
-    2017
+    2014
    ],
-   "錦鯉": [
-    "SMA",
-    2012
+   "デルマパンゲ": [
+    "吉本",
+    2009
+   ],
+   "コマンダンテ": [
+    "吉本",
+    2008
+   ],
+   "令和ロマン": [
+    "吉本",
+    2018
+   ],
+   "カラタチ": [
+    "吉本",
+    2011
    ],
    "ビスケットブラザーズ": [
     "吉本",
     2011
    ],
-   "真空ジェシカ": [
-    "人力舎",
-    2012
-   ],
-   "ななまがり": [
-    "吉本",
-    2008
-   ],
-   "THIS IS パン": [
-    "吉本",
-    2017
-   ],
-   "鬼越トマホーク": [
-    "吉本",
-    2010
-   ],
-   "くらげ": [
+   "タチマチ": [
     "吉本",
     2018
    ],
@@ -10340,275 +10759,11 @@
     "ケイダッシュステージ",
     2011
    ],
-   "アルコ&ピース": [
-    "太田プロ",
-    2006
-   ],
-   "キャタピラーズ": [
-    "吉本",
-    2017
-   ],
-   "ヨネダ2000": [
-    "吉本",
-    2020
-   ],
-   "ネイチャーバーガー": [
-    "吉本",
-    2015
-   ],
-   "ドリンクバーゲン": [
-    "フリー",
-    2018
-   ],
-   "ハイツ友の会": [
-    "吉本",
-    2019
-   ],
-   "風穴あけるズ": [
-    "松竹芸能",
-    2015
-   ],
-   "ハライチ": [
-    "ワタナベ",
-    2006
-   ],
-   "黒帯": [
-    "吉本",
-    2010
-   ],
-   "オズワルド": [
-    "吉本",
-    2014
-   ],
-   "マリオネットブラザーズ": [
-    "浅井企画",
-    2013
-   ],
-   "モグライダー": [
-    "マセキ芸能社",
-    2009
-   ],
-   "金属バット": [
-    "吉本",
-    2007
-   ],
-   "ちょんまげラーメン": [
-    "吉本",
-    2010
-   ],
-   "ダブルヒガシ": [
-    "吉本",
-    2014
-   ],
-   "ラフ次元": [
-    "吉本",
-    2006
-   ],
-   "軍艦": [
-    "吉本",
-    2021
-   ],
-   "にぼしいわし": [
-    "フリー",
-    2013
-   ],
-   "コットン": [
-    "吉本",
-    2012
-   ],
-   "ヘンダーソン": [
-    "吉本",
-    2008
-   ],
-   "ストレッチーズ": [
-    "太田プロ",
-    2014
-   ],
-   "ニューヨーク": [
-    "吉本",
-    2010
-   ],
-   "ドンデコルテ": [
-    "吉本",
-    2019
-   ],
-   "吉田たち": [
-    "吉本",
-    2007
-   ],
-   "ランジャタイ": [
-    "グレープカンパニー",
-    2007
-   ],
-   "コマンダンテ": [
-    "吉本",
-    2008
-   ],
-   "阿佐ヶ谷姉妹": [
-    "ASH&Dコーポレーション",
-    2007
-   ],
-   "スナフキンズ": [
-    "吉本",
-    2017
-   ],
-   "アントワネット": [
-    "ワタナベ",
-    2013
-   ],
-   "インディアンス": [
-    "吉本",
-    2010
-   ],
-   "ヒコロヒーとみなみかわ": [
-    "松竹芸能",
-    2019
-   ],
-   "カミナリ": [
-    "グレープカンパニー",
-    2011
-   ],
-   "滝音": [
-    "吉本",
-    2016
-   ],
-   "カラタチ": [
-    "吉本",
-    2011
-   ],
-   "ダウ90000": [
-    "不明",
-    2020
-   ],
-   "ガーベラガーデン": [
-    "アマチュア",
-    2007
-   ],
-   "世間知らズ": [
-    "吉本",
-    2016
-   ],
-   "見取り図": [
-    "吉本",
-    2007
-   ],
-   "三日月ヶ浜": [
-    "松竹芸能/フリー",
-    2019
-   ],
    "マルセイユ": [
     "吉本",
     2013
    ],
-   "わらふぢなるお": [
-    "グレープカンパニー",
-    2010
-   ],
-   "なにわスワンキーズ": [
-    "吉本",
-    2013
-   ],
-   "シシガシラ": [
-    "吉本",
-    2018
-   ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "タチマチ": [
-    "吉本",
-    2018
-   ],
-   "ブラゴーリ": [
-    "吉本",
-    2014
-   ],
-   "大自然": [
-    "吉本",
-    2015
-   ],
-   "チェリー大作戦": [
-    "吉本",
-    2016
-   ],
-   "ナイチンゲールダンス": [
-    "吉本",
-    2017
-   ],
-   "金魚番長": [
-    "吉本",
-    2018
-   ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "丸亀じゃんご": [
-    "吉本",
-    2014
-   ],
-   "ウエストランド": [
-    "タイタン",
-    2008
-   ],
-   "カベポスター": [
-    "吉本",
-    2014
-   ],
-   "ダイヤモンド": [
-    "吉本",
-    2017
-   ],
-   "アン縫い": [
-    "人力舎",
-    2020
-   ],
-   "華山": [
-    "吉本",
-    2011
-   ],
-   "モンスターエンジン": [
-    "吉本",
-    2007
-   ],
-   "レインボー": [
-    "吉本",
-    2016
-   ],
-   "アインシュタイン": [
-    "吉本",
-    2011
-   ],
-   "GAG": [
-    "吉本",
-    2006
-   ],
-   "ドーナツ・ピーナツ": [
-    "吉本",
-    2014
-   ],
-   "パンプキンポテトフライ": [
-    "ホリプロコム",
-    2013
-   ],
-   "ラパルフェ": [
-    "ワタナベ",
-    2018
-   ],
-   "デルマパンゲ": [
-    "吉本",
-    2009
-   ],
-   "ヨザカリー": [
-    "マセキ芸能社/フリー",
-    2021
-   ],
-   "かもめんたる": [
-    "サンミュージック",
-    2007
-   ],
-   "ケビンス": [
+   "軍艦": [
     "吉本",
     2021
    ],
@@ -10616,49 +10771,209 @@
     "マセキ芸能社",
     2016
    ],
-   "ニゲルベ": [
+   "EXIT": [
     "吉本",
-    2021
+    2017
    ],
-   "軟水": [
+   "ダイヤモンド": [
     "吉本",
-    2013
+    2017
    ],
-   "トンツカタン": [
-    "人力舎",
-    2012
-   ],
-   "ママタルト": [
-    "サンミュージック",
-    2016
-   ],
-   "祇園": [
-    "吉本",
-    2008
-   ],
-   "ゼスト": [
-    "ワタナベ",
-    2012
+   "アルコ&ピース": [
+    "太田プロ",
+    2006
    ],
    "TCクラクション": [
     "グレープカンパニー",
     2019
    ],
-   "怪奇!YesどんぐりRPG": [
-    "ケイダッシュステージ/サンミュージック",
+   "真空ジェシカ": [
+    "人力舎",
+    2012
+   ],
+   "さすらいラビー": [
+    "太田プロ",
+    2014
+   ],
+   "滝音": [
+    "吉本",
+    2016
+   ],
+   "マリオネットブラザーズ": [
+    "浅井企画",
+    2013
+   ],
+   "レインボー": [
+    "吉本",
+    2016
+   ],
+   "丸亀じゃんご": [
+    "吉本",
+    2014
+   ],
+   "ハライチ": [
+    "ワタナベ",
+    2006
+   ],
+   "ランパンプス": [
+    "吉本",
+    2010
+   ],
+   "ラフ次元": [
+    "吉本",
+    2006
+   ],
+   "三日月ヶ浜": [
+    "松竹芸能/フリー",
+    2019
+   ],
+   "見取り図": [
+    "吉本",
+    2007
+   ],
+   "トム・ブラウン": [
+    "ケイダッシュステージ",
+    2009
+   ],
+   "ジャンク": [
+    "人力舎",
     2018
    ],
-   "EXIT": [
+   "ナミダバシ": [
     "吉本",
     2017
+   ],
+   "GAG": [
+    "吉本",
+    2006
+   ],
+   "エルフ": [
+    "吉本",
+    2016
+   ],
+   "ドンデコルテ": [
+    "吉本",
+    2019
+   ],
+   "納言": [
+    "太田プロ",
+    2017
+   ],
+   "世間知らズ": [
+    "吉本",
+    2016
+   ],
+   "からし蓮根": [
+    "吉本",
+    2013
+   ],
+   "錦鯉": [
+    "SMA",
+    2012
+   ],
+   "大自然": [
+    "吉本",
+    2015
+   ],
+   "キンボシ": [
+    "吉本",
+    2013
+   ],
+   "令和喜多みな実": [
+    "吉本",
+    2008
+   ],
+   "タイムキーパー": [
+    "吉本",
+    2019
+   ],
+   "阿佐ヶ谷姉妹": [
+    "ASH&Dコーポレーション",
+    2007
+   ],
+   "蛙亭": [
+    "吉本",
+    2012
+   ],
+   "モグライダー": [
+    "マセキ芸能社",
+    2009
+   ],
+   "フースーヤ": [
+    "吉本",
+    2016
+   ],
+   "隣人": [
+    "吉本",
+    2013
+   ],
+   "ストレッチーズ": [
+    "太田プロ",
+    2014
+   ],
+   "ヘンダーソン": [
+    "吉本",
+    2008
+   ],
+   "なにわスワンキーズ": [
+    "吉本",
+    2013
+   ],
+   "ヨネダ2000": [
+    "吉本",
+    2020
+   ],
+   "アキナ": [
+    "吉本",
+    2012
+   ],
+   "にぼしいわし": [
+    "フリー",
+    2013
+   ],
+   "シシガシラ": [
+    "吉本",
+    2018
+   ],
+   "軟水": [
+    "吉本",
+    2013
+   ],
+   "インディアンス": [
+    "吉本",
+    2010
    ],
    "ダンビラムーチョ": [
     "吉本",
     2011
    ],
-   "納言": [
-    "太田プロ",
-    2017
+   "ニゲルベ": [
+    "吉本",
+    2021
+   ],
+   "コットン": [
+    "吉本",
+    2012
+   ],
+   "カベポスター": [
+    "吉本",
+    2014
+   ],
+   "ママタルト": [
+    "サンミュージック",
+    2016
+   ],
+   "ダブルヒガシ": [
+    "吉本",
+    2014
+   ],
+   "ガーベラガーデン": [
+    "アマチュア",
+    2007
+   ],
+   "くらげ": [
+    "吉本",
+    2018
    ],
    "すゑひろがりず": [
     "吉本",
@@ -10668,101 +10983,241 @@
     "吉本",
     2013
    ],
-   "ぶるファー吉岡": [
-    "松竹芸能/マセキ芸能社",
-    2021
-   ],
-   "キンボシ": [
-    "吉本",
+   "パンプキンポテトフライ": [
+    "ホリプロコム",
     2013
+   ],
+   "ロングコートダディ": [
+    "吉本",
+    2009
+   ],
+   "金属バット": [
+    "吉本",
+    2007
    ],
    "ミキ": [
     "吉本",
     2012
    ],
-   "男性ブランコ": [
-    "吉本",
+   "カミナリ": [
+    "グレープカンパニー",
     2011
    ],
-   "もも": [
-    "吉本",
-    2017
+   "ダウ90000": [
+    "不明",
+    2020
    ],
-   "フースーヤ": [
-    "吉本",
-    2016
-   ],
-   "アキナ": [
-    "吉本",
-    2012
-   ],
-   "ウォンバット": [
+   "ゆにばーす": [
     "吉本",
     2013
    ],
-   "東京ホテイソン": [
-    "グレープカンパニー",
-    2015
-   ],
-   "令和喜多みな実": [
+   "THIS IS パン": [
     "吉本",
-    2008
+    2017
    ],
-   "蛙亭": [
+   "イチオク": [
     "吉本",
-    2012
+    2017
    ],
-   "さすらいラビー": [
-    "太田プロ",
-    2014
-   ],
-   "ツートライブ": [
+   "華山": [
     "吉本",
-    2008
+    2011
+   ],
+   "アインシュタイン": [
+    "吉本",
+    2011
    ],
    "マユリカ": [
     "吉本",
     2011
    ],
-   "トット": [
-    "吉本",
-    2009
-   ],
-   "エルフ": [
+   "チェリー大作戦": [
     "吉本",
     2016
    ],
-   "タイムキーパー": [
+   "ラパルフェ": [
+    "ワタナベ",
+    2018
+   ],
+   "黒帯": [
     "吉本",
-    2019
+    2010
+   ],
+   "ななまがり": [
+    "吉本",
+    2008
+   ],
+   "素敵じゃないか": [
+    "吉本",
+    2014
+   ],
+   "ダイタク": [
+    "吉本",
+    2009
+   ],
+   "さや香": [
+    "吉本",
+    2014
+   ],
+   "男性ブランコ": [
+    "吉本",
+    2011
+   ],
+   "ランジャタイ": [
+    "グレープカンパニー",
+    2007
+   ],
+   "もも": [
+    "吉本",
+    2017
+   ],
+   "モンスターエンジン": [
+    "吉本",
+    2007
+   ],
+   "デニス": [
+    "吉本",
+    2010
+   ],
+   "ウエストランド": [
+    "タイタン",
+    2008
+   ],
+   "ぶるファー吉岡": [
+    "松竹芸能/マセキ芸能社",
+    2021
+   ],
+   "怪奇!YesどんぐりRPG": [
+    "ケイダッシュステージ/サンミュージック",
+    2018
    ],
    "侍スライス": [
     "吉本",
     2017
    ],
+   "アントワネット": [
+    "ワタナベ",
+    2013
+   ],
+   "9番街レトロ": [
+    "吉本",
+    2018
+   ],
    "ラランド": [
     "レモンジャム",
-    2014
-   ],
-   "イノシカチョウ": [
-    "吉本",
-    2019
-   ],
-   "さや香": [
-    "吉本",
     2014
    ],
    "三遊間": [
     "吉本",
     2019
    ],
-   "ジャンク": [
+   "ゼスト": [
+    "ワタナベ",
+    2012
+   ],
+   "セルライトスパ": [
+    "吉本",
+    2009
+   ],
+   "ナイチンゲールダンス": [
+    "吉本",
+    2017
+   ],
+   "トンツカタン": [
     "人力舎",
+    2012
+   ],
+   "祇園": [
+    "吉本",
+    2008
+   ],
+   "ネイチャーバーガー": [
+    "吉本",
+    2015
+   ],
+   "ブラゴーリ": [
+    "吉本",
+    2014
+   ],
+   "ウォンバット": [
+    "吉本",
+    2013
+   ],
+   "吉田たち": [
+    "吉本",
+    2007
+   ],
+   "ニューヨーク": [
+    "吉本",
+    2010
+   ],
+   "キャタピラーズ": [
+    "吉本",
+    2017
+   ],
+   "ドリンクバーゲン": [
+    "フリー",
     2018
    ],
-   "トム・ブラウン": [
-    "ケイダッシュステージ",
+   "ハイツ友の会": [
+    "吉本",
+    2019
+   ],
+   "トット": [
+    "吉本",
     2009
+   ],
+   "金魚番長": [
+    "吉本",
+    2018
+   ],
+   "ケビンス": [
+    "吉本",
+    2021
+   ],
+   "ヨザカリー": [
+    "マセキ芸能社/フリー",
+    2021
+   ],
+   "キュウ": [
+    "タイタン",
+    2013
+   ],
+   "ヒコロヒーとみなみかわ": [
+    "松竹芸能",
+    2019
+   ],
+   "かもめんたる": [
+    "サンミュージック",
+    2007
+   ],
+   "鬼越トマホーク": [
+    "吉本",
+    2010
+   ],
+   "イノシカチョウ": [
+    "吉本",
+    2019
+   ],
+   "ちょんまげラーメン": [
+    "吉本",
+    2010
+   ],
+   "わらふぢなるお": [
+    "グレープカンパニー",
+    2010
+   ],
+   "ツートライブ": [
+    "吉本",
+    2008
+   ],
+   "風穴あけるズ": [
+    "松竹芸能",
+    2015
+   ],
+   "ドーナツ・ピーナツ": [
+    "吉本",
+    2014
    ]
   }
  },
@@ -10782,7 +11237,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 4491
    },
    {
     "order": 2,
@@ -10793,7 +11249,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 26
    },
    {
     "order": 3,
@@ -10804,7 +11261,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": true,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 3311
    },
    {
     "order": 4,
@@ -10815,7 +11273,8 @@
     "fr_rank": 2,
     "final_votes": 0,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 4948
    },
    {
     "order": 5,
@@ -10826,7 +11285,8 @@
     "fr_rank": 1,
     "final_votes": 1,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 2852
    },
    {
     "order": 6,
@@ -10837,7 +11297,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": false,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 1795
    },
    {
     "order": 7,
@@ -10848,7 +11309,8 @@
     "fr_rank": 10,
     "final_votes": null,
     "revival": false,
-    "rank": 10
+    "rank": 10,
+    "entry_no": 1771
    },
    {
     "order": 8,
@@ -10859,7 +11321,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 1794
    },
    {
     "order": 9,
@@ -10870,7 +11333,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": false,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 3402
    },
    {
     "order": 10,
@@ -10881,7 +11345,8 @@
     "fr_rank": 3,
     "final_votes": 6,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 3312
    }
   ],
   "semis": [
@@ -11168,91 +11633,307 @@
   ],
   "qf_added": [],
   "info": {
-   "隣人": [
+   "紅しょうが": [
     "吉本",
-    2013
+    2014
    ],
-   "ゆにばーす": [
+   "東京ホテイソン": [
+    "グレープカンパニー",
+    2015
+   ],
+   "オズワルド": [
     "吉本",
-    2013
+    2014
    ],
-   "キュウ": [
-    "タイタン",
-    2013
-   ],
-   "ロングコートダディ": [
-    "吉本",
-    2009
-   ],
-   "ダイタク": [
+   "デルマパンゲ": [
     "吉本",
     2009
    ],
-   "骨付きバナナ": [
-    "松竹芸能",
-    2019
+   "10億円": [
+    "吉本",
+    2021
+   ],
+   "コマンダンテ": [
+    "吉本",
+    2008
+   ],
+   "天才ピアニスト": [
+    "吉本",
+    2016
+   ],
+   "カラタチ": [
+    "吉本",
+    2011
    ],
    "令和ロマン": [
     "吉本",
     2018
    ],
-   "サツキ": [
-    "サンミュージック",
-    2017
+   "ビスケットブラザーズ": [
+    "吉本",
+    2011
    ],
-   "9番街レトロ": [
+   "タチマチ": [
     "吉本",
     2018
    ],
-   "Aマッソ": [
-    "ワタナベ",
-    2010
-   ],
-   "素敵じゃないか": [
-    "吉本",
-    2014
-   ],
-   "ビスケットブラザーズ": [
-    "吉本",
+   "ヤーレンズ": [
+    "ケイダッシュステージ",
     2011
    ],
    "インテイク": [
     "吉本",
     2017
    ],
+   "軍艦": [
+    "吉本",
+    2021
+   ],
+   "マルセイユ": [
+    "吉本",
+    2013
+   ],
+   "EXIT": [
+    "吉本",
+    2017
+   ],
+   "ダイヤモンド": [
+    "吉本",
+    2017
+   ],
+   "演芸おんせん": [
+    "マセキ芸能社",
+    2011
+   ],
+   "TCクラクション": [
+    "グレープカンパニー",
+    2019
+   ],
    "真空ジェシカ": [
     "人力舎",
     2012
    ],
-   "ななまがり": [
+   "さすらいラビー": [
+    "太田プロ",
+    2014
+   ],
+   "滝音": [
+    "吉本",
+    2016
+   ],
+   "マリオネットブラザーズ": [
+    "浅井企画",
+    2013
+   ],
+   "エバース": [
+    "吉本",
+    2016
+   ],
+   "見取り図": [
+    "吉本",
+    2007
+   ],
+   "トム・ブラウン": [
+    "ケイダッシュステージ",
+    2009
+   ],
+   "オッパショ石": [
+    "ケイダッシュステージ",
+    2015
+   ],
+   "納言": [
+    "太田プロ",
+    2017
+   ],
+   "からし蓮根": [
+    "吉本",
+    2013
+   ],
+   "鶴亀": [
+    "吉本",
+    2020
+   ],
+   "大自然": [
+    "吉本",
+    2015
+   ],
+   "忘れる。": [
+    "フリー",
+    2019
+   ],
+   "アイロンヘッド": [
+    "吉本",
+    2007
+   ],
+   "キンボシ": [
+    "吉本",
+    2013
+   ],
+   "令和喜多みな実": [
     "吉本",
     2008
    ],
-   "THIS IS パン": [
-    "吉本",
+   "シンクロニシティ": [
+    "フリー",
     2017
    ],
-   "くらげ": [
+   "阿佐ヶ谷姉妹": [
+    "ASH&Dコーポレーション",
+    2007
+   ],
+   "タイムキーパー": [
     "吉本",
-    2018
+    2019
    ],
-   "カナメストーン": [
+   "たくろう": [
+    "吉本",
+    2016
+   ],
+   "蛙亭": [
+    "吉本",
+    2012
+   ],
+   "TEAM BANANA": [
+    "吉本",
+    2005
+   ],
+   "モグライダー": [
     "マセキ芸能社",
-    2010
+    2009
    ],
-   "ヤーレンズ": [
-    "ケイダッシュステージ",
-    2011
+   "隣人": [
+    "吉本",
+    2013
+   ],
+   "どんちっち": [
+    "吉本",
+    2019
+   ],
+   "ストレッチーズ": [
+    "太田プロ",
+    2014
+   ],
+   "ひつじねいり": [
+    "マセキ芸能社",
+    2019
+   ],
+   "ヘンダーソン": [
+    "吉本",
+    2008
    ],
    "ヨネダ2000": [
     "吉本",
     2020
    ],
-   "コロコロチキチキペッパーズ": [
+   "にぼしいわし": [
+    "フリー",
+    2013
+   ],
+   "シシガシラ": [
+    "吉本",
+    2018
+   ],
+   "入間国際宣言": [
+    "吉本",
+    2018
+   ],
+   "井下好井": [
+    "吉本",
+    2007
+   ],
+   "ダンビラムーチョ": [
+    "吉本",
+    2011
+   ],
+   "コットン": [
     "吉本",
     2012
    ],
-   "ハイツ友の会": [
+   "カベポスター": [
+    "吉本",
+    2014
+   ],
+   "ママタルト": [
+    "サンミュージック",
+    2016
+   ],
+   "ダブルヒガシ": [
+    "吉本",
+    2014
+   ],
+   "Aマッソ": [
+    "ワタナベ",
+    2010
+   ],
+   "マッハスピード豪速球": [
+    "ライジング・アップ",
+    2010
+   ],
+   "くらげ": [
+    "吉本",
+    2018
+   ],
+   "ニッポンの社長": [
+    "吉本",
+    2013
+   ],
+   "パンプキンポテトフライ": [
+    "ホリプロコム",
+    2013
+   ],
+   "ロングコートダディ": [
+    "吉本",
+    2009
+   ],
+   "金属バット": [
+    "吉本",
+    2007
+   ],
+   "ミキ": [
+    "吉本",
+    2012
+   ],
+   "カミナリ": [
+    "グレープカンパニー",
+    2011
+   ],
+   "ブレード・ランナー": [
+    "太田プロ/ワタナベ",
+    2022
+   ],
+   "ゆにばーす": [
+    "吉本",
+    2013
+   ],
+   "THIS IS パン": [
+    "吉本",
+    2017
+   ],
+   "骨付きバナナ": [
+    "松竹芸能",
+    2019
+   ],
+   "華山": [
+    "吉本",
+    2011
+   ],
+   "アインシュタイン": [
+    "吉本",
+    2011
+   ],
+   "大仰天": [
+    "人力舎",
+    2019
+   ],
+   "マユリカ": [
+    "吉本",
+    2011
+   ],
+   "チェリー大作戦": [
+    "吉本",
+    2016
+   ],
+   "豪快キャプテン": [
     "吉本",
     2019
    ],
@@ -11260,195 +11941,87 @@
     "吉本",
     2010
    ],
-   "オズワルド": [
-    "吉本",
-    2014
-   ],
-   "マリオネットブラザーズ": [
-    "浅井企画",
-    2013
-   ],
-   "モグライダー": [
-    "マセキ芸能社",
-    2009
-   ],
-   "演芸おんせん": [
-    "マセキ芸能社",
-    2011
-   ],
-   "ちょんまげラーメン": [
-    "吉本",
-    2010
-   ],
-   "金属バット": [
-    "吉本",
-    2007
-   ],
-   "ダブルヒガシ": [
-    "吉本",
-    2014
-   ],
-   "TEAM BANANA": [
-    "吉本",
-    2005
-   ],
-   "軍艦": [
-    "吉本",
-    2021
-   ],
-   "シンクロニシティ": [
-    "フリー",
-    2017
-   ],
-   "にぼしいわし": [
-    "フリー",
-    2013
-   ],
-   "コットン": [
-    "吉本",
-    2012
-   ],
-   "ダブルアート": [
+   "ななまがり": [
     "吉本",
     2008
    ],
-   "ストレッチーズ": [
-    "太田プロ",
+   "素敵じゃないか": [
+    "吉本",
     2014
    ],
-   "吉田たち": [
+   "ダイタク": [
     "吉本",
-    2007
+    2009
+   ],
+   "さや香": [
+    "吉本",
+    2014
+   ],
+   "男性ブランコ": [
+    "吉本",
+    2011
+   ],
+   "カナメストーン": [
+    "マセキ芸能社",
+    2010
    ],
    "ランジャタイ": [
     "グレープカンパニー",
     2007
    ],
-   "ヘンダーソン": [
-    "吉本",
-    2008
-   ],
-   "マユリカ": [
-    "吉本",
-    2011
-   ],
-   "コマンダンテ": [
-    "吉本",
-    2008
-   ],
-   "阿佐ヶ谷姉妹": [
-    "ASH&Dコーポレーション",
-    2007
-   ],
-   "アイロンヘッド": [
+   "モンスターエンジン": [
     "吉本",
     2007
    ],
-   "カミナリ": [
-    "グレープカンパニー",
-    2011
-   ],
-   "滝音": [
+   "スパイク": [
     "吉本",
-    2016
-   ],
-   "オッパショ石": [
-    "ケイダッシュステージ",
-    2015
-   ],
-   "カラタチ": [
-    "吉本",
-    2011
-   ],
-   "見取り図": [
-    "吉本",
-    2007
+    2003
    ],
    "オフローズ": [
     "吉本",
     2015
    ],
-   "マルセイユ": [
-    "吉本",
-    2013
-   ],
-   "カゲヤマ": [
-    "吉本",
-    2008
-   ],
-   "オドるキネマ": [
-    "吉本",
-    2020
-   ],
-   "コウテイ": [
-    "吉本",
-    2013
-   ],
-   "エバース": [
-    "吉本",
-    2016
-   ],
-   "どんちっち": [
-    "吉本",
-    2019
-   ],
-   "シシガシラ": [
-    "吉本",
-    2018
-   ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "タチマチ": [
-    "吉本",
-    2018
-   ],
-   "大自然": [
+   "キングブルブリン": [
     "吉本",
     2015
-   ],
-   "チェリー大作戦": [
-    "吉本",
-    2016
-   ],
-   "ひつじねいり": [
-    "マセキ芸能社",
-    2019
-   ],
-   "ナイチンゲールダンス": [
-    "吉本",
-    2017
-   ],
-   "天才ピアニスト": [
-    "吉本",
-    2016
-   ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "大仰天": [
-    "人力舎",
-    2019
-   ],
-   "きしたかの": [
-    "マセキ芸能社",
-    2012
    ],
    "ウエストランド": [
     "タイタン",
     2008
    ],
-   "井下好井": [
-    "吉本",
-    2007
+   "ぶるファー吉岡": [
+    "松竹芸能/マセキ芸能社",
+    2021
    ],
-   "カベポスター": [
-    "吉本",
-    2014
+   "怪奇!YesどんぐりRPG": [
+    "ケイダッシュステージ/サンミュージック",
+    2018
    ],
-   "ダイヤモンド": [
+   "深海魚": [
+    "フリー",
+    2022
+   ],
+   "9番街レトロ": [
+    "吉本",
+    2018
+   ],
+   "オドるキネマ": [
+    "吉本",
+    2020
+   ],
+   "三遊間": [
+    "吉本",
+    2019
+   ],
+   "セルライトスパ": [
+    "吉本",
+    2009
+   ],
+   "ナイチンゲールダンス": [
+    "吉本",
+    2017
+   ],
+   "鬼としみちゃむ": [
     "吉本",
     2017
    ],
@@ -11456,181 +12029,73 @@
     "吉本",
     2017
    ],
-   "華山": [
+   "とらふぐ": [
     "吉本",
-    2011
-   ],
-   "鶴亀": [
-    "吉本",
-    2020
-   ],
-   "モンスターエンジン": [
-    "吉本",
-    2007
-   ],
-   "マッハスピード豪速球": [
-    "ライジング・アップ",
-    2010
-   ],
-   "アインシュタイン": [
-    "吉本",
-    2011
-   ],
-   "たくろう": [
-    "吉本",
-    2016
-   ],
-   "パンプキンポテトフライ": [
-    "ホリプロコム",
-    2013
-   ],
-   "キングブルブリン": [
-    "吉本",
-    2015
-   ],
-   "デルマパンゲ": [
-    "吉本",
-    2009
-   ],
-   "リニア": [
-    "人力舎",
-    2008
-   ],
-   "かもめんたる": [
-    "サンミュージック",
-    2007
-   ],
-   "ケビンス": [
-    "吉本",
-    2021
-   ],
-   "豪快キャプテン": [
-    "吉本",
-    2019
-   ],
-   "ママタルト": [
-    "サンミュージック",
-    2016
+    2022
    ],
    "祇園": [
     "吉本",
     2008
    ],
-   "入間国際宣言": [
-    "吉本",
-    2018
-   ],
-   "とらふぐ": [
-    "吉本",
-    2022
-   ],
-   "紅しょうが": [
-    "吉本",
-    2014
-   ],
-   "怪奇!YesどんぐりRPG": [
-    "ケイダッシュステージ/サンミュージック",
-    2018
-   ],
-   "EXIT": [
-    "吉本",
+   "サツキ": [
+    "サンミュージック",
     2017
+   ],
+   "リニア": [
+    "人力舎",
+    2008
+   ],
+   "吉田たち": [
+    "吉本",
+    2007
+   ],
+   "コウテイ": [
+    "吉本",
+    2013
+   ],
+   "ダブルアート": [
+    "吉本",
+    2008
+   ],
+   "ハイツ友の会": [
+    "吉本",
+    2019
+   ],
+   "コロコロチキチキペッパーズ": [
+    "吉本",
+    2012
+   ],
+   "カゲヤマ": [
+    "吉本",
+    2008
+   ],
+   "ケビンス": [
+    "吉本",
+    2021
+   ],
+   "キュウ": [
+    "タイタン",
+    2013
    ],
    "生ファラオ": [
     "吉本",
     2014
    ],
-   "ダンビラムーチョ": [
-    "吉本",
-    2011
+   "かもめんたる": [
+    "サンミュージック",
+    2007
    ],
-   "納言": [
-    "太田プロ",
-    2017
-   ],
-   "ニッポンの社長": [
-    "吉本",
-    2013
-   ],
-   "キンボシ": [
-    "吉本",
-    2013
-   ],
-   "ぶるファー吉岡": [
-    "松竹芸能/マセキ芸能社",
-    2021
-   ],
-   "ミキ": [
-    "吉本",
+   "きしたかの": [
+    "マセキ芸能社",
     2012
    ],
-   "男性ブランコ": [
+   "ちょんまげラーメン": [
     "吉本",
-    2011
-   ],
-   "東京ホテイソン": [
-    "グレープカンパニー",
-    2015
-   ],
-   "令和喜多みな実": [
-    "吉本",
-    2008
-   ],
-   "鬼としみちゃむ": [
-    "吉本",
-    2017
-   ],
-   "10億円": [
-    "吉本",
-    2021
-   ],
-   "蛙亭": [
-    "吉本",
-    2012
-   ],
-   "忘れる。": [
-    "フリー",
-    2019
+    2010
    ],
    "ツートライブ": [
     "吉本",
     2008
-   ],
-   "ブレード・ランナー": [
-    "太田プロ/ワタナベ",
-    2022
-   ],
-   "さすらいラビー": [
-    "太田プロ",
-    2014
-   ],
-   "タイムキーパー": [
-    "吉本",
-    2019
-   ],
-   "深海魚": [
-    "フリー",
-    2022
-   ],
-   "スパイク": [
-    "吉本",
-    2003
-   ],
-   "さや香": [
-    "吉本",
-    2014
-   ],
-   "三遊間": [
-    "吉本",
-    2019
-   ],
-   "TCクラクション": [
-    "グレープカンパニー",
-    2019
-   ],
-   "トム・ブラウン": [
-    "ケイダッシュステージ",
-    2009
    ]
   }
  },
@@ -11650,7 +12115,8 @@
     "fr_rank": 3,
     "final_votes": 4,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 1955
    },
    {
     "order": 2,
@@ -11661,7 +12127,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": true,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 2055
    },
    {
     "order": 3,
@@ -11672,7 +12139,8 @@
     "fr_rank": 1,
     "final_votes": 0,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 3638
    },
    {
     "order": 4,
@@ -11683,7 +12151,8 @@
     "fr_rank": 6,
     "final_votes": null,
     "revival": false,
-    "rank": 6
+    "rank": 6,
+    "entry_no": 3920
    },
    {
     "order": 5,
@@ -11694,7 +12163,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": false,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 2617
    },
    {
     "order": 6,
@@ -11705,7 +12175,8 @@
     "fr_rank": 2,
     "final_votes": 3,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 2613
    },
    {
     "order": 7,
@@ -11716,7 +12187,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 24
    },
    {
     "order": 8,
@@ -11727,7 +12199,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 2066
    },
    {
     "order": 9,
@@ -11738,7 +12211,8 @@
     "fr_rank": 10,
     "final_votes": null,
     "revival": false,
-    "rank": 10
+    "rank": 10,
+    "entry_no": 2109
    },
    {
     "order": 10,
@@ -11749,7 +12223,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": false,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 2242
    }
   ],
   "semis": [
@@ -12042,419 +12517,251 @@
   ],
   "qf_added": [],
   "info": {
-   "隣人": [
-    "吉本",
-    2013
-   ],
-   "ぎょうぶ": [
-    "吉本",
+   "ヤングタウン": [
+    "エイベックスマネジメント/毎日放送",
     2018
-   ],
-   "ゆにばーす": [
-    "吉本",
-    2013
-   ],
-   "バンビーノ": [
-    "吉本",
-    2008
-   ],
-   "ジグザグジギー": [
-    "マセキ芸能社",
-    2008
-   ],
-   "キュウ": [
-    "タイタン",
-    2013
-   ],
-   "ロングコートダディ": [
-    "吉本",
-    2009
-   ],
-   "ダイタク": [
-    "吉本",
-    2009
-   ],
-   "ハスキーポーズ": [
-    "松竹芸能",
-    2020
-   ],
-   "令和ロマン": [
-    "吉本",
-    2018
-   ],
-   "シカゴ実業": [
-    "吉本",
-    2016
-   ],
-   "戦慄のピーカブー": [
-    "ホリプロコム",
-    2021
-   ],
-   "9番街レトロ": [
-    "吉本",
-    2018
-   ],
-   "イチゴ": [
-    "吉本",
-    2021
-   ],
-   "素敵じゃないか": [
-    "吉本",
-    2014
-   ],
-   "サブマごり押し": [
-    "吉本",
-    2023
-   ],
-   "ミカボ": [
-    "吉本",
-    2021
-   ],
-   "マチルダ": [
-    "吉本",
-    2019
-   ],
-   "ビスケットブラザーズ": [
-    "吉本",
-    2011
-   ],
-   "オダウエダ": [
-    "吉本",
-    2014
-   ],
-   "真空ジェシカ": [
-    "人力舎",
-    2012
-   ],
-   "ななまがり": [
-    "吉本",
-    2008
-   ],
-   "THIS IS パン": [
-    "吉本",
-    2017
-   ],
-   "くらげ": [
-    "吉本",
-    2018
-   ],
-   "カナメストーン": [
-    "マセキ芸能社",
-    2010
-   ],
-   "ヤーレンズ": [
-    "ケイダッシュステージ",
-    2011
-   ],
-   "いぬ": [
-    "吉本",
-    2010
-   ],
-   "ヨネダ2000": [
-    "吉本",
-    2020
-   ],
-   "そいつどいつ": [
-    "吉本",
-    2015
-   ],
-   "ハイツ友の会": [
-    "吉本",
-    2019
-   ],
-   "ぐろう": [
-    "吉本",
-    2019
-   ],
-   "モシモシ": [
-    "太田プロ",
-    2019
-   ],
-   "黒帯": [
-    "吉本",
-    2010
-   ],
-   "オズワルド": [
-    "吉本",
-    2014
-   ],
-   "モグライダー": [
-    "マセキ芸能社",
-    2009
-   ],
-   "コーツ": [
-    "人力舎/フリー",
-    2021
-   ],
-   "ダブルヒガシ": [
-    "吉本",
-    2014
-   ],
-   "マユリカ": [
-    "吉本",
-    2011
-   ],
-   "シンクロニシティ": [
-    "吉本",
-    2017
-   ],
-   "ヘンダーソン": [
-    "吉本",
-    2008
-   ],
-   "盆と正月": [
-    "吉本",
-    2021
-   ],
-   "ストレッチーズ": [
-    "太田プロ",
-    2014
-   ],
-   "スタミナパン": [
-    "SMA",
-    2014
-   ],
-   "釈迦虎": [
-    "吉本",
-    2022
-   ],
-   "インディアンス": [
-    "吉本",
-    2010
-   ],
-   "ボニーボニー": [
-    "フリー",
-    2016
-   ],
-   "アイロンヘッド": [
-    "吉本",
-    2007
-   ],
-   "きっと君はくるさ": [
-    "吉本",
-    2020
-   ],
-   "滝音": [
-    "吉本",
-    2016
-   ],
-   "オッパショ石": [
-    "ケイダッシュステージ",
-    2015
-   ],
-   "カラタチ": [
-    "吉本",
-    2011
-   ],
-   "ダウ90000": [
-    "YOU GO sign",
-    2020
-   ],
-   "パーフェクトパワーズ": [
-    "ササミ",
-    2023
-   ],
-   "オフローズ": [
-    "吉本",
-    2015
-   ],
-   "わらふぢなるお": [
-    "グレープカンパニー",
-    2010
-   ],
-   "カゲヤマ": [
-    "吉本",
-    2008
-   ],
-   "エバース": [
-    "吉本",
-    2016
-   ],
-   "シシガシラ": [
-    "吉本",
-    2018
-   ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "ひつじねいり": [
-    "マセキ芸能社",
-    2019
-   ],
-   "天才ピアニスト": [
-    "吉本",
-    2016
-   ],
-   "きしたかの": [
-    "マセキ芸能社",
-    2012
-   ],
-   "じぐざぐ": [
-    "人力舎",
-    2010
-   ],
-   "ちゃんぴおんず": [
-    "ワタナベ",
-    2021
-   ],
-   "ナイチンゲールダンス": [
-    "吉本",
-    2017
-   ],
-   "金魚番長": [
-    "吉本",
-    2018
-   ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "大仰天": [
-    "人力舎",
-    2019
-   ],
-   "カベポスター": [
-    "吉本",
-    2014
-   ],
-   "ダイヤモンド": [
-    "吉本",
-    2017
-   ],
-   "バッテリィズ": [
-    "吉本",
-    2017
-   ],
-   "華山": [
-    "吉本",
-    2014
-   ],
-   "アインシュタイン": [
-    "吉本",
-    2011
-   ],
-   "ドーナツ・ピーナツ": [
-    "吉本",
-    2014
-   ],
-   "パンプキンポテトフライ": [
-    "ホリプロコム",
-    2013
-   ],
-   "十九人": [
-    "ASH&Dコーポレーション",
-    2018
-   ],
-   "豆鉄砲": [
-    "ワタナベ",
-    2018
-   ],
-   "フランスピアノ": [
-    "グレープカンパニー",
-    2017
-   ],
-   "デルマパンゲ": [
-    "吉本",
-    2009
-   ],
-   "ケビンス": [
-    "吉本",
-    2021
-   ],
-   "豪快キャプテン": [
-    "吉本",
-    2019
-   ],
-   "トンツカタン": [
-    "人力舎",
-    2012
-   ],
-   "ママタルト": [
-    "サンミュージック",
-    2016
-   ],
-   "祇園": [
-    "吉本",
-    2008
-   ],
-   "とらふぐ": [
-    "吉本",
-    2022
    ],
    "紅しょうが": [
     "吉本",
     2014
    ],
-   "やわら": [
-    "吉本",
+   "東京ホテイソン": [
+    "グレープカンパニー",
     2015
    ],
-   "らぶらいken": [
-    "吉本",
-    2023
-   ],
-   "さや香": [
+   "オズワルド": [
     "吉本",
     2014
-   ],
-   "EXIT": [
-    "吉本",
-    2017
-   ],
-   "スーパーニュウニュウ": [
-    "マセキ芸能社",
-    2012
-   ],
-   "Let Me Show You THE まごころ": [
-    "GATE/アマチュア",
-    2021
-   ],
-   "ダンビラムーチョ": [
-    "吉本",
-    2011
-   ],
-   "ヤングタウン": [
-    "エイベックスマネジメント/毎日放送",
-    2018
-   ],
-   "ジョックロック": [
-    "吉本",
-    2022
-   ],
-   "春組織": [
-    "マセキ芸能社",
-    2015
    ],
    "1000": [
     "オフィスカニバブル",
     2023
    ],
-   "チューリップフィクサー": [
+   "デルマパンゲ": [
     "吉本",
-    2021
+    2009
    ],
-   "人間横丁": [
-    "人力舎",
-    2020
-   ],
-   "すゑひろがりず": [
+   "10億円": [
     "吉本",
-    2011
-   ],
-   "ニッポンの社長": [
-    "吉本",
-    2013
-   ],
-   "めっちゃ最高ズ": [
-    "GATE",
     2021
    ],
    "モンスーン": [
     "吉本",
     2010
    ],
+   "十九人": [
+    "ASH&Dコーポレーション",
+    2018
+   ],
+   "ジョックロック": [
+    "吉本",
+    2022
+   ],
+   "天才ピアニスト": [
+    "吉本",
+    2016
+   ],
+   "カラタチ": [
+    "吉本",
+    2011
+   ],
+   "令和ロマン": [
+    "吉本",
+    2018
+   ],
+   "ビスケットブラザーズ": [
+    "吉本",
+    2011
+   ],
+   "ヤーレンズ": [
+    "ケイダッシュステージ",
+    2011
+   ],
+   "きっと君はくるさ": [
+    "吉本",
+    2020
+   ],
+   "EXIT": [
+    "吉本",
+    2017
+   ],
+   "フランスピアノ": [
+    "グレープカンパニー",
+    2017
+   ],
+   "ダイヤモンド": [
+    "吉本",
+    2017
+   ],
+   "TCクラクション": [
+    "グレープカンパニー",
+    2019
+   ],
+   "滝音": [
+    "吉本",
+    2016
+   ],
+   "真空ジェシカ": [
+    "人力舎",
+    2012
+   ],
+   "スタミナパン": [
+    "SMA",
+    2014
+   ],
+   "エバース": [
+    "吉本",
+    2016
+   ],
+   "エルフ": [
+    "吉本",
+    2016
+   ],
+   "トム・ブラウン": [
+    "ケイダッシュステージ",
+    2009
+   ],
+   "イチゴ": [
+    "吉本",
+    2021
+   ],
+   "オッパショ石": [
+    "ケイダッシュステージ",
+    2015
+   ],
+   "きつね日和": [
+    "ビクターミュージックアーツ",
+    2019
+   ],
+   "からし蓮根": [
+    "吉本",
+    2013
+   ],
+   "忘れる。": [
+    "フリー",
+    2019
+   ],
+   "シンクロニシティ": [
+    "吉本",
+    2017
+   ],
+   "アイロンヘッド": [
+    "吉本",
+    2007
+   ],
    "キンボシ": [
+    "吉本",
+    2013
+   ],
+   "コーツ": [
+    "人力舎/フリー",
+    2021
+   ],
+   "ぐろう": [
+    "吉本",
+    2019
+   ],
+   "モグライダー": [
+    "マセキ芸能社",
+    2009
+   ],
+   "人間横丁": [
+    "人力舎",
+    2020
+   ],
+   "フースーヤ": [
+    "吉本",
+    2016
+   ],
+   "スーパーニュウニュウ": [
+    "マセキ芸能社",
+    2012
+   ],
+   "隣人": [
+    "吉本",
+    2013
+   ],
+   "いぬ": [
+    "吉本",
+    2010
+   ],
+   "ヘンダーソン": [
+    "吉本",
+    2008
+   ],
+   "ひつじねいり": [
+    "マセキ芸能社",
+    2019
+   ],
+   "ストレッチーズ": [
+    "太田プロ",
+    2014
+   ],
+   "ヨネダ2000": [
+    "吉本",
+    2020
+   ],
+   "アキナ": [
+    "吉本",
+    2012
+   ],
+   "シシガシラ": [
+    "吉本",
+    2018
+   ],
+   "ナユタ": [
+    "吉本",
+    2022
+   ],
+   "盆と正月": [
+    "吉本",
+    2021
+   ],
+   "インディアンス": [
+    "吉本",
+    2010
+   ],
+   "ダンビラムーチョ": [
+    "吉本",
+    2011
+   ],
+   "ハスキーポーズ": [
+    "松竹芸能",
+    2020
+   ],
+   "ママタルト": [
+    "サンミュージック",
+    2016
+   ],
+   "カベポスター": [
+    "吉本",
+    2014
+   ],
+   "ダブルヒガシ": [
+    "吉本",
+    2014
+   ],
+   "Let Me Show You THE まごころ": [
+    "GATE/アマチュア",
+    2021
+   ],
+   "くらげ": [
+    "吉本",
+    2018
+   ],
+   "すゑひろがりず": [
+    "吉本",
+    2011
+   ],
+   "ロングコートダディ": [
+    "吉本",
+    2009
+   ],
+   "パンプキンポテトフライ": [
+    "ホリプロコム",
+    2013
+   ],
+   "ニッポンの社長": [
     "吉本",
     2013
    ],
@@ -12462,77 +12769,245 @@
     "吉本",
     2012
    ],
-   "フースーヤ": [
+   "ドーナツ・ピーナツ": [
     "吉本",
-    2016
+    2014
    ],
-   "男性ブランコ": [
+   "マチルダ": [
     "吉本",
-    2011
-   ],
-   "きつね日和": [
-    "ビクターミュージックアーツ",
     2019
    ],
-   "アキナ": [
+   "ダウ90000": [
+    "YOU GO sign",
+    2020
+   ],
+   "ゆにばーす": [
     "吉本",
-    2012
+    2013
    ],
-   "東京ホテイソン": [
-    "グレープカンパニー",
-    2015
-   ],
-   "忘れる。": [
-    "フリー",
-    2019
-   ],
-   "鬼としみちゃむ": [
+   "THIS IS パン": [
     "吉本",
     2017
-   ],
-   "10億円": [
-    "吉本",
-    2021
-   ],
-   "ナユタ": [
-    "吉本",
-    2022
-   ],
-   "ツートライブ": [
-    "吉本",
-    2008
-   ],
-   "エルフ": [
-    "吉本",
-    2016
-   ],
-   "イノシカチョウ": [
-    "吉本",
-    2019
-   ],
-   "オーサカクレオパトラ": [
-    "吉本",
-    2021
    ],
    "ウイスキーカノン": [
     "吉本",
     2019
    ],
+   "シカゴ実業": [
+    "吉本",
+    2016
+   ],
+   "華山": [
+    "吉本",
+    2014
+   ],
+   "オダウエダ": [
+    "吉本",
+    2014
+   ],
+   "アインシュタイン": [
+    "吉本",
+    2011
+   ],
+   "戦慄のピーカブー": [
+    "ホリプロコム",
+    2021
+   ],
+   "じぐざぐ": [
+    "人力舎",
+    2010
+   ],
+   "パーフェクトパワーズ": [
+    "ササミ",
+    2023
+   ],
    "20世紀": [
     "吉本",
     2014
+   ],
+   "大仰天": [
+    "人力舎",
+    2019
+   ],
+   "釈迦虎": [
+    "吉本",
+    2022
+   ],
+   "豪快キャプテン": [
+    "吉本",
+    2019
+   ],
+   "マユリカ": [
+    "吉本",
+    2011
+   ],
+   "黒帯": [
+    "吉本",
+    2010
+   ],
+   "ぎょうぶ": [
+    "吉本",
+    2018
+   ],
+   "素敵じゃないか": [
+    "吉本",
+    2014
+   ],
+   "ななまがり": [
+    "吉本",
+    2008
+   ],
+   "男性ブランコ": [
+    "吉本",
+    2011
+   ],
+   "さや香": [
+    "吉本",
+    2014
+   ],
+   "ダイタク": [
+    "吉本",
+    2009
+   ],
+   "カナメストーン": [
+    "マセキ芸能社",
+    2010
+   ],
+   "オフローズ": [
+    "吉本",
+    2015
+   ],
+   "チューリップフィクサー": [
+    "吉本",
+    2021
+   ],
+   "ミカボ": [
+    "吉本",
+    2021
+   ],
+   "9番街レトロ": [
+    "吉本",
+    2018
+   ],
+   "サブマごり押し": [
+    "吉本",
+    2023
    ],
    "三遊間": [
     "吉本",
     2019
    ],
-   "TCクラクション": [
-    "グレープカンパニー",
+   "そいつどいつ": [
+    "吉本",
+    2015
+   ],
+   "セルライトスパ": [
+    "吉本",
+    2009
+   ],
+   "バッテリィズ": [
+    "吉本",
+    2017
+   ],
+   "鬼としみちゃむ": [
+    "吉本",
+    2017
+   ],
+   "ナイチンゲールダンス": [
+    "吉本",
+    2017
+   ],
+   "ボニーボニー": [
+    "フリー",
+    2016
+   ],
+   "とらふぐ": [
+    "吉本",
+    2022
+   ],
+   "トンツカタン": [
+    "人力舎",
+    2012
+   ],
+   "祇園": [
+    "吉本",
+    2008
+   ],
+   "ジグザグジギー": [
+    "マセキ芸能社",
+    2008
+   ],
+   "ちゃんぴおんず": [
+    "ワタナベ",
+    2021
+   ],
+   "モシモシ": [
+    "太田プロ",
     2019
    ],
-   "トム・ブラウン": [
-    "ケイダッシュステージ",
-    2009
+   "豆鉄砲": [
+    "ワタナベ",
+    2018
+   ],
+   "ハイツ友の会": [
+    "吉本",
+    2019
+   ],
+   "らぶらいken": [
+    "吉本",
+    2023
+   ],
+   "カゲヤマ": [
+    "吉本",
+    2008
+   ],
+   "春組織": [
+    "マセキ芸能社",
+    2015
+   ],
+   "金魚番長": [
+    "吉本",
+    2018
+   ],
+   "バンビーノ": [
+    "吉本",
+    2008
+   ],
+   "めっちゃ最高ズ": [
+    "GATE",
+    2021
+   ],
+   "ケビンス": [
+    "吉本",
+    2021
+   ],
+   "キュウ": [
+    "タイタン",
+    2013
+   ],
+   "きしたかの": [
+    "マセキ芸能社",
+    2012
+   ],
+   "イノシカチョウ": [
+    "吉本",
+    2019
+   ],
+   "わらふぢなるお": [
+    "グレープカンパニー",
+    2010
+   ],
+   "オーサカクレオパトラ": [
+    "吉本",
+    2021
+   ],
+   "ツートライブ": [
+    "吉本",
+    2008
+   ],
+   "やわら": [
+    "吉本",
+    2015
    ]
   }
  },
@@ -12552,7 +13027,8 @@
     "fr_rank": 2,
     "final_votes": 5,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 2684
    },
    {
     "order": 2,
@@ -12563,7 +13039,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 502
    },
    {
     "order": 3,
@@ -12574,7 +13051,8 @@
     "fr_rank": 3,
     "final_votes": 1,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 19
    },
    {
     "order": 4,
@@ -12585,7 +13063,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": true,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 67
    },
    {
     "order": 5,
@@ -12596,7 +13075,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": false,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 2585
    },
    {
     "order": 6,
@@ -12607,7 +13087,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": false,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 6349
    },
    {
     "order": 7,
@@ -12618,7 +13099,8 @@
     "fr_rank": 1,
     "final_votes": 3,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 6307
    },
    {
     "order": 8,
@@ -12629,7 +13111,8 @@
     "fr_rank": 10,
     "final_votes": null,
     "revival": false,
-    "rank": 10
+    "rank": 10,
+    "entry_no": 4224
    },
    {
     "order": 9,
@@ -12640,7 +13123,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": false,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 2342
    },
    {
     "order": 10,
@@ -12651,7 +13135,8 @@
     "fr_rank": 6,
     "final_votes": null,
     "revival": false,
-    "rank": 6
+    "rank": 6,
+    "entry_no": 496
    }
   ],
   "semis": [
@@ -12953,139 +13438,75 @@
   ],
   "qf_added": [],
   "info": {
-   "ゆにばーす": [
+   "ドラゴン": [
     "吉本",
-    2013
-   ],
-   "ぱろぱろ": [
-    "吉本",
-    2016
-   ],
-   "シカゴ実業": [
-    "吉本",
-    2016
-   ],
-   "戦慄のピーカブー": [
-    "ホリプロコム",
-    2021
-   ],
-   "デニス": [
-    "吉本",
-    2010
-   ],
-   "イチオク": [
-    "吉本",
-    2017
-   ],
-   "四千頭身": [
-    "ワタナベ",
-    2016
-   ],
-   "オダウエダ": [
-    "吉本",
-    2014
-   ],
-   "インテイク": [
-    "吉本",
-    2017
-   ],
-   "カナメストーン": [
-    "マセキ芸能社",
-    2010
-   ],
-   "ヤーレンズ": [
-    "ケイダッシュステージ",
-    2011
-   ],
-   "ワラバランス": [
-    "吉本",
-    2012
-   ],
-   "ぐろう": [
-    "吉本",
-    2019
-   ],
-   "黒帯": [
-    "吉本",
-    2010
-   ],
-   "オズワルド": [
-    "吉本",
-    2014
-   ],
-   "TOKYO COOL": [
-    "グレープカンパニー",
-    2015
-   ],
-   "センリーズ": [
-    "吉本",
-    2018
-   ],
-   "今夜も星が綺麗": [
-    "人力舎/SMA",
-    2020
-   ],
-   "コーツ": [
-    "人力舎/フリー",
-    2021
-   ],
-   "ダブルヒガシ": [
-    "吉本",
-    2014
-   ],
-   "シンクロニシティ": [
-    "吉本",
-    2017
-   ],
-   "コットン": [
-    "吉本",
-    2012
-   ],
-   "頭虚偽罪": [
-    "ケイダッシュステージ/ワタナベ",
     2024
    ],
-   "ドンデコルテ": [
+   "ヤマシタマキシ": [
     "吉本",
-    2019
+    2024
+   ],
+   "スナフキンズ": [
+    "吉本",
+    2017
+   ],
+   "デルマパンゲ": [
+    "吉本",
+    2009
+   ],
+   "EXIT": [
+    "吉本",
+    2017
+   ],
+   "マーメイド": [
+    "吉本",
+    2021
+   ],
+   "マウンテンブック": [
+    "TWIN PLANET",
+    2024
+   ],
+   "フランスピアノ": [
+    "グレープカンパニー",
+    2017
+   ],
+   "真空ジェシカ": [
+    "人力舎",
+    2012
    ],
    "滝音": [
     "吉本",
     2016
    ],
-   "わらふぢなるお": [
-    "グレープカンパニー",
-    2010
+   "さすらいラビー": [
+    "太田プロ",
+    2014
    ],
-   "エバース": [
+   "サルベース": [
+    "太田プロ",
+    2020
+   ],
+   "レインボー": [
     "吉本",
     2016
    ],
-   "シシガシラ": [
+   "おとうふ": [
     "吉本",
-    2018
-   ],
-   "タチマチ": [
-    "吉本",
-    2018
-   ],
-   "セルライトスパ": [
-    "吉本",
-    2009
-   ],
-   "ひつじねいり": [
-    "マセキ芸能社",
     2019
    ],
-   "大自然": [
+   "茜250cc": [
+    "吉本",
+    2020
+   ],
+   "パーティーパーティー": [
     "吉本",
     2015
    ],
-   "チェリー大作戦": [
-    "吉本",
-    2016
+   "トム・ブラウン": [
+    "ケイダッシュステージ",
+    2009
    ],
-   "ナイチンゲールダンス": [
+   "カーネーション": [
     "吉本",
     2017
    ],
@@ -13093,221 +13514,181 @@
     "吉本",
     2013
    ],
-   "カンフーカンフー": [
+   "鶴亀": [
     "吉本",
-    2022
+    2020
    ],
-   "ボブのコーラ": [
-    "吉本",
-    2023
-   ],
-   "バッテリィズ": [
-    "吉本",
-    2017
-   ],
-   "ドーナツ・ピーナツ": [
-    "吉本",
-    2014
-   ],
-   "豆鉄砲": [
-    "ワタナベ",
-    2018
-   ],
-   "フランスピアノ": [
-    "グレープカンパニー",
-    2017
-   ],
-   "ラパルフェ": [
-    "ワタナベ",
-    2018
-   ],
-   "トンツカタン": [
-    "人力舎",
-    2012
-   ],
-   "ママタルト": [
-    "サンミュージック",
-    2016
-   ],
-   "紅しょうが": [
-    "吉本",
-    2014
-   ],
-   "パーティーパーティー": [
+   "大自然": [
     "吉本",
     2015
    ],
-   "EXIT": [
+   "キンボシ": [
     "吉本",
-    2017
+    2013
    ],
    "夕げ": [
     "アマチュア",
     2020
    ],
-   "タレンチ": [
-    "吉本",
-    2017
-   ],
-   "無尽蔵": [
-    "サンミュージック",
-    2018
-   ],
-   "チューリップフィクサー": [
-    "吉本",
+   "コーツ": [
+    "人力舎/フリー",
     2021
-   ],
-   "ニッポンの社長": [
-    "吉本",
-    2013
-   ],
-   "アズーロ24": [
-    "吉本",
-    2017
-   ],
-   "ミキ": [
-    "吉本",
-    2012
-   ],
-   "太鵬": [
-    "吉本",
-    2022
-   ],
-   "きつね日和": [
-    "ビクターミュージックアーツ",
-    2019
-   ],
-   "鬼としみちゃむ": [
-    "吉本",
-    2017
-   ],
-   "ナユタ": [
-    "吉本",
-    2022
-   ],
-   "いつもたいしゃ": [
-    "吉本",
-    2017
-   ],
-   "スロッピ": [
-    "吉本",
-    2021
-   ],
-   "オーサカクレオパトラ": [
-    "吉本",
-    2021
-   ],
-   "20世紀": [
-    "吉本",
-    2014
-   ],
-   "TCクラクション": [
-    "グレープカンパニー",
-    2019
-   ],
-   "ガクヅケ": [
-    "マセキ芸能社",
-    2014
-   ],
-   "キュウ": [
-    "タイタン",
-    2013
-   ],
-   "ロングコートダディ": [
-    "吉本",
-    2009
-   ],
-   "ダイタク": [
-    "吉本",
-    2009
-   ],
-   "令和ロマン": [
-    "吉本",
-    2018
-   ],
-   "カーネーション": [
-    "吉本",
-    2017
-   ],
-   "素敵じゃないか": [
-    "吉本",
-    2014
-   ],
-   "イチゴ": [
-    "吉本",
-    2021
-   ],
-   "生姜猫": [
-    "吉本",
-    2022
-   ],
-   "ビスケットブラザーズ": [
-    "吉本",
-    2011
    ],
    "乙女ブレンド": [
     "吉本",
     2021
    ],
-   "真空ジェシカ": [
-    "人力舎",
+   "フースーヤ": [
+    "吉本",
+    2016
+   ],
+   "ひつじねいり": [
+    "マセキ芸能社",
+    2019
+   ],
+   "シシガシラ": [
+    "吉本",
+    2018
+   ],
+   "ナユタ": [
+    "吉本",
+    2022
+   ],
+   "ダンビラムーチョ": [
+    "吉本",
+    2011
+   ],
+   "ぱろぱろ": [
+    "吉本",
+    2016
+   ],
+   "コットン": [
+    "吉本",
     2012
    ],
-   "愛凛冴": [
+   "カベポスター": [
     "吉本",
-    2023
+    2014
+   ],
+   "ママタルト": [
+    "サンミュージック",
+    2016
+   ],
+   "ダブルヒガシ": [
+    "吉本",
+    2014
    ],
    "くらげ": [
     "吉本",
     2018
    ],
-   "ヨネダ2000": [
+   "ニッポンの社長": [
     "吉本",
-    2020
+    2013
    ],
-   "コロコロチキチキペッパーズ": [
+   "ボブのコーラ": [
     "吉本",
-    2012
+    2023
+   ],
+   "ロングコートダディ": [
+    "吉本",
+    2009
+   ],
+   "駐輪ガム": [
+    "アマチュア",
+    2022
+   ],
+   "イチオク": [
+    "吉本",
+    2017
+   ],
+   "華山": [
+    "吉本",
+    2011
+   ],
+   "じぐざぐ": [
+    "人力舎",
+    2010
+   ],
+   "豪快キャプテン": [
+    "吉本",
+    2019
+   ],
+   "黒帯": [
+    "吉本",
+    2010
+   ],
+   "素敵じゃないか": [
+    "吉本",
+    2014
+   ],
+   "ダイタク": [
+    "吉本",
+    2009
+   ],
+   "男性ブランコ": [
+    "吉本",
+    2011
+   ],
+   "デニス": [
+    "吉本",
+    2010
+   ],
+   "オフローズ": [
+    "吉本",
+    2015
+   ],
+   "太鵬": [
+    "吉本",
+    2022
+   ],
+   "バッテリィズ": [
+    "吉本",
+    2017
+   ],
+   "鬼としみちゃむ": [
+    "吉本",
+    2017
+   ],
+   "ナイチンゲールダンス": [
+    "吉本",
+    2017
+   ],
+   "とらふぐ": [
+    "吉本",
+    2022
    ],
    "ネイチャーバーガー": [
     "吉本",
     2015
    ],
-   "サルベース": [
-    "太田プロ",
-    2020
+   "頭虚偽罪": [
+    "ケイダッシュステージ/ワタナベ",
+    2024
    ],
-   "涼風": [
-    "フリー",
-    2020
+   "まぐろ兄弟": [
+    "人力舎",
+    2019
    ],
-   "マユリカ": [
-    "吉本",
-    2011
+   "ちゃんぴおんず": [
+    "ワタナベ",
+    2021
    ],
-   "スナフキンズ": [
+   "タレンチ": [
     "吉本",
     2017
    ],
-   "マリーマリー": [
-    "吉本",
-    2019
+   "豆鉄砲": [
+    "ワタナベ",
+    2018
    ],
-   "インディアンス": [
-    "吉本",
-    2010
-   ],
-   "カラタチ": [
-    "吉本",
-    2011
-   ],
-   "世間知らズ": [
-    "吉本",
-    2016
-   ],
-   "オフローズ": [
-    "吉本",
+   "TOKYO COOL": [
+    "グレープカンパニー",
     2015
+   ],
+   "トット": [
+    "吉本",
+    2009
    ],
    "カゲヤマ": [
     "吉本",
@@ -13317,27 +13698,27 @@
     "グレープカンパニー",
     2022
    ],
-   "天才ピアニスト": [
+   "金魚番長": [
     "吉本",
-    2016
+    2018
+   ],
+   "マリーマリー": [
+    "吉本",
+    2019
    ],
    "きしたかの": [
     "マセキ芸能社",
     2012
    ],
-   "じぐざぐ": [
-    "人力舎",
+   "わらふぢなるお": [
+    "グレープカンパニー",
     2010
    ],
-   "ちゃんぴおんず": [
-    "ワタナベ",
-    2021
-   ],
-   "金魚番長": [
+   "ドーナツ・ピーナツ": [
     "吉本",
-    2018
+    2014
    ],
-   "カベポスター": [
+   "紅しょうが": [
     "吉本",
     2014
    ],
@@ -13345,141 +13726,245 @@
     "吉本",
     2022
    ],
-   "華山": [
+   "センリーズ": [
     "吉本",
-    2011
-   ],
-   "鶴亀": [
-    "吉本",
-    2020
-   ],
-   "マウンテンブック": [
-    "TWIN PLANET",
-    2024
-   ],
-   "ヤマシタマキシ": [
-    "吉本",
-    2024
-   ],
-   "レインボー": [
-    "吉本",
-    2016
-   ],
-   "たくろう": [
-    "吉本",
-    2016
-   ],
-   "十九人": [
-    "ASH&Dコーポレーション",
     2018
    ],
-   "ダンゴ虫たち": [
-    "マセキ芸能社/ワタナベ",
-    2024
-   ],
-   "デルマパンゲ": [
-    "吉本",
-    2009
-   ],
-   "帝国チーズグラタン": [
-    "吉本",
-    2013
-   ],
-   "ケビンス": [
+   "スロッピ": [
     "吉本",
     2021
-   ],
-   "ドラゴン": [
-    "吉本",
-    2024
-   ],
-   "豪快キャプテン": [
-    "吉本",
-    2019
-   ],
-   "軟水": [
-    "吉本",
-    2013
-   ],
-   "とらふぐ": [
-    "吉本",
-    2022
-   ],
-   "茜250cc": [
-    "吉本",
-    2020
-   ],
-   "シモリュウ": [
-    "吉本",
-    2023
-   ],
-   "駐輪ガム": [
-    "アマチュア",
-    2022
-   ],
-   "ダンビラムーチョ": [
-    "吉本",
-    2011
-   ],
-   "ネコニスズ": [
-    "タイタン",
-    2012
-   ],
-   "ジョックロック": [
-    "吉本",
-    2022
-   ],
-   "キンボシ": [
-    "吉本",
-    2013
-   ],
-   "フースーヤ": [
-    "吉本",
-    2016
-   ],
-   "男性ブランコ": [
-    "吉本",
-    2011
    ],
    "東京ホテイソン": [
     "グレープカンパニー",
     2015
    ],
-   "マーメイド": [
+   "オズワルド": [
     "吉本",
-    2021
-   ],
-   "さすらいラビー": [
-    "太田プロ",
     2014
    ],
-   "トット": [
-    "吉本",
-    2009
-   ],
-   "例えば炎": [
-    "吉本",
+   "涼風": [
+    "フリー",
     2020
    ],
-   "まぐろ兄弟": [
-    "人力舎",
-    2019
-   ],
-   "おとうふ": [
+   "ジョックロック": [
     "吉本",
-    2019
+    2022
    ],
-   "三遊間": [
+   "十九人": [
+    "ASH&Dコーポレーション",
+    2018
+   ],
+   "天才ピアニスト": [
     "吉本",
-    2019
+    2016
+   ],
+   "カラタチ": [
+    "吉本",
+    2011
+   ],
+   "令和ロマン": [
+    "吉本",
+    2018
+   ],
+   "ビスケットブラザーズ": [
+    "吉本",
+    2011
+   ],
+   "タチマチ": [
+    "吉本",
+    2018
+   ],
+   "ヤーレンズ": [
+    "ケイダッシュステージ",
+    2011
+   ],
+   "インテイク": [
+    "吉本",
+    2017
+   ],
+   "無尽蔵": [
+    "サンミュージック",
+    2018
    ],
    "スタミナパン": [
     "SMA",
     2014
    ],
-   "トム・ブラウン": [
-    "ケイダッシュステージ",
+   "いつもたいしゃ": [
+    "吉本",
+    2017
+   ],
+   "ワラバランス": [
+    "吉本",
+    2012
+   ],
+   "TCクラクション": [
+    "グレープカンパニー",
+    2019
+   ],
+   "エバース": [
+    "吉本",
+    2016
+   ],
+   "ドンデコルテ": [
+    "吉本",
+    2019
+   ],
+   "イチゴ": [
+    "吉本",
+    2021
+   ],
+   "世間知らズ": [
+    "吉本",
+    2016
+   ],
+   "きつね日和": [
+    "ビクターミュージックアーツ",
+    2019
+   ],
+   "シモリュウ": [
+    "吉本",
+    2023
+   ],
+   "シンクロニシティ": [
+    "吉本",
+    2017
+   ],
+   "たくろう": [
+    "吉本",
+    2016
+   ],
+   "ぐろう": [
+    "吉本",
+    2019
+   ],
+   "例えば炎": [
+    "吉本",
+    2020
+   ],
+   "ヨネダ2000": [
+    "吉本",
+    2020
+   ],
+   "生姜猫": [
+    "吉本",
+    2022
+   ],
+   "軟水": [
+    "吉本",
+    2013
+   ],
+   "インディアンス": [
+    "吉本",
+    2010
+   ],
+   "ダンゴ虫たち": [
+    "マセキ芸能社/ワタナベ",
+    2024
+   ],
+   "今夜も星が綺麗": [
+    "人力舎/SMA",
+    2020
+   ],
+   "ミキ": [
+    "吉本",
+    2012
+   ],
+   "ゆにばーす": [
+    "吉本",
+    2013
+   ],
+   "シカゴ実業": [
+    "吉本",
+    2016
+   ],
+   "オダウエダ": [
+    "吉本",
+    2014
+   ],
+   "戦慄のピーカブー": [
+    "ホリプロコム",
+    2021
+   ],
+   "20世紀": [
+    "吉本",
+    2014
+   ],
+   "ネコニスズ": [
+    "タイタン",
+    2012
+   ],
+   "マユリカ": [
+    "吉本",
+    2011
+   ],
+   "チェリー大作戦": [
+    "吉本",
+    2016
+   ],
+   "ガクヅケ": [
+    "マセキ芸能社",
+    2014
+   ],
+   "ラパルフェ": [
+    "ワタナベ",
+    2018
+   ],
+   "愛凛冴": [
+    "吉本",
+    2023
+   ],
+   "四千頭身": [
+    "ワタナベ",
+    2016
+   ],
+   "カナメストーン": [
+    "マセキ芸能社",
+    2010
+   ],
+   "チューリップフィクサー": [
+    "吉本",
+    2021
+   ],
+   "三遊間": [
+    "吉本",
+    2019
+   ],
+   "セルライトスパ": [
+    "吉本",
     2009
+   ],
+   "アズーロ24": [
+    "吉本",
+    2017
+   ],
+   "トンツカタン": [
+    "人力舎",
+    2012
+   ],
+   "カンフーカンフー": [
+    "吉本",
+    2022
+   ],
+   "コロコロチキチキペッパーズ": [
+    "吉本",
+    2012
+   ],
+   "ケビンス": [
+    "吉本",
+    2021
+   ],
+   "キュウ": [
+    "タイタン",
+    2013
+   ],
+   "帝国チーズグラタン": [
+    "吉本",
+    2013
+   ],
+   "オーサカクレオパトラ": [
+    "吉本",
+    2021
    ]
   }
  },
@@ -13499,7 +13984,8 @@
     "fr_rank": 5,
     "final_votes": null,
     "revival": false,
-    "rank": 5
+    "rank": 5,
+    "entry_no": 6119
    },
    {
     "order": 2,
@@ -13510,7 +13996,8 @@
     "fr_rank": 10,
     "final_votes": null,
     "revival": false,
-    "rank": 10
+    "rank": 10,
+    "entry_no": 1999
    },
    {
     "order": 3,
@@ -13521,7 +14008,8 @@
     "fr_rank": 7,
     "final_votes": null,
     "revival": true,
-    "rank": 7
+    "rank": 7,
+    "entry_no": 2420
    },
    {
     "order": 4,
@@ -13532,7 +14020,8 @@
     "fr_rank": 1,
     "final_votes": 0,
     "revival": false,
-    "rank": 3
+    "rank": 3,
+    "entry_no": 2965
    },
    {
     "order": 5,
@@ -13543,7 +14032,8 @@
     "fr_rank": 4,
     "final_votes": null,
     "revival": false,
-    "rank": 4
+    "rank": 4,
+    "entry_no": 15
    },
    {
     "order": 6,
@@ -13554,7 +14044,8 @@
     "fr_rank": 8,
     "final_votes": null,
     "revival": false,
-    "rank": 8
+    "rank": 8,
+    "entry_no": 1527
    },
    {
     "order": 7,
@@ -13565,7 +14056,8 @@
     "fr_rank": 2,
     "final_votes": 8,
     "revival": false,
-    "rank": 1
+    "rank": 1,
+    "entry_no": 3344
    },
    {
     "order": 8,
@@ -13576,7 +14068,8 @@
     "fr_rank": 3,
     "final_votes": 1,
     "revival": false,
-    "rank": 2
+    "rank": 2,
+    "entry_no": 2050
    },
    {
     "order": 9,
@@ -13587,7 +14080,8 @@
     "fr_rank": 6,
     "final_votes": null,
     "revival": false,
-    "rank": 6
+    "rank": 6,
+    "entry_no": 103
    },
    {
     "order": 10,
@@ -13598,7 +14092,8 @@
     "fr_rank": 9,
     "final_votes": null,
     "revival": false,
-    "rank": 9
+    "rank": 9,
+    "entry_no": 6917
    }
   ],
   "semis": [
@@ -13902,19 +14397,103 @@
   ],
   "qf_added": [],
   "info": {
-   "ぎょうぶ": [
+   "ザ・布団": [
     "吉本",
+    2022
+   ],
+   "フランツ": [
+    "マセキ芸能社",
+    2019
+   ],
+   "ジグロポッカ": [
+    "ワタナベ",
     2018
    ],
-   "ゆにばーす": [
+   "ゼロカラン": [
+    "吉本",
+    2019
+   ],
+   "マードック": [
+    "ケイダッシュステージ",
+    2019
+   ],
+   "EXIT": [
+    "吉本",
+    2017
+   ],
+   "マーメイド": [
+    "吉本",
+    2021
+   ],
+   "フランスピアノ": [
+    "グレープカンパニー",
+    2017
+   ],
+   "真空ジェシカ": [
+    "人力舎",
+    2012
+   ],
+   "さすらいラビー": [
+    "太田プロ",
+    2014
+   ],
+   "滝音": [
+    "吉本",
+    2016
+   ],
+   "カーネーション": [
+    "吉本",
+    2017
+   ],
+   "オッパショ石": [
+    "ケイダッシュステージ",
+    2015
+   ],
+   "からし蓮根": [
     "吉本",
     2013
    ],
-   "マーティー": [
-    "吉本",
-    2020
+   "6000": [
+    "オフィスカニバブル",
+    2024
    ],
-   "ネイビーズアフロ": [
+   "コーツ": [
+    "人力舎/フリー",
+    2021
+   ],
+   "シャウト!!": [
+    "吉本/ワタナベ",
+    2016
+   ],
+   "イワサキ": [
+    "吉本",
+    2022
+   ],
+   "フースーヤ": [
+    "吉本",
+    2016
+   ],
+   "ひつじねいり": [
+    "マセキ芸能社",
+    2019
+   ],
+   "シシガシラ": [
+    "吉本",
+    2018
+   ],
+   "ナユタ": [
+    "吉本",
+    2022
+   ],
+   "サンタモニカ": [
+    "吉本",
+    2016
+   ],
+   "4000": [
+    "オフィスカニバブル",
+    2024
+   ],
+   "ダンビラムーチョ": [
     "吉本",
     2011
    ],
@@ -13922,231 +14501,79 @@
     "松竹芸能",
     2020
    ],
-   "うちまつげ": [
-    "人力舎",
-    2022
-   ],
-   "ミカボ": [
-    "吉本",
-    2021
-   ],
-   "足腰げんき教室": [
-    "ワタナベ",
-    2020
-   ],
-   "四千頭身": [
-    "ワタナベ",
+   "ママタルト": [
+    "サンミュージック",
     2016
    ],
-   "インテイク": [
+   "マーティー": [
     "吉本",
-    2017
-   ],
-   "カナメストーン": [
-    "マセキ芸能社",
-    2010
-   ],
-   "ヤーレンズ": [
-    "ケイダッシュステージ",
-    2011
-   ],
-   "いぬ": [
-    "吉本",
-    2010
-   ],
-   "牛ペペ": [
-    "吉本",
-    2019
-   ],
-   "黒帯": [
-    "吉本",
-    2010
-   ],
-   "オズワルド": [
-    "吉本",
-    2014
-   ],
-   "ゼロカラン": [
-    "吉本",
-    2019
-   ],
-   "センリーズ": [
-    "吉本",
-    2018
-   ],
-   "今夜も星が綺麗": [
-    "人力舎/SMA",
     2020
    ],
-   "ちょんまげラーメン": [
+   "カベポスター": [
     "吉本",
-    2010
-   ],
-   "コーツ": [
-    "人力舎/フリー",
-    2021
+    2014
    ],
    "ダブルヒガシ": [
     "吉本",
     2014
    ],
-   "兄弟": [
-    "吉本",
-    2020
-   ],
-   "シンクロニシティ": [
-    "吉本",
-    2017
-   ],
-   "ストレッチーズ": [
-    "太田プロ",
-    2014
-   ],
-   "空前メテオ": [
-    "吉本",
-    2019
-   ],
-   "ドンデコルテ": [
-    "吉本",
-    2019
-   ],
-   "ジグロポッカ": [
-    "ワタナベ",
-    2018
-   ],
-   "滝音": [
-    "吉本",
-    2016
-   ],
-   "めぞん": [
-    "吉本",
-    2016
-   ],
-   "エバース": [
-    "吉本",
-    2016
-   ],
-   "彼岸花": [
-    "吉本",
-    2021
-   ],
-   "タチマチ": [
-    "吉本",
-    2018
-   ],
-   "ひつじねいり": [
-    "マセキ芸能社",
-    2019
-   ],
-   "ブラゴーリ": [
-    "吉本",
-    2014
-   ],
-   "シシガシラ": [
-    "吉本",
-    2018
-   ],
-   "チェリー大作戦": [
-    "吉本",
-    2016
-   ],
-   "ナイチンゲールダンス": [
-    "吉本",
-    2017
-   ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "ピ夜": [
-    "アマチュア",
-    2021
-   ],
    "ドンココ": [
     "吉本",
     2020
    ],
-   "爆走マシン": [
-    "太田プロ",
-    2023
-   ],
-   "ドーナツ・ピーナツ": [
+   "くらげ": [
     "吉本",
-    2015
+    2018
    ],
    "パンプキンポテトフライ": [
     "ホリプロコム",
     2013
    ],
-   "ラパルフェ": [
-    "ワタナベ",
-    2018
+   "グラム": [
+    "マセキ芸能社",
+    2021
    ],
-   "フランスピアノ": [
-    "グレープカンパニー",
-    2017
-   ],
-   "豆鉄砲": [
-    "ワタナベ",
-    2018
-   ],
-   "ただならぬ刀": [
+   "華山": [
     "吉本",
-    2025
+    2011
    ],
-   "一刻": [
+   "コメジマン": [
     "ワタナベ",
+    2020
+   ],
+   "釈迦虎": [
+    "吉本",
     2022
    ],
-   "ママタルト": [
-    "サンミュージック",
-    2016
-   ],
-   "おおぞらモード": [
-    "浅井企画",
+   "豪快キャプテン": [
+    "吉本",
     2019
    ],
-   "紅しょうが": [
+   "ぎょうぶ": [
+    "吉本",
+    2018
+   ],
+   "黒帯": [
+    "吉本",
+    2010
+   ],
+   "素敵じゃないか": [
     "吉本",
     2014
    ],
-   "マードック": [
-    "ケイダッシュステージ",
-    2019
-   ],
-   "イワサキ": [
-    "吉本",
-    2022
-   ],
-   "EXIT": [
-    "吉本",
-    2017
-   ],
-   "無尽蔵": [
-    "サンミュージック",
+   "オーパスツー": [
+    "松竹芸能",
     2018
    ],
-   "チューリップフィクサー": [
-    "吉本",
-    2021
-   ],
-   "ラメ入り": [
-    "吉本",
-    2022
-   ],
-   "ムネタ": [
-    "サンミュージック",
-    2017
-   ],
-   "ミキ": [
-    "吉本",
+   "ゼスト": [
+    "ワタナベ",
     2012
    ],
    "太鵬": [
     "吉本",
     2022
    ],
-   "もも": [
+   "ナイチンゲールダンス": [
     "吉本",
     2017
    ],
@@ -14154,145 +14581,97 @@
     "吉本",
     2017
    ],
-   "ナユタ": [
-    "吉本",
-    2022
+   "観音日和": [
+    "ホリプロコム",
+    2016
    ],
-   "タイムキーパー": [
-    "吉本",
-    2019
-   ],
-   "やさしい王様": [
+   "CITY": [
     "吉本",
     2025
    ],
-   "20世紀": [
+   "ブラゴーリ": [
     "吉本",
     2014
    ],
-   "4000": [
-    "オフィスカニバブル",
-    2024
-   ],
-   "6000": [
-    "オフィスカニバブル",
-    2024
-   ],
-   "TCクラクション": [
-    "グレープカンパニー",
+   "おおぞらモード": [
+    "浅井企画",
     2019
    ],
-   "アルバカーキ": [
-    "フリー",
-    2019
-   ],
-   "湘南ブースト": [
-    "吉本",
-    2025
-   ],
-   "隣人": [
-    "吉本",
-    2013
-   ],
-   "キュウ": [
-    "タイタン",
-    2013
-   ],
-   "ロボドカーン": [
-    "ケイダッシュステージ",
-    2024
-   ],
-   "カーネーション": [
-    "吉本",
-    2017
-   ],
-   "素敵じゃないか": [
-    "吉本",
-    2014
-   ],
-   "イチゴ": [
-    "吉本",
-    2021
-   ],
-   "生姜猫": [
-    "吉本",
-    2022
-   ],
-   "ビスケットブラザーズ": [
-    "吉本",
-    2011
-   ],
-   "真空ジェシカ": [
-    "人力舎",
-    2012
-   ],
-   "愛凛冴": [
-    "吉本",
-    2023
-   ],
-   "くらげ": [
-    "吉本",
-    2018
-   ],
-   "共犯者": [
-    "松竹芸能",
-    2020
-   ],
-   "ヨネダ2000": [
-    "吉本",
-    2020
-   ],
-   "ド桜": [
-    "吉本",
-    2023
-   ],
-   "コメジマン": [
+   "足腰げんき教室": [
     "ワタナベ",
     2020
    ],
-   "カシスオレンジ": [
-    "吉本",
-    2014
-   ],
-   "ザ・布団": [
-    "吉本",
-    2022
-   ],
-   "グリーンランプ": [
-    "浅井企画",
-    2014
-   ],
-   "オーパスツー": [
-    "松竹芸能",
+   "豆鉄砲": [
+    "ワタナベ",
     2018
    ],
-   "フランツ": [
-    "マセキ芸能社",
+   "ライムギ": [
+    "吉本",
     2019
    ],
-   "釈迦虎": [
+   "金魚番長": [
     "吉本",
-    2022
-   ],
-   "伝書鳩": [
-    "吉本",
-    2021
+    2018
    ],
    "マリーマリー": [
     "吉本",
     2019
    ],
-   "オッパショ石": [
-    "ケイダッシュステージ",
+   "爆走マシン": [
+    "太田プロ",
+    2023
+   ],
+   "きしたかの": [
+    "マセキ芸能社",
+    2012
+   ],
+   "ちょんまげラーメン": [
+    "吉本",
+    2010
+   ],
+   "ドーナツ・ピーナツ": [
+    "吉本",
     2015
    ],
    "百恵": [
     "サンミュージック",
     2016
    ],
-   "世間知らズ": [
+   "紅しょうが": [
     "吉本",
-    2016
+    2014
+   ],
+   "家族チャーハン": [
+    "吉本",
+    2022
+   ],
+   "センリーズ": [
+    "吉本",
+    2018
+   ],
+   "東京ホテイソン": [
+    "グレープカンパニー",
+    2015
+   ],
+   "アルバカーキ": [
+    "フリー",
+    2019
+   ],
+   "オズワルド": [
+    "吉本",
+    2014
+   ],
+   "1000": [
+    "オフィスカニバブル",
+    2023
+   ],
+   "十九人": [
+    "ASH&Dコーポレーション",
+    2018
+   ],
+   "ジョックロック": [
+    "吉本",
+    2022
    ],
    "おちもり": [
     "浅井企画",
@@ -14302,141 +14681,257 @@
     "吉本",
     2016
    ],
-   "きしたかの": [
-    "マセキ芸能社",
-    2012
-   ],
-   "金魚番長": [
+   "やさしい王様": [
     "吉本",
-    2018
+    2025
    ],
-   "カベポスター": [
-    "吉本",
-    2014
-   ],
-   "家族チャーハン": [
-    "吉本",
-    2022
-   ],
-   "華山": [
+   "ビスケットブラザーズ": [
     "吉本",
     2011
    ],
-   "ライムギ": [
+   "タチマチ": [
+    "吉本",
+    2018
+   ],
+   "ヤーレンズ": [
+    "ケイダッシュステージ",
+    2011
+   ],
+   "インテイク": [
+    "吉本",
+    2017
+   ],
+   "無尽蔵": [
+    "サンミュージック",
+    2018
+   ],
+   "牛ペペ": [
     "吉本",
     2019
    ],
-   "グラム": [
-    "マセキ芸能社",
-    2021
-   ],
-   "狛犬": [
-    "吉本",
+   "TCクラクション": [
+    "グレープカンパニー",
     2019
    ],
-   "たくろう": [
+   "スタミナパン": [
+    "SMA",
+    2014
+   ],
+   "エバース": [
     "吉本",
     2016
    ],
-   "十九人": [
-    "ASH&Dコーポレーション",
-    2018
+   "ドンデコルテ": [
+    "吉本",
+    2019
    ],
-   "ダンゴ虫たち": [
-    "マセキ芸能社/ワタナベ",
-    2024
+   "湘南ブースト": [
+    "吉本",
+    2025
+   ],
+   "イチゴ": [
+    "吉本",
+    2021
+   ],
+   "世間知らズ": [
+    "吉本",
+    2016
+   ],
+   "ラメ入り": [
+    "吉本",
+    2022
+   ],
+   "シンクロニシティ": [
+    "吉本",
+    2017
+   ],
+   "タイムキーパー": [
+    "吉本",
+    2019
+   ],
+   "ムネタ": [
+    "サンミュージック",
+    2017
    ],
    "センチネル": [
     "太田プロ",
     2020
    ],
-   "ケビンス": [
+   "たくろう": [
     "吉本",
-    2021
-   ],
-   "豪快キャプテン": [
-    "吉本",
-    2019
-   ],
-   "軟水": [
-    "吉本",
-    2013
-   ],
-   "ゼスト": [
-    "ワタナベ",
-    2012
-   ],
-   "ダンビラムーチョ": [
-    "吉本",
-    2011
-   ],
-   "観音日和": [
-    "ホリプロコム",
-    2016
-   ],
-   "ネコニスズ": [
-    "タイタン",
-    2012
-   ],
-   "ジョックロック": [
-    "吉本",
-    2022
-   ],
-   "1000": [
-    "オフィスカニバブル",
-    2023
-   ],
-   "マイスイートメモリーズ": [
-    "吉本",
-    2017
-   ],
-   "フースーヤ": [
-    "吉本",
-    2016
-   ],
-   "サンタモニカ": [
-    "吉本",
-    2016
-   ],
-   "翠星チークダンス": [
-    "吉本",
-    2014
-   ],
-   "マーメイド": [
-    "吉本",
-    2021
-   ],
-   "東京ホテイソン": [
-    "グレープカンパニー",
-    2015
-   ],
-   "さすらいラビー": [
-    "太田プロ",
-    2014
-   ],
-   "シャウト!!": [
-    "吉本/ワタナベ",
     2016
    ],
    "例えば炎": [
     "吉本",
     2020
    ],
-   "大王": [
+   "隣人": [
     "吉本",
-    2025
+    2013
    ],
-   "CITY": [
+   "いぬ": [
     "吉本",
-    2025
+    2010
+   ],
+   "ストレッチーズ": [
+    "太田プロ",
+    2014
+   ],
+   "ヨネダ2000": [
+    "吉本",
+    2020
+   ],
+   "共犯者": [
+    "松竹芸能",
+    2020
+   ],
+   "生姜猫": [
+    "吉本",
+    2022
+   ],
+   "軟水": [
+    "吉本",
+    2013
+   ],
+   "ダンゴ虫たち": [
+    "マセキ芸能社/ワタナベ",
+    2024
+   ],
+   "今夜も星が綺麗": [
+    "人力舎/SMA",
+    2020
+   ],
+   "空前メテオ": [
+    "吉本",
+    2019
+   ],
+   "兄弟": [
+    "吉本",
+    2020
+   ],
+   "ミキ": [
+    "吉本",
+    2012
+   ],
+   "ゆにばーす": [
+    "吉本",
+    2013
+   ],
+   "カシスオレンジ": [
+    "吉本",
+    2014
+   ],
+   "翠星チークダンス": [
+    "吉本",
+    2014
+   ],
+   "20世紀": [
+    "吉本",
+    2014
+   ],
+   "めぞん": [
+    "吉本",
+    2016
+   ],
+   "ネコニスズ": [
+    "タイタン",
+    2012
+   ],
+   "チェリー大作戦": [
+    "吉本",
+    2016
+   ],
+   "ラパルフェ": [
+    "ワタナベ",
+    2018
+   ],
+   "愛凛冴": [
+    "吉本",
+    2023
+   ],
+   "四千頭身": [
+    "ワタナベ",
+    2016
+   ],
+   "カナメストーン": [
+    "マセキ芸能社",
+    2010
+   ],
+   "もも": [
+    "吉本",
+    2017
+   ],
+   "グリーンランプ": [
+    "浅井企画",
+    2014
+   ],
+   "チューリップフィクサー": [
+    "吉本",
+    2021
+   ],
+   "ミカボ": [
+    "吉本",
+    2021
+   ],
+   "ロボドカーン": [
+    "ケイダッシュステージ",
+    2024
+   ],
+   "うちまつげ": [
+    "人力舎",
+    2022
    ],
    "三遊間": [
     "吉本",
     2019
    ],
-   "スタミナパン": [
-    "SMA",
-    2014
+   "彼岸花": [
+    "吉本",
+    2021
+   ],
+   "ネイビーズアフロ": [
+    "吉本",
+    2011
+   ],
+   "大王": [
+    "吉本",
+    2025
+   ],
+   "マイスイートメモリーズ": [
+    "吉本",
+    2017
+   ],
+   "伝書鳩": [
+    "吉本",
+    2021
+   ],
+   "狛犬": [
+    "吉本",
+    2019
+   ],
+   "ド桜": [
+    "吉本",
+    2023
+   ],
+   "ケビンス": [
+    "吉本",
+    2021
+   ],
+   "キュウ": [
+    "タイタン",
+    2013
+   ],
+   "ピ夜": [
+    "アマチュア",
+    2021
+   ],
+   "ただならぬ刀": [
+    "吉本",
+    2025
+   ],
+   "一刻": [
+    "ワタナベ",
+    2022
    ]
   }
  },
@@ -14450,112 +14945,122 @@
    {
     "order": 5,
     "name": "ジョックロック",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2022,
     "score": 822,
     "fr_rank": 9,
     "final_votes": null,
     "rank": 9,
-    "revival": false
+    "revival": false,
+    "entry_no": 9656
    },
    {
     "order": 9,
     "name": "ヤーレンズ",
-    "office": "",
-    "formed": null,
+    "office": "ケイダッシュステージ",
+    "formed": 2011,
     "score": 841,
     "fr_rank": 5,
     "final_votes": null,
     "rank": 5,
-    "revival": false
+    "revival": false,
+    "entry_no": 1064
    },
    {
     "order": 7,
     "name": "豪快キャプテン",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2019,
     "score": 858,
     "fr_rank": 3,
     "final_votes": 6,
     "rank": 1,
-    "revival": false
+    "revival": false,
+    "entry_no": 2768
    },
    {
     "order": 1,
     "name": "空前メテオ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2019,
     "score": 833,
     "fr_rank": 7,
     "final_votes": null,
     "rank": 7,
-    "revival": false
+    "revival": false,
+    "entry_no": 9670
    },
    {
     "order": 2,
     "name": "しんみ",
-    "office": "",
-    "formed": null,
+    "office": "人力舎",
+    "formed": 2026,
     "score": 813,
     "fr_rank": 10,
     "final_votes": null,
     "rank": 10,
-    "revival": false
+    "revival": false,
+    "entry_no": 6772
    },
    {
     "order": 8,
     "name": "ダンビラムーチョ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2011,
     "score": 827,
     "fr_rank": 8,
     "final_votes": null,
     "rank": 8,
-    "revival": false
+    "revival": false,
+    "entry_no": 8578
    },
    {
     "order": 6,
     "name": "ミキ",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2012,
     "score": 840,
     "fr_rank": 6,
     "final_votes": null,
     "rank": 6,
-    "revival": false
+    "revival": false,
+    "entry_no": 8893
    },
    {
     "order": 4,
     "name": "アインシュタイン",
-    "office": "",
-    "formed": null,
+    "office": "吉本",
+    "formed": 2011,
     "score": 849,
     "fr_rank": 4,
     "final_votes": null,
     "rank": 4,
-    "revival": false
+    "revival": false,
+    "entry_no": 10705
    },
    {
     "order": 3,
     "name": "真空ジェシカ",
-    "office": "",
-    "formed": null,
+    "office": "人力舎",
+    "formed": 2012,
     "score": 862,
     "fr_rank": 2,
     "final_votes": 3,
     "rank": 2,
-    "revival": false
+    "revival": false,
+    "entry_no": 10
    },
    {
     "order": 10,
     "name": "ちゃんぴおんず",
-    "office": "",
-    "formed": null,
+    "office": "ワタナベ",
+    "formed": 2021,
     "score": 867,
     "fr_rank": 1,
     "final_votes": 0,
     "rank": 3,
-    "revival": true
+    "revival": true,
+    "entry_no": 3471
    }
   ],
   "semis": [
@@ -14857,33 +15362,429 @@
   ],
   "qf_added": [],
   "info": {
-   "ぎょうぶ": [
-    "吉本",
+   "フランツ": [
+    "マセキ芸能社",
+    2019
+   ],
+   "ジグロポッカ": [
+    "ワタナベ",
     2018
    ],
-   "ゆにばーす": [
+   "母性人": [
+    null,
+    2024
+   ],
+   "ビックシカゴ": [
+    "サンミュージック",
+    2019
+   ],
+   "ゼロカラン": [
+    "吉本",
+    2019
+   ],
+   "ストロングブルジュニア": [
+    "吉本",
+    2026
+   ],
+   "フランスピアノ": [
+    "グレープカンパニー",
+    2017
+   ],
+   "演芸おんせん": [
+    "マセキ芸能社",
+    2011
+   ],
+   "真空ジェシカ": [
+    "人力舎",
+    2012
+   ],
+   "滝音": [
+    "吉本",
+    2016
+   ],
+   "さすらいラビー": [
+    "太田プロ",
+    2014
+   ],
+   "おとうふ": [
+    "吉本",
+    2019
+   ],
+   "少女仮面": [
+    "吉本",
+    2026
+   ],
+   "カーネーション": [
+    "吉本",
+    2017
+   ],
+   "オッパショ石": [
+    "ケイダッシュステージ",
+    2015
+   ],
+   "マグリット": [
     "吉本",
     2013
+   ],
+   "からし蓮根": [
+    "吉本",
+    2013
+   ],
+   "銀鬼": [
+    null,
+    2022
+   ],
+   "鯖のTシャツ": [
+    null,
+    2023
+   ],
+   "ザ・クズレルズ": [
+    "アマチュア",
+    2026
+   ],
+   "コーツ": [
+    "人力舎/フリー",
+    2021
+   ],
+   "フースーヤ": [
+    "吉本",
+    2016
+   ],
+   "ピュート": [
+    "吉本",
+    2019
+   ],
+   "ひつじねいり": [
+    "マセキ芸能社",
+    2019
+   ],
+   "ふゆう空間": [
+    "人力舎",
+    2024
+   ],
+   "シシガシラ": [
+    null,
+    2018
+   ],
+   "4000": [
+    "オフィスカニバブル",
+    2024
+   ],
+   "ダンビラムーチョ": [
+    "吉本",
+    2011
+   ],
+   "ママタルト": [
+    "サンミュージック",
+    2016
    ],
    "マーティー": [
     "吉本",
     2020
    ],
-   "ネイビーズアフロ": [
+   "カベポスター": [
+    "吉本",
+    2014
+   ],
+   "コットン": [
+    "吉本",
+    2012
+   ],
+   "ダブルヒガシ": [
+    "吉本",
+    2014
+   ],
+   "ドンココ": [
+    "吉本",
+    2020
+   ],
+   "相性はいいよね": [
+    null,
+    2023
+   ],
+   "くらげ": [
+    "吉本",
+    2018
+   ],
+   "パンプキンポテトフライ": [
+    "ホリプロコム",
+    2013
+   ],
+   "神楽": [
+    null,
+    2023
+   ],
+   "華山": [
     "吉本",
     2011
    ],
-   "うちまつげ": [
-    "人力舎",
+   "コメジマン": [
+    "ワタナベ",
+    2020
+   ],
+   "ナナ": [
+    null,
+    2018
+   ],
+   "アインシュタイン": [
+    "吉本",
+    2011
+   ],
+   "鉄人小町": [
+    null,
+    2018
+   ],
+   "豪快キャプテン": [
+    "吉本",
+    2019
+   ],
+   "ぎょうぶ": [
+    "吉本",
+    2018
+   ],
+   "男性ブランコ": [
+    "吉本",
+    2011
+   ],
+   "侍スライス": [
+    "吉本",
+    2017
+   ],
+   "畑・前島ペア": [
+    null,
+    2018
+   ],
+   "オーパスツー": [
+    "松竹芸能",
+    2018
+   ],
+   "あなたとネ": [
+    "吉本",
+    2026
+   ],
+   "太鵬": [
+    null,
     2022
    ],
-   "ミカボ": [
+   "まぐろ兄弟": [
+    "人力舎",
+    2019
+   ],
+   "ミケネ系": [
     "吉本",
+    2024
+   ],
+   "ブラゴーリ": [
+    "吉本",
+    2014
+   ],
+   "ちゃんぴおんず": [
+    "ワタナベ",
     2021
+   ],
+   "おおぞらモード": [
+    "浅井企画",
+    2019
+   ],
+   "おミルク": [
+    "ケイダッシュステージ",
+    2017
+   ],
+   "豆鉄砲": [
+    "ワタナベ",
+    2018
+   ],
+   "バベコンブ": [
+    "浅井企画",
+    2011
+   ],
+   "金魚番長": [
+    "吉本",
+    2018
+   ],
+   "マリーマリー": [
+    "吉本",
+    2019
+   ],
+   "きしたかの": [
+    "マセキ芸能社",
+    2012
+   ],
+   "バリカタ友情飯": [
+    "吉本",
+    2017
+   ],
+   "ドーナツ・ピーナツ": [
+    "吉本",
+    2014
+   ],
+   "レナチョ": [
+    "ケイダッシュステージ/オフィスカニバブル",
+    2026
+   ],
+   "紅しょうが": [
+    "吉本",
+    2014
+   ],
+   "センリーズ": [
+    "吉本",
+    2018
+   ],
+   "東京ホテイソン": [
+    "グレープカンパニー",
+    2015
+   ],
+   "オズワルド": [
+    "吉本",
+    2014
+   ],
+   "十九人": [
+    "ASH&Dコーポレーション",
+    2018
+   ],
+   "ジョックロック": [
+    "吉本",
+    2022
+   ],
+   "つめたいごはん": [
+    "マセキ芸能社",
+    2023
+   ],
+   "天才ピアニスト": [
+    "吉本",
+    2016
+   ],
+   "カラタチ": [
+    "吉本",
+    2011
+   ],
+   "ビスケットブラザーズ": [
+    "吉本",
+    2011
+   ],
+   "タチマチ": [
+    "吉本",
+    2018
+   ],
+   "ヤーレンズ": [
+    "ケイダッシュステージ",
+    2011
    ],
    "インテイク": [
     "吉本",
     2017
+   ],
+   "無尽蔵": [
+    "サンミュージック",
+    2018
+   ],
+   "マルセイユ": [
+    "吉本",
+    2013
+   ],
+   "丸亀じゃんご": [
+    "吉本",
+    2014
+   ],
+   "いつもたいしゃ": [
+    null,
+    2017
+   ],
+   "TCクラクション": [
+    "グレープカンパニー",
+    2019
+   ],
+   "スタミナパン": [
+    "SMA",
+    2014
+   ],
+   "ハルひなた": [
+    "人力舎",
+    2021
+   ],
+   "エバース": [
+    "吉本",
+    2016
+   ],
+   "ドンデコルテ": [
+    "吉本",
+    2019
+   ],
+   "イチゴ": [
+    "吉本",
+    2021
+   ],
+   "うえしえがしら": [
+    "吉本",
+    2026
+   ],
+   "シモリュウ": [
+    "吉本",
+    2023
+   ],
+   "センチネル": [
+    "太田プロ",
+    2020
+   ],
+   "ぐろう": [
+    null,
+    2019
+   ],
+   "例えば炎": [
+    "吉本",
+    2020
+   ],
+   "蛙亭": [
+    "吉本",
+    2012
+   ],
+   "シカノシンプ": [
+    "吉本",
+    2022
+   ],
+   "ストレッチーズ": [
+    "太田プロ",
+    2014
+   ],
+   "ヨネダ2000": [
+    "吉本",
+    2020
+   ],
+   "九字路": [
+    null,
+    2021
+   ],
+   "生姜猫": [
+    "吉本",
+    2022
+   ],
+   "軟水": [
+    "吉本",
+    2013
+   ],
+   "今夜も星が綺麗": [
+    "人力舎/SMA",
+    2020
+   ],
+   "空前メテオ": [
+    "吉本",
+    2019
+   ],
+   "兄弟": [
+    "吉本",
+    2020
+   ],
+   "ミキ": [
+    "吉本",
+    2012
+   ],
+   "ごぞうろっぷ": [
+    "吉本",
+    2022
+   ],
+   "ゆにばーす": [
+    "吉本",
+    2013
    ],
    "オダウエダ": [
     null,
@@ -14893,497 +15794,101 @@
     null,
     2014
    ],
-   "四千頭身": [
-    "ワタナベ",
-    2016
-   ],
-   "ヤーレンズ": [
-    "ケイダッシュステージ",
-    2011
-   ],
-   "ぐろう": [
-    null,
-    2019
-   ],
-   "鯖のTシャツ": [
-    null,
-    2023
-   ],
-   "天ロクの丘": [
-    null,
-    2024
-   ],
-   "ナナ": [
-    null,
-    2018
-   ],
-   "オズワルド": [
-    "吉本",
-    2014
-   ],
-   "つめたいごはん": [
-    "マセキ芸能社",
-    2023
-   ],
-   "センリーズ": [
-    "吉本",
-    2018
-   ],
-   "ゼロカラン": [
-    "吉本",
-    2019
-   ],
-   "今夜も星が綺麗": [
-    "人力舎/SMA",
-    2020
-   ],
-   "演芸おんせん": [
-    "マセキ芸能社",
-    2011
-   ],
-   "コーツ": [
-    "人力舎/フリー",
-    2021
-   ],
-   "ダブルヒガシ": [
-    "吉本",
-    2014
-   ],
-   "兄弟": [
-    "吉本",
-    2020
-   ],
-   "コットン": [
-    "吉本",
-    2012
-   ],
-   "ストレッチーズ": [
-    "太田プロ",
-    2014
-   ],
-   "空前メテオ": [
-    "吉本",
-    2019
-   ],
-   "ドンデコルテ": [
-    "吉本",
-    2019
-   ],
-   "しんみ": [
-    "人力舎",
-    2026
-   ],
-   "バリカタ友情飯": [
+   "めぞん": [
     "吉本",
     2017
-   ],
-   "ジグロポッカ": [
-    "ワタナベ",
-    2018
    ],
    "生ハムバジルチーズ": [
     null,
     2025
    ],
-   "滝音": [
-    "吉本",
-    2016
-   ],
-   "めぞん": [
-    "吉本",
-    2017
-   ],
-   "マルセイユ": [
-    "吉本",
-    2013
-   ],
-   "おミルク": [
-    "ケイダッシュステージ",
-    2017
-   ],
-   "エバース": [
-    "吉本",
-    2016
-   ],
-   "彼岸花": [
-    "吉本",
-    2021
-   ],
-   "タチマチ": [
-    "吉本",
-    2018
-   ],
-   "ひつじねいり": [
-    "マセキ芸能社",
-    2019
-   ],
-   "ブラゴーリ": [
-    "吉本",
-    2014
-   ],
-   "シシガシラ": [
-    null,
-    2018
+   "ネコニスズ": [
+    "タイタン",
+    2012
    ],
    "チェリー大作戦": [
     "吉本",
     2016
    ],
-   "からし蓮根": [
-    "吉本",
-    2013
-   ],
-   "ドンココ": [
-    "吉本",
-    2020
-   ],
-   "ストロングブルジュニア": [
-    "吉本",
-    2026
-   ],
-   "アインシュタイン": [
-    "吉本",
-    2011
-   ],
-   "ドーナツ・ピーナツ": [
-    "吉本",
+   "ガクヅケ": [
+    "マセキ芸能社",
     2014
-   ],
-   "パンプキンポテトフライ": [
-    "ホリプロコム",
-    2013
-   ],
-   "幸のとり": [
-    null,
-    2017
    ],
    "ラパルフェ": [
     "ワタナベ",
     2018
    ],
-   "フランスピアノ": [
-    "グレープカンパニー",
-    2017
-   ],
-   "豆鉄砲": [
-    "ワタナベ",
-    2018
-   ],
-   "銀鬼": [
+   "天ロクの丘": [
     null,
-    2022
-   ],
-   "ただならぬ刀": [
-    "吉本",
-    2025
-   ],
-   "ママタルト": [
-    "サンミュージック",
-    2016
-   ],
-   "うえしえがしら": [
-    "吉本",
-    2026
-   ],
-   "おおぞらモード": [
-    "浅井企画",
-    2019
-   ],
-   "紅しょうが": [
-    "吉本",
-    2014
-   ],
-   "少女仮面": [
-    "吉本",
-    2026
-   ],
-   "無尽蔵": [
-    "サンミュージック",
-    2018
-   ],
-   "チューリップフィクサー": [
-    "吉本",
-    2021
-   ],
-   "ミキ": [
-    "吉本",
-    2012
-   ],
-   "太鵬": [
-    null,
-    2022
-   ],
-   "もも": [
-    "吉本",
-    2017
-   ],
-   "マグリット": [
-    "吉本",
-    2013
-   ],
-   "蛙亭": [
-    "吉本",
-    2012
-   ],
-   "いつもたいしゃ": [
-    null,
-    2017
-   ],
-   "ハルひなた": [
-    "人力舎",
-    2021
-   ],
-   "侍スライス": [
-    "吉本",
-    2017
-   ],
-   "ピュート": [
-    "吉本",
-    2019
-   ],
-   "4000": [
-    "オフィスカニバブル",
     2024
-   ],
-   "鉄人小町": [
-    null,
-    2018
-   ],
-   "TCクラクション": [
-    "グレープカンパニー",
-    2019
-   ],
-   "ガクヅケ": [
-    "マセキ芸能社",
-    2014
-   ],
-   "キュウ": [
-    "タイタン",
-    2013
-   ],
-   "カーネーション": [
-    "吉本",
-    2017
-   ],
-   "イチゴ": [
-    "吉本",
-    2021
-   ],
-   "生姜猫": [
-    "吉本",
-    2022
-   ],
-   "ビスケットブラザーズ": [
-    "吉本",
-    2011
-   ],
-   "真空ジェシカ": [
-    "人力舎",
-    2012
    ],
    "愛凛冴": [
     "吉本",
     2023
    ],
-   "くらげ": [
-    "吉本",
-    2018
-   ],
-   "ヨネダ2000": [
-    "吉本",
-    2020
-   ],
-   "コメジマン": [
+   "四千頭身": [
     "ワタナベ",
-    2020
-   ],
-   "オーパスツー": [
-    "松竹芸能",
-    2018
-   ],
-   "神楽": [
-    null,
-    2023
-   ],
-   "フランツ": [
-    "マセキ芸能社",
-    2019
-   ],
-   "伝書鳩": [
-    null,
-    2021
-   ],
-   "マリーマリー": [
-    "吉本",
-    2019
-   ],
-   "オッパショ石": [
-    "ケイダッシュステージ",
-    2015
-   ],
-   "カラタチ": [
-    "吉本",
-    2011
-   ],
-   "あなたとネ": [
-    "吉本",
-    2026
-   ],
-   "天才ピアニスト": [
-    "吉本",
     2016
    ],
-   "きしたかの": [
-    "マセキ芸能社",
-    2012
-   ],
-   "ちゃんぴおんず": [
-    "ワタナベ",
-    2021
-   ],
-   "金魚番長": [
+   "もも": [
     "吉本",
-    2018
+    2017
    ],
-   "丸亀じゃんご": [
-    "吉本",
-    2014
-   ],
-   "バベコンブ": [
-    "浅井企画",
-    2011
-   ],
-   "国背負い": [
-    null,
-    2025
-   ],
-   "カベポスター": [
-    "吉本",
-    2014
-   ],
-   "シカノシンプ": [
-    "吉本",
-    2022
-   ],
-   "ザ・クズレルズ": [
-    "アマチュア",
+   "しんみ": [
+    "人力舎",
     2026
    ],
-   "九字路": [
-    null,
-    2021
-   ],
-   "華山": [
-    "吉本",
-    2011
-   ],
-   "レナチョ": [
-    "ケイダッシュステージ/オフィスカニバブル",
-    2026
-   ],
-   "ビックシカゴ": [
-    "サンミュージック",
-    2019
-   ],
-   "ふゆう空間": [
-    "人力舎",
-    2024
-   ],
-   "十九人": [
-    "ASH&Dコーポレーション",
-    2018
-   ],
-   "センチネル": [
-    "太田プロ",
-    2020
-   ],
-   "ケビンス": [
+   "チューリップフィクサー": [
     "吉本",
     2021
    ],
-   "豪快キャプテン": [
+   "ミカボ": [
     "吉本",
-    2019
+    2021
    ],
-   "軟水": [
-    "吉本",
-    2013
-   ],
-   "畑・前島ペア": [
-    null,
-    2018
-   ],
-   "シモリュウ": [
-    "吉本",
-    2023
-   ],
-   "ミケネ系": [
-    "吉本",
-    2024
-   ],
-   "ネコニスズ": [
-    "タイタン",
-    2012
-   ],
-   "ダンビラムーチョ": [
-    "吉本",
-    2011
-   ],
-   "ジョックロック": [
-    "吉本",
-    2022
-   ],
-   "ごぞうろっぷ": [
-    "吉本",
-    2022
-   ],
-   "フースーヤ": [
-    "吉本",
-    2016
-   ],
-   "男性ブランコ": [
-    "吉本",
-    2011
-   ],
-   "相性はいいよね": [
-    null,
-    2023
-   ],
-   "東京ホテイソン": [
-    "グレープカンパニー",
-    2015
-   ],
-   "さすらいラビー": [
-    "太田プロ",
-    2014
-   ],
-   "母性人": [
-    null,
-    2024
-   ],
-   "例えば炎": [
-    "吉本",
-    2020
-   ],
-   "まぐろ兄弟": [
+   "うちまつげ": [
     "人力舎",
-    2019
-   ],
-   "大王": [
-    "吉本",
-    2025
-   ],
-   "おとうふ": [
-    "吉本",
-    2019
+    2022
    ],
    "三遊間": [
     "吉本",
     2019
    ],
-   "スタミナパン": [
-    "SMA",
-    2014
+   "幸のとり": [
+    null,
+    2017
+   ],
+   "彼岸花": [
+    "吉本",
+    2021
+   ],
+   "国背負い": [
+    null,
+    2025
+   ],
+   "ネイビーズアフロ": [
+    "吉本",
+    2011
+   ],
+   "大王": [
+    "吉本",
+    2025
+   ],
+   "伝書鳩": [
+    null,
+    2021
+   ],
+   "ケビンス": [
+    "吉本",
+    2021
+   ],
+   "キュウ": [
+    "タイタン",
+    2013
+   ],
+   "ただならぬ刀": [
+    "吉本",
+    2025
    ]
   }
  }

@@ -203,7 +203,7 @@ section.view[hidden]{display:none}
     <div class="champ lvhero" id="lvhero"></div>
     <div class="stats" id="lvstats"></div>
   </div>
-  <div class="blk" id="lvnow" hidden><h2><span id="lvnowt">決勝 途中経過</span> <small id="lvnowsub"></small></h2><div class="fr" id="lvfr"></div><div class="chips" id="lvrest" style="margin-top:12px"></div><p class="note" id="lvnown"></p></div>
+  <div class="blk" id="lvnow" hidden><h2><span id="lvnowt">決勝 途中経過</span> <small id="lvnowsub"></small></h2><div class="sortbar" id="sb-lv"></div><div class="fr" id="lvfr"></div><div class="chips" id="lvrest" style="margin-top:12px"></div><p class="note" id="lvnown"></p></div>
   <div class="blk"><h2>決勝進出9組 <small id="lvfnote"></small></h2><div class="fcs" id="lvfin"></div></div>
   <div class="blk"><h2>敗者復活戦 <small id="lvrsub"></small></h2><ol class="rules" id="lvrrules"></ol><div id="lvrres"></div><div class="blocks" id="lvblocks"></div>
     <h3 style="font-family:'Noto Sans JP',sans-serif;font-weight:700;font-size:15px;color:var(--dim);margin-top:18px">芸人審査員（最終審査）</h3><div class="jl" id="lvrj"></div><p class="note" id="lvrjn"></p></div>
@@ -222,13 +222,13 @@ section.view[hidden]{display:none}
   </div>
   <nav class="jump" id="ynav" aria-label="この大会の項目"></nav>
   <div class="blk" id="finalblk"><h2>最終決戦 <small id="fnote"></small></h2><div id="final"></div></div>
-  <div class="blk" id="frblk"><h2>決勝ファーストラウンド <small>点数順・タップでコンビの戦績</small></h2><div class="fr" id="fr"></div></div>
-  <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="mxw"><table class="mx" id="mx"></table></div><p class="note" id="mxsrc"></p>
+  <div class="blk" id="frblk"><h2>決勝ファーストラウンド <small>タップでコンビの戦績</small></h2><div class="sortbar" id="sb-fr"></div><div class="fr" id="fr"></div></div>
+  <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="sortbar" id="sb-mx"></div><div class="mxw"><table class="mx" id="mx"></table></div><p class="note" id="mxsrc"></p>
     <div id="cmpw"><h3 class="cmph">2組を比べる</h3>
       <div class="cmpsel"><select id="cmpa" aria-label="比べるコンビ1"></select><span>と</span><select id="cmpb" aria-label="比べるコンビ2"></select></div>
       <div id="cmp"></div></div>
     <div id="yjw"><h3 class="cmph">審査員ごとの採点</h3><p class="note" style="margin-top:4px">審査員を選ぶと、その人がこの大会で各組に付けた点が高い順に出ます。「差」は審査員全員の平均との差。</p>
-      <div class="chips" id="yjl" style="margin-top:8px"></div><div id="yjp"></div></div></div>
+      <div class="chips" id="yjl" style="margin-top:8px"></div><div class="sortbar" id="sb-yj"></div><div id="yjp"></div></div></div>
   <div class="blk" id="semiblk"><h2>準決勝進出者 <small id="scount"></small></h2><div class="semis" id="semis"></div></div>
   <div class="blk"><h2>決勝審査員</h2><div class="judges" id="judges"></div></div>
 </section>
@@ -322,6 +322,10 @@ section.view[hidden]{display:none}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:12px}
 .seg button{min-height:40px;padding:4px 14px;border:0;background:transparent;font-size:14px}
 .seg button[aria-pressed=true]{background:var(--gold);color:#1a0b0c;font-weight:700}
+.sortbar{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.sortbar>span{font-size:12.5px;color:var(--dim);margin-right:2px}
+.sortbar button{min-height:34px;padding:3px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13px}
+.sortbar button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a0b0c;font-weight:700}
 .lb{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:4px 10px;align-items:center;margin-top:8px;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px}
 .lb .n{font-family:"Dela Gothic One",sans-serif;color:var(--dim);text-align:center}
 .lb.t1 .n{color:var(--gold)}
@@ -389,17 +393,17 @@ section.view[hidden]{display:none}
   <div class="rec" id="r-low"><h2>歴代最低得点</h2><p class="lead">1人あたり平均の低い順（2001年を除く）。下位は2002年に集中している。</p><div id="low"></div></div>
   <div class="rec" id="r-avg"><h2>大会ごとの平均点</h2><p class="lead">決勝ファーストラウンド全組の、審査員1人あたりの平均点（2001年は一般審査を含むため除く）。右は全組の合計点の平均。</p><div id="yavg"></div><p class="lead" id="javg" style="margin-top:14px"></p></div>
   <div class="rec" id="r-judge"><h2>審査員別の採点</h2><p class="lead">審査員を選ぶと、その人が全大会の決勝ファーストラウンドで各コンビに付けた点と、最終決戦の投票先が見られます。「差」はその組に付けた点と、その年の審査員全員の平均との差。</p>
-    <div class="chips" id="jlist"></div><div id="jprof"></div></div>
+    <div class="chips" id="jlist"></div><div class="sortbar" id="sb-jp"></div><div id="jprof"></div></div>
   <div class="rec" id="r-win"><h2>優勝したコンビは1stで何位だった？</h2><div class="big" id="winfr"></div><div id="comeback"></div></div>
   <div class="rec" id="r-final"><h2>最終決戦</h2><div class="cols"><div><h3 style="font-size:18px;margin-top:12px">満票での優勝</h3><div id="unan"></div></div><div><h3 style="font-size:18px;margin-top:12px">1票差の大接戦</h3><div id="close"></div></div></div></div>
-  <div class="rec" id="r-order"><h2>出番順と成績</h2><p class="lead">2015年以降（出番が記録されている大会）。バーは平均順位の良さ、右は平均順位と優勝回数。</p><div id="order"></div></div>
+  <div class="rec" id="r-order"><h2>出番順と成績</h2><p class="lead">全大会（2001年は決勝1回戦の出番）。バーは平均順位の良さ、右は平均順位と優勝回数。</p><div id="order"></div></div>
   <div class="rec" id="r-rev"><h2>敗者復活組の成績</h2><div class="big" id="revbig"></div><div id="rev"></div></div>
-  <div class="rec" id="r-age"><h2>結成何年で優勝？</h2><p class="lead">2015年以降の王者。決勝の年 − 結成年。</p><div id="age"></div></div>
-  <div class="rec" id="r-office"><h2>所属別の決勝進出</h2><p class="lead">2015年以降の決勝進出（のべ組数）。</p><div id="office"></div></div>
+  <div class="rec" id="r-age"><h2>結成何年で優勝？</h2><p class="lead">全大会の王者。決勝の年 − 結成年。</p><div id="age"></div></div>
+  <div class="rec" id="r-office"><h2>所属別の決勝進出</h2><p class="lead">全大会の決勝進出（のべ組数）。</p><div id="office"></div></div>
   <div class="rec" id="r-entry"><h2>エントリー数の推移</h2><p class="lead">記録がある大会のみ。</p><div id="entry"></div></div>
   <div class="rec" id="r-tips"><h2>M-1 Tips</h2><ul class="tips" id="tips"></ul></div>
 </section>
-<p class="src">出典：M-1グランプリ公式サイトのアーカイブ、各大会のWikipedia記事、報道（準々決勝の出場者はお笑いナタリー、オリコンなどの発表）。2001〜2010年の出番・所属・結成年は未収録。2026年の決勝は放送当日の報道（QJWeb、お笑いナタリー、オリコンなど）による。点数は審査員の人数が年によって違うため、年をまたいだ比較には注意。</p>
+<p class="src">出典：M-1グランプリ公式サイトのアーカイブ、各大会のWikipedia記事、報道（準々決勝の出場者はお笑いナタリー、オリコンなどの発表）。2001〜2010年の出番・所属・結成年とエントリーNo.はWikipedia「M-1グランプリ」の歴代決勝戦結果による。2026年の決勝は放送当日の報道（QJWeb、お笑いナタリー、オリコンなど）による。点数は審査員の人数が年によって違うため、年をまたいだ比較には注意。</p>
 </main>
 
 <style>
@@ -432,7 +436,23 @@ const L=__LIVE__;
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const F=a=>({name:a[0],rank:a[1],score:a[2],fr:a[3],votes:a[4],rev:a[5],order:a[6],office:a[7],formed:a[8],catch:a[9]||'',n1:a[10]||'',n2:a[11]||''});
+const F=a=>({name:a[0],rank:a[1],score:a[2],fr:a[3],votes:a[4],rev:a[5],order:a[6],office:a[7],formed:a[8],catch:a[9]||'',n1:a[10]||'',n2:a[11]||'',no:a[12]??null});
+// 並べ替え（順位・点数・出番・エントリーNo.・名前）
+const SK={rank:'順位',score:'点数',order:'出番',no:'エントリーNo.',name:'名前',js:'その人の点数'};
+const SORT={fr:'score',mx:'order',yj:'js',jp:'js',lv:'order'};
+try{Object.assign(SORT,JSON.parse(localStorage.getItem('m1-sort')||'{}'))}catch(e){}
+const nl=(v,big)=>v==null?big:v;
+function sortFin(arr,key,js){
+  const by={rank:(a,b)=>nl(a.rank,99)-nl(b.rank,99)||nl(b.score,-1)-nl(a.score,-1),
+    score:(a,b)=>nl(b.score,-1)-nl(a.score,-1)||nl(a.rank,99)-nl(b.rank,99),
+    order:(a,b)=>nl(a.order,99)-nl(b.order,99)||nl(a.rank,99)-nl(b.rank,99),
+    no:(a,b)=>nl(a.no,1e9)-nl(b.no,1e9),
+    name:(a,b)=>a.name.localeCompare(b.name,'ja'),
+    js:(a,b)=>js(b)-js(a)||nl(b.score,-1)-nl(a.score,-1)}[key]||((a,b)=>0);
+  return [...arr].sort(by);
+}
+function sortBar(id,grp,keys){const el=$('#'+id);if(!el)return;if(!keys.includes(SORT[grp]))SORT[grp]=keys[0];
+  el.innerHTML='<span>並べ替え</span>'+keys.map(k=>`<button data-sg="${grp}" data-sk="${k}" aria-pressed="${SORT[grp]===k}">${SK[k]}順</button>`).join('');}
 const netaTxt=f=>[f.n1?`1本目「${f.n1}」`:'',f.n2?`最終決戦「${f.n2}」`:''].filter(Boolean).join('・');
 const Y=D.map(y=>({...y,fin:y.f.map(F)}));
 const byYear=Object.fromEntries(Y.map(y=>[y.y,y]));
@@ -512,16 +532,17 @@ const crown=`<svg viewBox="0 0 100 80" aria-hidden="true"><path d="M8 66 L14 20 
 
 // 大会別：1人の審査員の採点
 const yjSel={};
-function yjRows(y,jn){const k=y.k,i=k.j.indexOf(jn),pj=k.j.map((x,n)=>x.startsWith('一般')?-1:n).filter(n=>n>=0);
-  return Object.entries(k.s).map(([n,v])=>{const f=y.fin.find(f=>f.name===n);return {n,s:v[i],d:v[i]-pj.reduce((a,x)=>a+v[x],0)/pj.length,f}}).sort((a,b)=>b.s-a.s||a.f.fr-b.f.fr)}
-function yjHtml(y,jn){const rows=yjRows(y,jn),vt=y.k.v&&y.k.v[jn],ja=rows.reduce((s,r)=>s+r.s,0)/rows.length;
+function yjRows(y,jn,key){const k=y.k,i=k.j.indexOf(jn),pj=k.j.map((x,n)=>x.startsWith('一般')?-1:n).filter(n=>n>=0);
+  const rows=Object.entries(k.s).map(([n,v])=>{const f=y.fin.find(f=>f.name===n);return {n,s:v[i],d:v[i]-pj.reduce((a,x)=>a+v[x],0)/pj.length,f}});const m=new Map(rows.map(r=>[r.f,r]));return sortFin(rows.map(r=>r.f),key||'js',f=>m.get(f).s).map(f=>m.get(f))}
+function yjHtml(y,jn,key){const rows=yjRows(y,jn,key),vt=y.k.v&&y.k.v[jn],ja=rows.reduce((s,r)=>s+r.s,0)/rows.length;
   return {ja,vt,body:rows.map(r=>`<div class="jr"><div>${cl(r.n)}${r.f.rank===1?' <span class="tag g">優勝</span>':''}${vt===r.n?'<span class="vt">投票</span>':''}</div><div class="s">${r.s}</div><div class="d ${r.d>=0.5?'p':r.d<=-0.5?'m':''}">${jn.startsWith('一般')?'':(r.d>0?'+':'')+r.d.toFixed(1)}</div></div>`).join('')}}
 function drawYJ(y){
   const k=y.k,js=k.j.filter(j=>!j.startsWith('一般'));
   let jn=yjSel[y.y]&&js.includes(yjSel[y.y])?yjSel[y.y]:js[0];
   const draw=()=>{
     $('#yjl').innerHTML=js.map(j=>`<button class="chip" data-yj="${esc(j)}" aria-pressed="${j===jn}">${esc(j)}</button>`).join('');
-    const h=yjHtml(y,jn);
+    sortBar('sb-yj','yj',['js','rank','order','no','name'].filter(k=>k==='order'?y.fin.some(f=>f.order):k==='no'?y.fin.some(f=>f.no):true));
+    const h=yjHtml(y,jn,SORT.yj);
     $('#yjp').innerHTML=`<div class="jy"><h3><span>${esc(jn)}</span><small>平均${h.ja.toFixed(1)}点${h.vt?`・最終決戦は${esc(h.vt)}に投票`:''}</small></h3>${h.body}<p class="note" style="margin-top:8px"><button class="lnk" data-jd="${esc(jn)}">${esc(jn)}の全大会の採点を見る</button></p></div>`;
     for(const b of document.querySelectorAll('#yjl [data-yj]'))b.onclick=()=>{jn=b.dataset.yj;yjSel[y.y]=jn;draw()};
   };
@@ -577,11 +598,13 @@ function renderYear(){
   // judge score matrix
   $('#mxblk').hidden=!K;
   if(K){
-    const rowsF=[...fin].filter(f=>K.s[f.name]).sort((a,b)=>(a.order&&b.order)?a.order-b.order:b.score-a.score||a.rank-b.rank);
+    const mk=['order','score','rank','no','name'].filter(k=>k==='order'?fin.some(f=>f.order):k==='no'?fin.some(f=>f.no):true);
+    sortBar('sb-mx','mx',mk);
+    const rowsF=sortFin(fin.filter(f=>K.s[f.name]),SORT.mx);
     const cols=K.j.map((_,i)=>rowsF.map(f=>K.s[f.name][i]));
     const hi=cols.map(c=>Math.max(...c)),lo=cols.map(c=>Math.min(...c));
     const byOrder=rowsF.every(f=>f.order),pj=y.y!==2001;
-    $('#mxnote').textContent=(byOrder?'出番順':'点数順')+'・各審査員の最高点を金、最低点を青';
+    $('#mxnote').textContent='各審査員の最高点を金、最低点を青';
     $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${K.j[i].startsWith('一般')?esc(a):`<button data-jd="${esc(K.j[i])}" aria-label="${esc(K.j[i])}の全採点">${esc(a)}</button>`}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
       rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td>${pj?`<td>${(f.score/K.j.length).toFixed(1)}</td>`:''}</tr>`).join('')+
       `<tr class="av"><td class="n">平均</td>${cols.map(c=>`<td>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1)}</td>`).join('')}<td class="t">${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length).toFixed(1)}</td>${pj?`<td>${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length/K.j.length).toFixed(2)}</td>`:''}</tr></tbody>`;
@@ -591,10 +614,12 @@ function renderYear(){
   $('#ynav').innerHTML=[['finalblk','最終決戦',!$('#finalblk').hidden],['frblk','ファーストラウンド',true],['mxblk','審査員別の得点',!!K],['cmpw','2組を比べる',!!K],['yjw','審査員ごとの採点',!!K],['semiblk','準決勝',true]].filter(x=>x[2]).map(([id,l])=>`<a href="#" data-j="${id}">${l}</a>`).join('');
   // first round
   const sc=fin.filter(f=>f.score!=null).map(f=>f.score),mx=Math.max(...sc),mn=Math.min(...sc);
-  const list=started?[...fin].sort((a,b)=>(b.score??-1)-(a.score??-1)||(a.rank??99)-(b.rank??99)):fin;
+  const fk=['score','rank','order','no','name'].filter(k=>k==='order'?fin.some(f=>f.order):k==='no'?fin.some(f=>f.no):(k==='score'||k==='rank')?started:true);
+  sortBar('sb-fr','fr',fk);
+  const list=sortFin(fin,SORT.fr);
   $('#fr').innerHTML=list.map(f=>{
     const pct=f.score!=null?(mx===mn?100:20+80*(f.score-mn)/(mx-mn)):0;
-    const meta=[f.order?`出番${f.order}`:'',f.rank?`最終${f.rank}位`:'',f.office||'',f.formed?`${f.formed}年結成`:''].filter(Boolean).map(esc).join('<span>·</span>');
+    const meta=[f.order?`出番${f.order}`:'',f.rank?`最終${f.rank}位`:'',f.no!=null?`No.${f.no}`:'',f.office||'',f.formed?`${f.formed}年結成`:''].filter(Boolean).map(esc).join('<span>·</span>');
     const nt=netaTxt(f);
     return `<div class="row p${f.fr||''}"><div class="rk">${f.fr??'—'}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} ${f.rank===1?'<span class="tag g">優勝</span>':''}</div>${f.catch?`<div class="cc">${esc(f.catch)}</div>`:''}${meta?`<div class="meta">${meta}</div>`:''}${nt?`<div class="nt">ネタ：${esc(nt)}</div>`:''}${f.score!=null?`<div class="sb"><i style="width:${pct}%"></i></div>`:''}</div><div class="sc">${f.score??''}</div></div>`}).join('');
   // semis
@@ -651,7 +676,8 @@ function renderLive(){
   // 決勝の途中経過
   $('#lvnow').hidden=!started;
   if(started){
-    const sc=y.fin.filter(f=>f.score!=null).sort((a,b)=>a.order-b.order),mx=Math.max(...sc.map(f=>f.score)),mn=Math.min(...sc.map(f=>f.score));
+    sortBar('sb-lv','lv',['order','score','rank','no','name']);
+    const sc=sortFin(y.fin.filter(f=>f.score!=null),SORT.lv),mx=Math.max(...sc.map(f=>f.score)),mn=Math.min(...sc.map(f=>f.score));
     $('#lvnowt').textContent=champ?'決勝 ファーストラウンドの結果':'決勝 途中経過';
     $('#lvnowsub').textContent=champ?`優勝：${champ.name}`:L.live?L.live.as_of+'時点':'';
     $('#lvfr').innerHTML=sc.map(f=>{const pct=mx===mn?100:20+80*(f.score-mn)/(mx-mn);
@@ -801,9 +827,10 @@ const JUD=(()=>{const m={};for(const y of Y){const k=y.k;if(!k)continue;k.j.forE
 let jSel=JUD.find(j=>j.n==='松本人志')?'松本人志':JUD[0].n;try{const v=localStorage.getItem('m1-judge');if(v&&JUD.some(j=>j.n===v))jSel=v}catch(e){}
 function drawJudge(){
   $('#jlist').innerHTML=JUD.map(j=>`<button class="chip" data-jd="${esc(j.n)}" aria-pressed="${j.n===jSel}">${esc(j.n)}<em>${j.ys.length}回</em></button>`).join('');
+  sortBar('sb-jp','jp',['js','rank','order','no','name']);
   const J=JUD.find(j=>j.n===jSel);let all=[],dsum=0,dn=0;
   const html=J.ys.slice().reverse().map(yr=>{const y=byYear[yr],k=y.k,i=k.j.indexOf(J.n),gen=k.j.some(x=>x.startsWith('一般'));
-    const rows=yjRows(y,J.n);
+    const rows=yjRows(y,J.n,SORT.jp);
     rows.forEach(r=>{all.push({...r,y:yr});dsum+=r.d;dn++});
     const vt=k.v&&k.v[J.n];const ja=rows.reduce((s,r)=>s+r.s,0)/rows.length;
     return `<div class="jy"><h3><button class="lnk" data-y="${yr}">${yr}年</button><small>平均${ja.toFixed(1)}点${vt?`・最終決戦は${esc(vt)}に投票`:''}</small></h3>`+
@@ -897,7 +924,7 @@ function renderRec(){
     noWin?`優勝なしでの決勝進出最多は<b>${esc(noWin.n)}の${noWin.f.length}回</b>。`:'',
     `いちばん長くかかった王者は<b>${esc(longest.w.name)}</b>で、${longest.k}回目の決勝で優勝（${longest.y}年）。一方、初めての決勝でいきなり優勝したのは${firstTry.length}組（第1回の中川家を含む）。`,
     `1人あたり平均の歴代最高は<b>${esc(topAvg.name)}の${topAvg.avg.toFixed(1)}点</b>（${topAvg.y}年、${topAvg.score}点／${topAvg.j}人）。`,
-    t1.length?`トップバッター（出番1番）からの優勝は<b>${Object.entries(t1.reduce((m,x)=>(m[x.w.name]=(m[x.w.name]||[]).concat(x.y),m),{})).map(([n,v])=>esc(n)+'（'+v.join('・')+'年）').join('、')}</b>。出番が記録されている2015年以降で${t1.length}回。`:'',
+    t1.length?`トップバッター（出番1番）からの優勝は<b>${Object.entries(t1.reduce((m,x)=>(m[x.w.name]=(m[x.w.name]||[]).concat(x.y),m),{})).map(([n,v])=>esc(n)+'（'+v.join('・')+'年）').join('、')}</b>。全${W.length}大会で${t1.length}回。`:'',
     `これまでの${W.length}大会のうち、王者が1stを1位で通過していたのは<b>${byFr[0]}大会</b>。残りの${W.length-byFr[0]}大会は2位か3位から最終決戦で逆転した。`,
     `ワイルドカード（準々決勝敗退組から1組が準決勝に復活）は${Y.filter(y=>y.s.some(s=>s[2])).length}大会で実施。ワイルドカード組が決勝に進んだ例は${Y.filter(y=>y.s.some(s=>s[2]&&s[1].startsWith('決勝'))).length}回。`,
   ].filter(Boolean);
@@ -955,6 +982,8 @@ function renderHist(){
 
 document.addEventListener('click',e=>{
   if(e.target.closest('#sh-close')||e.target.id==='sheet'){closeSheet();return}
+  const sk=e.target.closest('[data-sk]');if(sk){SORT[sk.dataset.sg]=sk.dataset.sk;try{localStorage.setItem('m1-sort',JSON.stringify(SORT))}catch(e){}
+    const g=sk.dataset.sg;if(g==='jp')drawJudge();else if(g==='lv')renderLive();else renderYear();return}
   const jd=e.target.closest('[data-jd]');if(jd){jSel=jd.dataset.jd;try{localStorage.setItem('m1-judge',jSel)}catch(e){}if(location.hash==='#rec-judge'){drawJudge()}else go('rec-judge');return}
   const j=e.target.closest('[data-j]');if(j){e.preventDefault();document.getElementById(j.dataset.j).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
   const c=e.target.closest('[data-c]');if(c&&CID[c.dataset.c]){go(CID[c.dataset.c]);return}
