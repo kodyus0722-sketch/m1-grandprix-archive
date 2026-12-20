@@ -29,10 +29,14 @@ button{cursor:pointer}
 #bt{font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #bar .mk{flex:none;font-family:"Dela Gothic One",sans-serif;color:var(--gold);font-size:18px}
 #back:not([hidden])+.mk{display:none}
+#bt{flex:1;min-width:0}
+#t-combo{flex:none;margin-left:auto;min-height:40px;padding:6px 14px 6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:6px}
+#t-combo[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a0b0c}
 </style>
 <div id="bar">
   <button id="back" hidden aria-label="前の画面に戻る"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>戻る</button><span class="mk" aria-hidden="true">M-1</span>
   <div id="bt"></div>
+  <button id="t-combo" aria-pressed="false" aria-label="検索（コンビ名・ネタ・キャッチコピー・審査員・事務所）"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg>検索</button>
 </div>
 
 <style>
@@ -57,7 +61,6 @@ header::before{content:"";position:absolute;inset:0;background:repeating-conic-g
     <div class="tabs" role="tablist">
       <button role="tab" id="t-live" aria-selected="false" class="lv">M-1 2026</button>
       <button role="tab" id="t-year" aria-selected="true">大会別</button>
-      <button role="tab" id="t-combo" aria-selected="false">検索</button>
       <button role="tab" id="t-hist" aria-selected="false">歴代</button>
       <button role="tab" id="t-qf" aria-selected="false">準々決勝</button>
       <button role="tab" id="t-rec" aria-selected="false">記録・Tips</button>
@@ -398,7 +401,7 @@ $('#years').innerHTML=Y.map((y,i)=>(y.y===2015?'<span class="gap">中断</span>'
 
 function tab(t){
   for(const [id,v] of [['live','v-live'],['year','v-year'],['combo','v-combo'],['hist','v-hist'],['qf','v-qf'],['rec','v-rec']]){
-    $('#t-'+id).setAttribute('aria-selected',id===t);$('#'+v).hidden=id!==t}
+    $('#t-'+id).setAttribute(id==='combo'?'aria-pressed':'aria-selected',id===t);$('#'+v).hidden=id!==t}
   $('#years').style.display=t==='year'?'':'none';
 }
 const CID={},CNAME={};
@@ -796,7 +799,7 @@ document.addEventListener('click',e=>{
 });
 $('#t-live').onclick=()=>go('live');
 $('#t-year').onclick=()=>go('y'+cur);
-$('#t-combo').onclick=()=>go('combo');
+$('#t-combo').onclick=()=>{go('combo');setTimeout(()=>{const q=$('#q');q.focus({preventScroll:true});scrollTo({top:0})},50)};
 $('#t-hist').onclick=()=>go('history');
 $('#t-rec').onclick=()=>go('records');
 $('#t-qf').onclick=()=>go('qf');
