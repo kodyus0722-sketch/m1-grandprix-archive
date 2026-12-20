@@ -111,6 +111,18 @@ section.view[hidden]{display:none}
 .chip.f{border-color:var(--gold);color:var(--gold2)}
 .chip em{font-style:normal;font-size:12px;color:var(--dim)}
 .judges{color:var(--dim);font-size:15px;margin-top:8px}
+.mxw{overflow-x:auto;margin-top:12px;border:1px solid var(--line);border-radius:12px;-webkit-overflow-scrolling:touch}
+.mx{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:100%}
+.mx th,.mx td{padding:8px 6px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+.mx thead th{font-size:12px;color:var(--dim);font-weight:700;background:var(--bg2)}
+.mx th.n,.mx td.n{position:sticky;left:0;text-align:left;background:var(--card);z-index:1;max-width:9.5em;overflow:hidden;text-overflow:ellipsis;font-weight:700}
+.mx thead th.n{background:var(--bg2)}
+.mx td.t{font-weight:800;color:var(--gold2)}
+.mx td.hi{color:#1a0b0c;background:var(--gold);font-weight:800}
+.mx td.lo{color:#9ec5ff;font-weight:700}
+.mx tr:last-child td{border-bottom:0}
+.vote .who{grid-column:2/-1;font-size:13px;color:var(--dim);margin-top:-2px}
+
 .note{color:var(--dim);font-size:13px;margin-top:8px}
 </style>
 <main class="wrap">
@@ -180,6 +192,7 @@ section.view[hidden]{display:none}
   <div class="blk" id="finalblk"><h2>最終決戦 <small id="fnote"></small></h2><div id="final"></div></div>
   <div class="blk"><h2>決勝ファーストラウンド <small>点数順・タップでコンビの戦績</small></h2><div class="fr" id="fr"></div></div>
   <div class="blk"><h2>準決勝進出者 <small id="scount"></small></h2><div class="semis" id="semis"></div></div>
+  <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="mxw"><table class="mx" id="mx"></table></div><p class="note" id="mxsrc"></p></div>
   <div class="blk"><h2>決勝審査員</h2><div class="judges" id="judges"></div></div>
 </section>
 
@@ -476,8 +489,22 @@ function renderYear(){
   const fs=fin.filter(f=>f.votes!=null).sort((a,b)=>a.rank-b.rank);
   $('#finalblk').hidden=!fs.length;
   const tot=fs.reduce((s,f)=>s+f.votes,0)||1;
-  $('#fnote').textContent=fs.length?`審査員${tot}人の投票`:'';
-  $('#final').innerHTML=fs.map(f=>`<div class="vote${f.rank===1?' w':''}"><div class="nm">${cl(f.name)}</div><div class="bar"><i style="width:${Math.max(f.votes/tot*100,1.5)}%"></i></div><div class="v">${f.votes}票</div></div>`).join('');
+  const K=y.k,KV=K&&Object.keys(K.v).length?K.v:null,sh=j=>K.a[K.j.indexOf(j)]||j;
+  $('#fnote').textContent=fs.length?`審査員${tot}人の投票${fs.length&&!KV?'（審査員ごとの投票先は未収録）':''}`:'';
+  $('#final').innerHTML=fs.map(f=>{const vs=KV?K.j.filter(j=>KV[j]===f.name).map(sh):[];
+    return `<div class="vote${f.rank===1?' w':''}"><div class="nm">${cl(f.name)}</div><div class="bar"><i style="width:${Math.max(f.votes/tot*100,1.5)}%"></i></div><div class="v">${f.votes}票</div>${vs.length?`<div class="who">${esc(vs.join('・'))}</div>`:''}</div>`}).join('');
+  // judge score matrix
+  $('#mxblk').hidden=!K;
+  if(K){
+    const rowsF=[...fin].filter(f=>K.s[f.name]).sort((a,b)=>(a.order&&b.order)?a.order-b.order:b.score-a.score||a.rank-b.rank);
+    const cols=K.j.map((_,i)=>rowsF.map(f=>K.s[f.name][i]));
+    const hi=cols.map(c=>Math.max(...c)),lo=cols.map(c=>Math.min(...c));
+    const byOrder=rowsF.every(f=>f.order);
+    $('#mxnote').textContent=(byOrder?'出番順':'点数順')+'・各審査員の最高点を金、最低点を青';
+    $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${esc(a)}</th>`).join('')}<th>計</th></tr></thead><tbody>`+
+      rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td></tr>`).join('')+'</tbody>';
+    $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+'出典：お笑いナタリー、Wikipedia。';
+  }
   // first round
   const sc=fin.filter(f=>f.score!=null).map(f=>f.score),mx=Math.max(...sc),mn=Math.min(...sc);
   const list=done?[...fin].sort((a,b)=>b.score-a.score||a.rank-b.rank):fin;
