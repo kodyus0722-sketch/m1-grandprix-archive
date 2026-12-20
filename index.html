@@ -363,7 +363,7 @@ section.view[hidden]{display:none}
   <div class="rec" id="r-entry"><h2>エントリー数の推移</h2><p class="lead">記録がある大会のみ。</p><div id="entry"></div></div>
   <div class="rec" id="r-tips"><h2>M-1 Tips</h2><ul class="tips" id="tips"></ul></div>
 </section>
-<p class="src">出典：M-1グランプリ公式サイトのアーカイブ、各大会のWikipedia記事、報道（準々決勝の出場者はお笑いナタリー、オリコンなどの発表）。2001〜2010年の出番・所属・結成年は未収録。2026年は決勝（12月20日）前のデータ。点数は審査員の人数が年によって違うため、年をまたいだ比較には注意。</p>
+<p class="src">出典：M-1グランプリ公式サイトのアーカイブ、各大会のWikipedia記事、報道（準々決勝の出場者はお笑いナタリー、オリコンなどの発表）。2001〜2010年の出番・所属・結成年は未収録。2026年の決勝は放送当日の報道（QJWeb、お笑いナタリー、オリコンなど）による。点数は審査員の人数が年によって違うため、年をまたいだ比較には注意。</p>
 </main>
 
 <style>
@@ -510,7 +510,7 @@ function renderYear(){
     $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${esc(a)}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
       rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td>${pj?`<td>${(f.score/K.j.length).toFixed(1)}</td>`:''}</tr>`).join('')+
       `<tr class="av"><td class="n">平均</td>${cols.map(c=>`<td>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1)}</td>`).join('')}<td class="t">${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length).toFixed(1)}</td>${pj?`<td>${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length/K.j.length).toFixed(2)}</td>`:''}</tr></tbody>`;
-    $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+'出典：お笑いナタリー、Wikipedia。';
+    $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+(y.y===2026?'出典：QJWeb「採点＆結果まとめ」。':'出典：お笑いナタリー、Wikipedia。');
   }
   // first round
   const sc=fin.filter(f=>f.score!=null).map(f=>f.score),mx=Math.max(...sc),mn=Math.min(...sc);
