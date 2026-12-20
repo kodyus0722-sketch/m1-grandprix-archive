@@ -175,7 +175,7 @@ section.view[hidden]{display:none}
     <div class="champ lvhero" id="lvhero"></div>
     <div class="stats" id="lvstats"></div>
   </div>
-  <div class="blk" id="lvnow" hidden><h2>決勝 途中経過 <small id="lvnowsub"></small></h2><div class="fr" id="lvfr"></div><div class="chips" id="lvrest" style="margin-top:12px"></div><p class="note" id="lvnown"></p></div>
+  <div class="blk" id="lvnow" hidden><h2><span id="lvnowt">決勝 途中経過</span> <small id="lvnowsub"></small></h2><div class="fr" id="lvfr"></div><div class="chips" id="lvrest" style="margin-top:12px"></div><p class="note" id="lvnown"></p></div>
   <div class="blk"><h2>決勝進出9組 <small id="lvfnote"></small></h2><div class="fcs" id="lvfin"></div></div>
   <div class="blk"><h2>敗者復活戦 <small id="lvrsub"></small></h2><ol class="rules" id="lvrrules"></ol><div id="lvrres"></div><div class="blocks" id="lvblocks"></div>
     <h3 style="font-family:'Noto Sans JP',sans-serif;font-weight:700;font-size:15px;color:var(--dim);margin-top:18px">芸人審査員（最終審査）</h3><div class="jl" id="lvrj"></div><p class="note" id="lvrjn"></p></div>
@@ -575,10 +575,11 @@ function renderLive(){
   $('#lvnow').hidden=!started;
   if(started){
     const sc=y.fin.filter(f=>f.score!=null).sort((a,b)=>a.order-b.order),mx=Math.max(...sc.map(f=>f.score)),mn=Math.min(...sc.map(f=>f.score));
-    $('#lvnowsub').textContent=L.live?L.live.as_of+'時点':'';
+    $('#lvnowt').textContent=champ?'決勝 ファーストラウンドの結果':'決勝 途中経過';
+    $('#lvnowsub').textContent=champ?`優勝：${champ.name}`:L.live?L.live.as_of+'時点':'';
     $('#lvfr').innerHTML=sc.map(f=>{const pct=mx===mn?100:20+80*(f.score-mn)/(mx-mn);
-      return `<div class="row p${f.fr<=3?f.fr:''}"><div class="rk">${f.order}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} <span class="tag">暫定${f.fr}位</span></div><div class="sb"><i style="width:${pct}%"></i></div></div><div class="sc">${f.score}<small style="display:block;font-size:12px;color:var(--dim);font-family:'Noto Sans JP',sans-serif">平均${(f.score/9).toFixed(2)}</small></div></div>`}).join('')
-      +`<p class="note">ここまで${sc.length}組の平均：合計${(sc.reduce((a,f)=>a+f.score,0)/sc.length).toFixed(1)}点（1人あたり${(sc.reduce((a,f)=>a+f.score,0)/sc.length/9).toFixed(2)}点）</p>`;
+      return `<div class="row p${f.fr<=3?f.fr:''}"><div class="rk">${f.order}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} <span class="tag">${champ?'':'暫定'}${f.fr}位</span>${f.rank===1?'<span class="tag g">優勝</span>':f.votes!=null?`<span class="tag">最終決戦${f.votes}票</span>`:''}</div><div class="sb"><i style="width:${pct}%"></i></div></div><div class="sc">${f.score}<small style="display:block;font-size:12px;color:var(--dim);font-family:'Noto Sans JP',sans-serif">平均${(f.score/9).toFixed(2)}</small></div></div>`}).join('')
+      +`<p class="note">${champ?'全':'ここまで'}${sc.length}組の平均：合計${(sc.reduce((a,f)=>a+f.score,0)/sc.length).toFixed(1)}点（1人あたり${(sc.reduce((a,f)=>a+f.score,0)/sc.length/9).toFixed(2)}点）</p>`;
     const rest=y.fin.filter(f=>f.score==null);
     $('#lvrest').innerHTML=rest.length?`<h3 style="width:100%;font-size:15px;color:var(--dim);margin:0">まだ出番が来ていない${rest.length}組</h3>`+rest.map(f=>`<button class="chip" data-c="${esc(f.name)}">${esc(f.name)}${f.rev?'<em>敗者復活</em>':''}</button>`).join(''):'';
     $('#lvnown').textContent=(L.live?L.live.status+'。'+L.live.note+'。':'')+'左の数字は出番。審査員別の点は「大会別」の2026年に掲載。';

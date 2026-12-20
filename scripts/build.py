@@ -103,15 +103,19 @@ for i,(y,(d,e,j,rows,votes,rev)) in enumerate(sorted(new.items())):
     for f in rest: f["rank"]=4+sum(1 for g in rest if g["score"]>f["score"])
     Y[y]["finalists"]=fs
 yr(2026,22,"2026-12-20",12663,"海原ともこ, 柴田英嗣, 哲夫, 博多大吉, 塙宣之, 山内健司, 礼二, 後藤輝基, 駒場孝")  # 審査員は12/11発表（お笑いナタリー）
-# 2026年12月20日の生放送中の途中経過（ファーストラウンドの出番順と得点。QJWebの採点速報、スポニチなど）
-FR2026={"空前メテオ":(1,833),"しんみ":(2,813),"真空ジェシカ":(3,862),"アインシュタイン":(4,849),"ジョックロック":(5,822),"ミキ":(6,840),"豪快キャプテン":(7,858)}
+# 2026年12月20日の決勝結果（QJWeb「採点＆結果まとめ」、モデルプレス、クランクイン！）
+FR2026={"空前メテオ":(1,833),"しんみ":(2,813),"真空ジェシカ":(3,862),"アインシュタイン":(4,849),"ジョックロック":(5,822),
+         "ミキ":(6,840),"豪快キャプテン":(7,858),"ダンビラムーチョ":(8,827),"ヤーレンズ":(9,841),"ちゃんぴおんず":(10,867)}
+FV2026={"豪快キャプテン":6,"真空ジェシカ":3,"ちゃんぴおんず":0}
 REV2026="ちゃんぴおんず"  # 敗者復活戦の勝者（芸人審査員5人中4票。お笑いナタリー、オリコン）
 for n in ["ジョックロック","ヤーレンズ","豪快キャプテン","空前メテオ","しんみ","ダンビラムーチョ","ミキ","アインシュタイン","真空ジェシカ",REV2026]:
-    o,sc=FR2026.get(n,(None,None))
-    Y[2026]["finalists"].append(dict(order=o,name=n,office="",formed=None,score=sc,fr_rank=None,final_votes=None,rank=None,revival=(n==REV2026)))
-for f in Y[2026]["finalists"]:
-    if f["score"] is not None: f["fr_rank"]=1+sum(1 for g in Y[2026]["finalists"] if (g["score"] or 0)>f["score"])
-Y[2026]["note"]="放送中の途中経過（12月20日 20時40分ごろ、ファーストラウンド7組目まで）。敗者復活はちゃんぴおんず。順位と最終決戦はまだ決まっていない"
+    o,sc=FR2026[n]
+    Y[2026]["finalists"].append(dict(order=o,name=n,office="",formed=None,score=sc,fr_rank=None,final_votes=FV2026.get(n),rank=None,revival=(n==REV2026)))
+F26=Y[2026]["finalists"]
+for f in F26: f["fr_rank"]=1+sum(1 for g in F26 if g["score"]>f["score"])
+for f in F26:
+    f["rank"]=(1+sum(1 for g in F26 if g["final_votes"] is not None and g["final_votes"]>f["final_votes"])) if f["final_votes"] is not None else f["fr_rank"]
+Y[2026]["note"]="豪快キャプテンが第22代王者。最終決戦は豪快キャプテン、真空ジェシカ、ちゃんぴおんずの順に披露"
 # ---- semifinalists
 S={
 2001:"飛石連休 カリカ おぎやはぎ アップダウン イザベルとベネ アンタッチャブル ダイノジ DonDokoDon COWCOW 号泣 タカアンドトシ ペナルティ 2丁拳銃 中川家 ニブンノゴ! レギュラー フットボールアワー りあるキッズ 麒麟 石田・花子 青空 華丸マル・大吉 チュートリアル ロザン ランディーズ キングコング サバンナ $10 ますだおかだ ビッキーズ シャンプーハット アメリカザリガニ ブラックマヨネーズ ハリガネロック ルート33",
