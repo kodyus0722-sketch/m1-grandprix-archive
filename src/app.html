@@ -119,7 +119,9 @@ section.view[hidden]{display:none}
 .mx thead th.n{background:var(--bg2)}
 .mx td.t{font-weight:800;color:var(--gold2)}
 .mx th button{all:unset;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
-.cmph{font-size:17px;margin-top:22px}
+.cmph{font-size:17px;margin-top:22px;scroll-margin-top:16px}
+#ynav{margin:14px 0 0}
+.blk,#cmpw,#yjw{scroll-margin-top:16px}
 .cmpsel{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
 .cmpsel select{min-height:40px;max-width:44%;flex:1;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:4px 8px;font:inherit;font-size:15px}
 .cmpg{display:grid;grid-template-columns:3.6em 2.6em minmax(0,1fr) 2.6em;gap:6px 8px;align-items:center;margin-top:12px;font-variant-numeric:tabular-nums;font-size:14.5px}
@@ -137,7 +139,8 @@ section.view[hidden]{display:none}
 .chip[aria-pressed=true] em{color:#1a0b0c}
 .jy{margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card)}
 .jy h3{font-size:16px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
-.jy h3 small{font-size:12.5px;color:var(--dim);font-weight:400}
+.jy h3>span,.jy h3>button{flex:none}
+.jy h3 small{text-align:right;font-size:12.5px;color:var(--dim);font-weight:400}
 .jr{display:grid;grid-template-columns:minmax(0,1fr) 3em 3.4em;gap:8px;align-items:center;margin-top:6px;font-variant-numeric:tabular-nums;font-size:14.5px}
 .jr .s{text-align:right;font-weight:700}.jr .d{text-align:right;font-size:12.5px;color:var(--dim)}
 .jr .d.p{color:var(--gold2)}.jr .d.m{color:#9ec5ff}
@@ -217,15 +220,16 @@ section.view[hidden]{display:none}
     <div class="champ" id="champ"></div>
     <div class="stats" id="stats"></div>
   </div>
+  <nav class="jump" id="ynav" aria-label="この大会の項目"></nav>
   <div class="blk" id="finalblk"><h2>最終決戦 <small id="fnote"></small></h2><div id="final"></div></div>
-  <div class="blk"><h2>決勝ファーストラウンド <small>点数順・タップでコンビの戦績</small></h2><div class="fr" id="fr"></div></div>
-  <div class="blk"><h2>準決勝進出者 <small id="scount"></small></h2><div class="semis" id="semis"></div></div>
+  <div class="blk" id="frblk"><h2>決勝ファーストラウンド <small>点数順・タップでコンビの戦績</small></h2><div class="fr" id="fr"></div></div>
   <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="mxw"><table class="mx" id="mx"></table></div><p class="note" id="mxsrc"></p>
     <div id="cmpw"><h3 class="cmph">2組を比べる</h3>
       <div class="cmpsel"><select id="cmpa" aria-label="比べるコンビ1"></select><span>と</span><select id="cmpb" aria-label="比べるコンビ2"></select></div>
       <div id="cmp"></div></div>
     <div id="yjw"><h3 class="cmph">審査員ごとの採点</h3><p class="note" style="margin-top:4px">審査員を選ぶと、その人がこの大会で各組に付けた点が高い順に出ます。「差」は審査員全員の平均との差。</p>
       <div class="chips" id="yjl" style="margin-top:8px"></div><div id="yjp"></div></div></div>
+  <div class="blk" id="semiblk"><h2>準決勝進出者 <small id="scount"></small></h2><div class="semis" id="semis"></div></div>
   <div class="blk"><h2>決勝審査員</h2><div class="judges" id="judges"></div></div>
 </section>
 
@@ -584,6 +588,7 @@ function renderYear(){
     drawCmp(y,rowsF);drawYJ(y);
     $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+(y.y===2026?'出典：QJWeb「採点＆結果まとめ」。':'出典：お笑いナタリー、Wikipedia。');
   }
+  $('#ynav').innerHTML=[['finalblk','最終決戦',!$('#finalblk').hidden],['frblk','ファーストラウンド',true],['mxblk','審査員別の得点',!!K],['cmpw','2組を比べる',!!K],['yjw','審査員ごとの採点',!!K],['semiblk','準決勝',true]].filter(x=>x[2]).map(([id,l])=>`<a href="#" data-j="${id}">${l}</a>`).join('');
   // first round
   const sc=fin.filter(f=>f.score!=null).map(f=>f.score),mx=Math.max(...sc),mn=Math.min(...sc);
   const list=started?[...fin].sort((a,b)=>(b.score??-1)-(a.score??-1)||(a.rank??99)-(b.rank??99)):fin;
