@@ -128,7 +128,11 @@ section.view[hidden]{display:none}
 .mxc .g small{display:block;font-size:11.5px;color:var(--dim);white-space:nowrap;overflow:hidden;letter-spacing:-.04em;margin-top:2px}
 .mxc .g .hi{background:var(--gold)}.mxc .g .hi b,.mxc .g .hi small{color:#1a0b0c}
 .mxc .g .lo b{color:#cfd3da}
-.mxc .sub{font-size:12.5px;color:var(--dim);padding:0 10px 7px;text-align:right}
+.mxc .sub{font-size:13px;color:var(--dim);padding:0 10px 8px;line-height:1.5}
+.mxc .g .jlk{cursor:pointer;outline:1px solid var(--line)}.mxc .g .jlk small{text-decoration:underline dotted}
+.mxc .ct{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;padding:6px 10px 0}
+.mxc .ct .cc{font-size:13.5px;color:var(--ink);margin:0}
+.mxc .hd .nm .tag{display:none}
 .mxw{overflow-x:auto;margin-top:12px;border:1px solid var(--line);border-radius:12px;-webkit-overflow-scrolling:touch}
 .mx{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:100%}
 .mx th,.mx td{padding:8px 6px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
@@ -240,9 +244,9 @@ section.view[hidden]{display:none}
   </div>
   <nav class="jump" id="ynav" aria-label="この大会の項目"></nav>
   <div class="blk" id="finalblk"><h2>最終決戦 <small id="fnote"></small></h2><div id="final"></div></div>
-  <div class="blk" id="frblk"><h2>決勝ファーストラウンド <small>タップでコンビの戦績</small></h2><div class="sortbar" id="sb-fr"></div><div class="fr" id="fr"></div></div>
-  <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="sortbar" id="sb-mx"></div><div class="mxw"><table class="mx" id="mx"></table></div><div class="mxc" id="mxc"></div><p class="note" id="mxsrc"></p>
-    <div id="cmpw"><h3 class="cmph">2組を比べる</h3>
+  <div class="blk" id="frblk"><h2>決勝ファーストラウンド <small id="frnote">タップでコンビの戦績</small></h2><div class="sortbar" id="sb-fr"></div><div class="fr" id="fr"></div><p class="note" id="mxsrc"></p></div>
+  <div class="blk" id="mxblk"><h2>審査員の採点を比べる</h2><div class="mxw"><table class="mx" id="mx"></table></div>
+    <div id="cmpw"><h3 class="cmph" style="margin-top:12px">2組を比べる</h3>
       <div class="cmpsel"><select id="cmpa" aria-label="比べるコンビ1"></select><span>と</span><select id="cmpb" aria-label="比べるコンビ2"></select></div>
       <div id="cmp"></div></div>
     <div id="yjw"><h3 class="cmph">審査員ごとの採点</h3><p class="note" style="margin-top:4px">審査員を選ぶと、その人がこの大会で各組に付けた点が高い順に出ます。「差」は審査員全員の平均との差。</p>
@@ -616,38 +620,45 @@ function renderYear(){
   // judge score matrix
   $('#mxblk').hidden=!K;
   if(K){
-    const mk=['order','score','rank','no','name'].filter(k=>k==='order'?fin.some(f=>f.order):k==='no'?fin.some(f=>f.no):true);
-    sortBar('sb-mx','mx',mk);
-    const rowsF=sortFin(fin.filter(f=>K.s[f.name]),SORT.mx);
+    const rowsF=sortFin(fin.filter(f=>K.s[f.name]),SORT.fr);
     const cols=K.j.map((_,i)=>rowsF.map(f=>K.s[f.name][i]));
     const hi=cols.map(c=>Math.max(...c)),lo=cols.map(c=>Math.min(...c));
     const byOrder=rowsF.every(f=>f.order),pj=y.y!==2001;
-    $('#mxnote').textContent={score:'左はファーストラウンドの順位',rank:'左は最終順位',order:'左は出番',no:'左はエントリーNo.',name:''}[SORT.mx]+(SORT.mx==='name'?'':'・')+'各審査員の最高点を金';
-    $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${K.j[i].startsWith('一般')?esc(a):`<button data-jd="${esc(K.j[i])}" aria-label="${esc(K.j[i])}の全採点">${esc(a)}</button>`}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
+        $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${K.j[i].startsWith('一般')?esc(a):`<button data-jd="${esc(K.j[i])}" aria-label="${esc(K.j[i])}の全採点">${esc(a)}</button>`}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
       rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td>${pj?`<td>${(f.score/K.j.length).toFixed(1)}</td>`:''}</tr>`).join('')+
       `<tr class="av"><td class="n">平均</td>${cols.map(c=>`<td>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1)}</td>`).join('')}<td class="t">${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length).toFixed(1)}</td>${pj?`<td>${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length/K.j.length).toFixed(2)}</td>`:''}</tr></tbody>`;
-    const tot=rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length,gc=`grid-template-columns:repeat(${Math.max(4,Math.ceil(K.j.length/2))},minmax(0,1fr))`;
-    // 出番の時点での暫定順位（その組が終わった直後の順位）
-    const prov={};if(fin.every(f=>f.order&&f.score!=null))for(const f of fin){const done=fin.filter(g=>g.order<=f.order);prov[f.name]=1+done.filter(g=>g.score>f.score).length}
-    // 左の表示は並べ替えの基準に合わせる
-    const lab=f=>({score:`${f.fr}<small>位</small>`,rank:f.rank?`${f.rank}<small>位</small>`:'',order:f.order?`${f.order}<small>番</small>`:'',no:f.no!=null?`<small>No.</small>${f.no}`:''})[SORT.mx]||'';
-    const gc2=`grid-template-columns:repeat(${K.j.length},minmax(0,1fr))`;
-    $('#mxc').innerHTML=rowsF.map(f=>`<div class="cd"><div class="hd"><div class="pr">${lab(f)}</div><div class="nm">${cl(f.name)}</div><div class="t">${f.score}<small>点</small></div></div><div class="g" style="${gc2}">${K.s[f.name].map((v,i)=>`<div class="${v===hi[i]?'hi':v===lo[i]?'lo':''}"><b>${v}</b><small>${esc(K.a[i])}</small></div>`).join('')}</div><div class="sub">${[f.order?`出番${f.order}`:'',prov[f.name]?`出番直後の暫定${prov[f.name]}位`:'',`1st ${f.fr}位`,f.rank===1?'優勝':f.votes!=null?`最終決戦${f.votes}票`:'',pj?`平均${(f.score/K.j.length).toFixed(1)}`:''].filter(Boolean).join('・')}</div></div>`).join('')+
-      `<div class="cd av"><div class="hd"><div class="pr"></div><div class="nm">平均</div><div class="t">${tot.toFixed(1)}<small>点</small></div></div><div class="g" style="${gc2}">${cols.map((c,i)=>`<div><b>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1).replace(/\.0$/,'')}</b><small>${esc(K.a[i])}</small></div>`).join('')}</div></div>`;
     drawCmp(y,rowsF);drawYJ(y);
-    $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+(y.y===2026?'出典：QJWeb「採点＆結果まとめ」。':'出典：お笑いナタリー、Wikipedia。');
+    $('#mxsrc').textContent='各審査員の最高点を金色で表示。'+(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+(y.y===2026?'出典：QJWeb「採点＆結果まとめ」。':'出典：お笑いナタリー、Wikipedia。');
   }
-  $('#ynav').innerHTML=[['finalblk','最終決戦',!$('#finalblk').hidden],['frblk','ファーストラウンド',true],['mxblk','審査員別の得点',!!K],['cmpw','2組を比べる',!!K],['yjw','審査員ごとの採点',!!K],['semiblk','準決勝',true]].filter(x=>x[2]).map(([id,l])=>`<a href="#" data-j="${id}">${l}</a>`).join('');
+  $('#ynav').innerHTML=[['finalblk','最終決戦',!$('#finalblk').hidden],['frblk','ファーストラウンド',true],['cmpw','2組を比べる',!!K],['yjw','審査員ごとの採点',!!K],['semiblk','準決勝',true]].filter(x=>x[2]).map(([id,l])=>`<a href="#" data-j="${id}">${l}</a>`).join('');
   // first round
   const sc=fin.filter(f=>f.score!=null).map(f=>f.score),mx=Math.max(...sc),mn=Math.min(...sc);
   const fk=['score','rank','order','no','name'].filter(k=>k==='order'?fin.some(f=>f.order):k==='no'?fin.some(f=>f.no):(k==='score'||k==='rank')?started:true);
   sortBar('sb-fr','fr',fk);
   const list=sortFin(fin,SORT.fr);
+  const Kf=y.k&&started?y.k:null;
+  $('#fr').className=Kf?'mxc':'fr';
+  if(Kf){
+    // 審査員別の点数を合わせた番組風のカード（横スクロールなし・左の表示は並べ替えの基準に合わせる）
+    const rows=list.filter(f=>Kf.s[f.name]),pj=y.y!==2001;
+    const cols=Kf.j.map((_,i)=>rows.map(f=>Kf.s[f.name][i])),hi=cols.map(c=>Math.max(...c));
+    const prov={};if(fin.every(f=>f.order&&f.score!=null))for(const f of fin){const done=fin.filter(g=>g.order<=f.order);prov[f.name]=1+done.filter(g=>g.score>f.score).length}
+    const lab=f=>({score:`${f.fr}<small>位</small>`,rank:f.rank?`${f.rank}<small>位</small>`:'',order:f.order?`${f.order}<small>番</small>`:'',no:f.no!=null?`<small>No.</small>${f.no}`:''})[SORT.fr]||'';
+    $('#frnote').textContent={score:'左は順位（点数順）',rank:'左は最終順位',order:'左は出番',no:'左はエントリーNo.',name:'名前順'}[SORT.fr]+'・タップで戦績';
+    const gc=`grid-template-columns:repeat(${Kf.j.length},minmax(0,1fr))`,tot=rows.reduce((a,f)=>a+f.score,0)/rows.length;
+    $('#fr').innerHTML=rows.map(f=>{
+      const meta=[f.order?`出番${f.order}`:'',prov[f.name]?`出番直後の暫定${prov[f.name]}位`:'',`1st ${f.fr}位`,f.rank===1?'優勝':f.votes!=null?`最終決戦${f.votes}票`:'',f.rank&&f.rank!==1?`最終${f.rank}位`:'',f.no!=null?`No.${f.no}`:'',f.office||'',f.formed?`${f.formed}年結成`:'',pj?`平均${(f.score/Kf.j.length).toFixed(1)}`:''].filter(Boolean).map(esc).join('・');
+      const nt=netaTxt(f);
+      return `<div class="cd"><div class="hd"><div class="pr">${lab(f)}</div><div class="nm">${cl(f.name)}</div><div class="t">${f.score}<small>点</small></div></div>${f.rev||f.rank===1||f.catch?`<div class="ct">${f.rank===1?'<span class="tag g">優勝</span>':''}${f.rev?'<span class="tag rv">敗者復活</span>':''}${f.catch?`<span class="cc">${esc(f.catch)}</span>`:''}</div>`:''}<div class="g" style="${gc}">${Kf.s[f.name].map((v,i)=>`<div class="${v===hi[i]?'hi':''}"><b>${v}</b><small>${esc(Kf.a[i])}</small></div>`).join('')}</div><div class="sub">${meta}${nt?`<br>ネタ：${esc(nt)}`:''}</div></div>`}).join('')+
+      `<div class="cd av"><div class="hd"><div class="pr"></div><div class="nm">平均</div><div class="t">${tot.toFixed(1)}<small>点</small></div></div><div class="g" style="${gc}">${cols.map((c,i)=>Kf.j[i].startsWith('一般')?`<div><b>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1).replace(/\.0$/,'')}</b><small>${esc(Kf.a[i])}</small></div>`:`<div class="jlk" role="button" tabindex="0" data-jd="${esc(Kf.j[i])}" aria-label="${esc(Kf.j[i])}の全大会の採点"><b>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1).replace(/\.0$/,'')}</b><small>${esc(Kf.a[i])}</small></div>`).join('')}</div><div class="sub">審査員の平均点。名前を押すとその人の全大会の採点へ</div></div>`;
+  }else{
+  $('#frnote').textContent='タップでコンビの戦績';
   $('#fr').innerHTML=list.map(f=>{
     const pct=f.score!=null?(mx===mn?100:20+80*(f.score-mn)/(mx-mn)):0;
     const meta=[f.order?`出番${f.order}`:'',f.rank?`最終${f.rank}位`:'',f.no!=null?`No.${f.no}`:'',f.office||'',f.formed?`${f.formed}年結成`:''].filter(Boolean).map(esc).join('<span>·</span>');
     const nt=netaTxt(f);
     return `<div class="row p${f.fr||''}"><div class="rk">${f.fr??'—'}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} ${f.rank===1?'<span class="tag g">優勝</span>':''}</div>${f.catch?`<div class="cc">${esc(f.catch)}</div>`:''}${meta?`<div class="meta">${meta}</div>`:''}${nt?`<div class="nt">ネタ：${esc(nt)}</div>`:''}${f.score!=null?`<div class="sb"><i style="width:${pct}%"></i></div>`:''}</div><div class="sc">${f.score??''}</div></div>`}).join('');
+  }
   // semis
   const g={f:[],r:[],o:[]};
   for(const [n,res,wc] of y.s){
