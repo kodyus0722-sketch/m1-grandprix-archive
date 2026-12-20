@@ -151,6 +151,7 @@ section.view[hidden]{display:none}
 .br .ord{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:6px;background:var(--bg2);border:1px solid var(--line);color:var(--gold2);font-size:13px;font-family:"Dela Gothic One",sans-serif}
 .br .m{font-size:12.5px;color:var(--dim)}
 .br .p{font-size:12.5px;color:var(--gold2)}
+.br.win{border-color:var(--gold)}
 .rules{margin:10px 0 0;padding-left:1.3em;display:grid;gap:6px;font-size:15px}
 .rules li::marker{color:var(--gold);font-weight:700}
 .jl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px;margin-top:12px}
@@ -173,8 +174,9 @@ section.view[hidden]{display:none}
     <div class="champ lvhero" id="lvhero"></div>
     <div class="stats" id="lvstats"></div>
   </div>
+  <div class="blk" id="lvnow" hidden><h2>決勝 途中経過 <small id="lvnowsub"></small></h2><div class="fr" id="lvfr"></div><div class="chips" id="lvrest" style="margin-top:12px"></div><p class="note" id="lvnown"></p></div>
   <div class="blk"><h2>決勝進出9組 <small id="lvfnote"></small></h2><div class="fcs" id="lvfin"></div></div>
-  <div class="blk"><h2>敗者復活戦 <small id="lvrsub"></small></h2><ol class="rules" id="lvrrules"></ol><div class="blocks" id="lvblocks"></div>
+  <div class="blk"><h2>敗者復活戦 <small id="lvrsub"></small></h2><ol class="rules" id="lvrrules"></ol><div id="lvrres"></div><div class="blocks" id="lvblocks"></div>
     <h3 style="font-family:'Noto Sans JP',sans-serif;font-weight:700;font-size:15px;color:var(--dim);margin-top:18px">芸人審査員（最終審査）</h3><div class="jl" id="lvrj"></div><p class="note" id="lvrjn"></p></div>
   <div class="blk"><h2>決勝審査員 <small id="lvjn"></small></h2><div class="jl" id="lvj"></div></div>
   <div class="blk"><h2>決勝のルール</h2><ol class="rules" id="lvrule"></ol></div>
@@ -473,11 +475,12 @@ function renderYear(){
   save();
   for(const b of document.querySelectorAll('#years button'))b.setAttribute('aria-pressed',+b.dataset.y===cur);
   const yb=$(`#years button[data-y="${cur}"]`);yb&&yb.scrollIntoView({block:'nearest',inline:'center'});
-  const y=byYear[cur],fin=y.fin,done=fin.some(f=>f.score!=null);
-  const w=fin.find(f=>f.rank===1);
+  const y=byYear[cur],fin=y.fin,started=fin.some(f=>f.score!=null);
+  const w=fin.find(f=>f.rank===1),done=started&&!!w;
   $('#champ').innerHTML=done?`<div class="ed">第${y.e}回 M-1グランプリ${y.y}</div><div class="lab">優勝</div><h2 class="name">${cl(w.name)}</h2><div class="sub">1st ${w.score}点（${w.fr}位）${w.votes!=null?` ・ 最終決戦 ${w.votes}票`:''}${w.rev?' ・ 敗者復活から':''}</div>${crown}`
+    :started?`<div class="ed">第${y.e}回 M-1グランプリ${y.y}</div><div class="lab">決勝・放送中</div><h2 class="name">途中経過</h2><div class="sub">${esc(y.note||'')}</div>${crown}`
     :`<div class="ed">第${y.e}回 M-1グランプリ${y.y}</div><div class="lab">決勝</div><h2 class="name">12月20日 放送</h2><div class="sub">決勝進出9組＋敗者復活1組で第22代王者を決める</div>`;
-  const top=done?fin.reduce((a,b)=>(b.score>a.score?b:a)):null;
+  const top=started?fin.filter(f=>f.score!=null).reduce((a,b)=>(b.score>a.score?b:a)):null;
   const rv=fin.find(f=>f.rev);
   $('#stats').innerHTML=[
     ['エントリー',y.n?y.n.toLocaleString()+'組':'—'],
@@ -507,12 +510,12 @@ function renderYear(){
   }
   // first round
   const sc=fin.filter(f=>f.score!=null).map(f=>f.score),mx=Math.max(...sc),mn=Math.min(...sc);
-  const list=done?[...fin].sort((a,b)=>b.score-a.score||a.rank-b.rank):fin;
+  const list=started?[...fin].sort((a,b)=>(b.score??-1)-(a.score??-1)||(a.rank??99)-(b.rank??99)):fin;
   $('#fr').innerHTML=list.map(f=>{
-    const pct=done?(mx===mn?100:20+80*(f.score-mn)/(mx-mn)):0;
+    const pct=f.score!=null?(mx===mn?100:20+80*(f.score-mn)/(mx-mn)):0;
     const meta=[f.order?`出番${f.order}`:'',f.rank?`最終${f.rank}位`:'',f.office||'',f.formed?`${f.formed}年結成`:''].filter(Boolean).map(esc).join('<span>·</span>');
     const nt=netaTxt(f);
-    return `<div class="row p${f.fr||''}"><div class="rk">${f.fr??'—'}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} ${f.rank===1?'<span class="tag g">優勝</span>':''}</div>${f.catch?`<div class="cc">${esc(f.catch)}</div>`:''}${meta?`<div class="meta">${meta}</div>`:''}${nt?`<div class="nt">ネタ：${esc(nt)}</div>`:''}${done?`<div class="sb"><i style="width:${pct}%"></i></div>`:''}</div><div class="sc">${f.score??''}</div></div>`}).join('');
+    return `<div class="row p${f.fr||''}"><div class="rk">${f.fr??'—'}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} ${f.rank===1?'<span class="tag g">優勝</span>':''}</div>${f.catch?`<div class="cc">${esc(f.catch)}</div>`:''}${meta?`<div class="meta">${meta}</div>`:''}${nt?`<div class="nt">ネタ：${esc(nt)}</div>`:''}${f.score!=null?`<div class="sb"><i style="width:${pct}%"></i></div>`:''}</div><div class="sc">${f.score??''}</div></div>`}).join('');
   // semis
   const g={f:[],r:[],o:[]};
   for(const [n,res,wc] of y.s){
@@ -536,9 +539,10 @@ function renderLive(){
   const today=`${jst.getFullYear()}-${String(jst.getMonth()+1).padStart(2,'0')}-${String(jst.getDate()).padStart(2,'0')}`;
   const tmin=jst.getHours()*60+jst.getMinutes();
   const days=Math.round((Date.UTC(2026,11,20)-Date.UTC(jst.getFullYear(),jst.getMonth(),jst.getDate()))/864e5);
-  const done=y.fin.some(f=>f.score!=null);
+  const started=y.fin.some(f=>f.score!=null),champ=y.fin.find(f=>f.rank===1);
   let cd;
-  if(done)cd='結果は「大会別」の2026年へ';
+  if(champ)cd='結果は「大会別」の2026年へ';
+  else if(started&&days<=0&&tmin>=1110&&tmin<1330)cd='決勝を放送中・'+(L.live?L.live.status.replace(/（.*$/,''):'');
   else if(days>1)cd=`決勝まであと${days}日`;
   else if(days===1)cd='決勝はあした';
   else if(days===0)cd=tmin<900?'きょう 15:00から敗者復活戦':tmin<1110?'敗者復活戦を放送中':tmin<1330?'決勝を放送中':'放送終了';
@@ -548,7 +552,7 @@ function renderLive(){
   $('#lvstats').innerHTML=[
     ['エントリー',L.entries.toLocaleString()+'組',prevE?`過去最多（前の最多は${prevE.y}年の${prevE.n.toLocaleString()}組）`:''],
     ['優勝賞金',L.prize,'第22代王者'],
-    ['決勝',`${y.fin.length}組＋1`,'敗者復活戦の勝者を加えた10組'],
+    ['決勝',`${L.finalists.length}組＋1`,L.revival.winner?`敗者復活は${L.revival.winner}（計10組）`:'敗者復活戦の勝者を加えた10組'],
     ['敗者復活戦','21組','3ブロック×7組→1組']
   ].map(([l,v,s])=>`<div class="stat"><small>${l}</small><b>${esc(v)}</b>${s?`<small>${esc(s)}</small>`:''}</div>`).join('');
   const past=n=>{const c=C[n];if(!c)return {f:[],s:0};
@@ -563,6 +567,17 @@ function renderLive(){
     const meta=[o||'',fm?(yrs?`${fm}年結成・結成${yrs}年`:`${fm}年結成`):'',x.entry_no?`エントリーNo.${x.entry_no}`:''].filter(Boolean).map(esc).join(' ・ ');
     const pt=p.f.length?`<div class="p"><b>過去の決勝</b> ${esc(p.f.map(v=>`${v.y}年 ${v.r?v.r+'位':''}${v.rev?'（敗者復活）':''}`).join('、'))}</div>`:`<div class="p"><b>準決勝</b> ${p.s?`過去${p.s}回進出（このデータの範囲）`:'今回が初めて（このデータの範囲）'}</div>`;
     return `<button class="fc" data-c="${esc(n)}"><span class="t"><span class="nm">${esc(n)}</span>${tags}</span><span class="m">${meta}</span>${pt}<span class="n">${esc(x.note||'')}</span></button>`}).join('');
+  // 決勝の途中経過
+  $('#lvnow').hidden=!started;
+  if(started){
+    const sc=y.fin.filter(f=>f.score!=null).sort((a,b)=>a.order-b.order),mx=Math.max(...sc.map(f=>f.score)),mn=Math.min(...sc.map(f=>f.score));
+    $('#lvnowsub').textContent=L.live?L.live.as_of+'時点':'';
+    $('#lvfr').innerHTML=sc.map(f=>{const pct=mx===mn?100:20+80*(f.score-mn)/(mx-mn);
+      return `<div class="row p${f.fr<=3?f.fr:''}"><div class="rk">${f.order}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} <span class="tag">暫定${f.fr}位</span></div><div class="sb"><i style="width:${pct}%"></i></div></div><div class="sc">${f.score}</div></div>`}).join('');
+    const rest=y.fin.filter(f=>f.score==null);
+    $('#lvrest').innerHTML=rest.length?`<h3 style="width:100%;font-size:15px;color:var(--dim);margin:0">まだ出番が来ていない${rest.length}組</h3>`+rest.map(f=>`<button class="chip" data-c="${esc(f.name)}">${esc(f.name)}${f.rev?'<em>敗者復活</em>':''}</button>`).join(''):'';
+    $('#lvnown').textContent=(L.live?L.live.status+'。'+L.live.note+'。':'')+'左の数字は出番。審査員別の点は「大会別」の2026年に掲載。';
+  }
   // revival
   const R=L.revival;
   $('#lvrsub').textContent=`12月20日（日）${L.broadcast.revival.replace(/^.*）/,'')}・${R.venue}`;
@@ -570,7 +585,14 @@ function renderLive(){
   $('#lvblocks').innerHTML=Object.entries(R.blocks).map(([b,a])=>`<div class="bk"><h3><span class="L">${b}</span>ブロック <small>${a.length}組${R.order_announced?'・ネタ順':''}</small></h3>${a.map((n,i)=>{const p=past(n),{o,fm,yrs}=ofm(n);
       const m=[o||'',fm?(yrs?`結成${yrs}年（${fm}年）`:`${fm}年結成`):''].filter(Boolean).map(esc).join('・');
       const pt=p.f.length?pastTxt(p):p.s?`準決勝${p.s+1}回目`:'初の準決勝';
-      return `<button class="br" data-c="${esc(n)}"><span class="t">${R.order_announced?`<span class="ord">${i+1}</span>`:''}${esc(n)}${yrs===15?'<span class="tag ly">ラストイヤー</span>':''}</span>${m?`<span class="m">${m}</span>`:''}<span class="p">${esc(pt)}</span></button>`}).join('')}</div>`).join('');
+      const RB=R.results&&R.results[b],win=RB&&RB.winner===n,mt=RB&&i>0?RB.matches[i-1]:null;
+      const res=mt?`<span class="m">${esc(mt[0])} ${mt[1]}% − ${mt[3]}% ${esc(mt[2])}</span>`:'';
+      return `<button class="br${win?' win':''}" data-c="${esc(n)}"><span class="t">${R.order_announced?`<span class="ord">${i+1}</span>`:''}${esc(n)}${yrs===15?'<span class="tag ly">ラストイヤー</span>':''}${win?`<span class="tag g">${b}ブロック勝者</span>`:''}${R.winner===n?'<span class="tag rv">決勝へ</span>':''}</span>${res}${m?`<span class="m">${m}</span>`:''}<span class="p">${esc(pt)}</span></button>`}).join('')}</div>`).join('');
+  if(R.results){
+    const tv=R.final_votes.reduce((a,[,v])=>a+v,0)||1;
+    $('#lvrres').innerHTML=`<h3 style="font-size:15px;color:var(--dim);margin-top:16px">最終審査（${esc(R.final_note||'')}）</h3>`+R.final_votes.map(([n,v])=>`<div class="vote${n===R.winner?' w':''}"><div class="nm">${cl(n)}</div><div class="bar"><i style="width:${Math.max(v/tv*100,1.5)}%"></i></div><div class="v">${v}票</div></div>`).join('')
+      +`<p class="note">敗者復活で決勝へ進んだのは<b>${esc(R.winner)}</b>。各ブロックの対戦結果（観客200人の投票の割合）は下の一覧に表示。</p>`;
+  }
   $('#lvrj').innerHTML=R.judges.map(j=>`<div class="jc"><b>${esc(j.name)}</b><small>${esc(j.group)}</small></div>`).join('')+`<div class="jc"><b>観客200人</b><small>各ブロックの審査（会場から無作為に選出）</small></div>`;
   $('#lvrjn').textContent=R.judges_note+'。MCは'+L.mc.revival.join('・')+'（'+L.mc.revival_note+'）。';
   // judges
@@ -585,7 +607,7 @@ function renderLive(){
   const oth=y.s.filter(s=>!fin[s[0]]&&!rv.has(s[0]));
   $('#lvother').innerHTML=oth.map(s=>`<button class="chip" data-c="${esc(s[0])}">${esc(s[0])}${s[2]?'<span class="tag wc">WC</span>':''}</button>`).join('');
   $('#lvon').textContent=oth.length?'ワイルドカード（WC）で準決勝に進んだ組は、準決勝で敗れても敗者復活戦には出られない。':'';
-  $('#lvup').textContent=`${L.updated.replace(/^(\d+)-0?(\d+)-0?(\d+)$/,'$1年$2月$3日')}時点`;
+  $('#lvup').textContent=`${L.updated.replace(/^(\d+)-0?(\d+)-0?(\d+)(?:T0?(\d+):(\d+))?$/,(m,a,b,c,h,mi)=>`${a}年${b}月${c}日${h?` ${h}時${mi}分`:''}`)}時点`;
   $('#lvsrc').innerHTML=L.sources.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join('')+'<li>所属・結成年はM-1公式サイトのコンビページなど。過去の決勝・準決勝の回数はこのアプリのデータによる（準決勝は2001〜2010年と2015年以降）</li>';
 }
 
