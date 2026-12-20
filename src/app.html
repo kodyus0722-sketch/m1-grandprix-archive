@@ -111,6 +111,19 @@ section.view[hidden]{display:none}
 .chip.f{border-color:var(--gold);color:var(--gold2)}
 .chip em{font-style:normal;font-size:12px;color:var(--dim)}
 .judges{color:var(--dim);font-size:15px;margin-top:8px}
+.mxc{display:none;margin-top:12px}
+.mxc .cd{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:10px 12px;margin-top:10px}
+.mxc .cd.av{background:var(--bg2)}
+.mxc .hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mxc .hd .t{font-weight:800;color:var(--gold2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.mxc .hd .t small{font-weight:400;color:var(--dim);font-size:12.5px;margin-left:6px}
+.mxc .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(4.6em,1fr));gap:6px;margin-top:8px}
+.mxc .g div{border-radius:8px;background:var(--bg2);padding:4px 2px;text-align:center;font-variant-numeric:tabular-nums}
+.mxc .g small{display:block;font-size:12px;color:var(--dim)}
+.mxc .g b{font-size:16px}
+.mxc .g .hi{background:var(--gold)}.mxc .g .hi b,.mxc .g .hi small{color:#1a0b0c}
+.mxc .g .lo b{color:#9ec5ff}
+@media (max-width:760px){.mxw{display:none}.mxc{display:block}}
 .mxw{overflow-x:auto;margin-top:12px;border:1px solid var(--line);border-radius:12px;-webkit-overflow-scrolling:touch}
 .mx{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;min-width:100%}
 .mx th,.mx td{padding:8px 6px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
@@ -223,7 +236,7 @@ section.view[hidden]{display:none}
   <nav class="jump" id="ynav" aria-label="この大会の項目"></nav>
   <div class="blk" id="finalblk"><h2>最終決戦 <small id="fnote"></small></h2><div id="final"></div></div>
   <div class="blk" id="frblk"><h2>決勝ファーストラウンド <small>タップでコンビの戦績</small></h2><div class="sortbar" id="sb-fr"></div><div class="fr" id="fr"></div></div>
-  <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="sortbar" id="sb-mx"></div><div class="mxw"><table class="mx" id="mx"></table></div><p class="note" id="mxsrc"></p>
+  <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="sortbar" id="sb-mx"></div><div class="mxw"><table class="mx" id="mx"></table></div><div class="mxc" id="mxc"></div><p class="note" id="mxsrc"></p>
     <div id="cmpw"><h3 class="cmph">2組を比べる</h3>
       <div class="cmpsel"><select id="cmpa" aria-label="比べるコンビ1"></select><span>と</span><select id="cmpb" aria-label="比べるコンビ2"></select></div>
       <div id="cmp"></div></div>
@@ -608,6 +621,9 @@ function renderYear(){
     $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${K.j[i].startsWith('一般')?esc(a):`<button data-jd="${esc(K.j[i])}" aria-label="${esc(K.j[i])}の全採点">${esc(a)}</button>`}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
       rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td>${pj?`<td>${(f.score/K.j.length).toFixed(1)}</td>`:''}</tr>`).join('')+
       `<tr class="av"><td class="n">平均</td>${cols.map(c=>`<td>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1)}</td>`).join('')}<td class="t">${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length).toFixed(1)}</td>${pj?`<td>${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length/K.j.length).toFixed(2)}</td>`:''}</tr></tbody>`;
+    const tot=rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length,gc=`grid-template-columns:repeat(${Math.max(4,Math.ceil(K.j.length/2))},minmax(0,1fr))`;
+    $('#mxc').innerHTML=rowsF.map(f=>`<div class="cd"><div class="hd"><div class="nm">${cl(f.name)}${f.rank===1?' <span class="tag g">優勝</span>':''}</div><div class="t">${f.score}点${pj?`<small>平均${(f.score/K.j.length).toFixed(1)}</small>`:''}</div></div><div class="g" style="${gc}">${K.s[f.name].map((v,i)=>`<div class="${v===hi[i]?'hi':v===lo[i]?'lo':''}"><small>${esc(K.a[i])}</small><b>${v}</b></div>`).join('')}</div></div>`).join('')+
+      `<div class="cd av"><div class="hd"><div><b>平均</b></div><div class="t">${tot.toFixed(1)}点${pj?`<small>平均${(tot/K.j.length).toFixed(2)}</small>`:''}</div></div><div class="g" style="${gc}">${cols.map((c,i)=>`<div><small>${esc(K.a[i])}</small><b>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1)}</b></div>`).join('')}</div></div>`;
     drawCmp(y,rowsF);drawYJ(y);
     $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+(y.y===2026?'出典：QJWeb「採点＆結果まとめ」。':'出典：お笑いナタリー、Wikipedia。');
   }
