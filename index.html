@@ -223,7 +223,9 @@ section.view[hidden]{display:none}
   <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="mxw"><table class="mx" id="mx"></table></div><p class="note" id="mxsrc"></p>
     <div id="cmpw"><h3 class="cmph">2組を比べる</h3>
       <div class="cmpsel"><select id="cmpa" aria-label="比べるコンビ1"></select><span>と</span><select id="cmpb" aria-label="比べるコンビ2"></select></div>
-      <div id="cmp"></div></div></div>
+      <div id="cmp"></div></div>
+    <div id="yjw"><h3 class="cmph">審査員ごとの採点</h3><p class="note" style="margin-top:4px">審査員を選ぶと、その人がこの大会で各組に付けた点が高い順に出ます。「差」は審査員全員の平均との差。</p>
+      <div class="chips" id="yjl" style="margin-top:8px"></div><div id="yjp"></div></div></div>
   <div class="blk"><h2>決勝審査員</h2><div class="judges" id="judges"></div></div>
 </section>
 
@@ -504,6 +506,23 @@ function route(){
 
 const crown=`<svg viewBox="0 0 100 80" aria-hidden="true"><path d="M8 66 L14 20 L34 44 L50 10 L66 44 L86 20 L92 66 Z" fill="#f5c400"/><path d="M50 10 L66 44 L86 20 L92 66 L50 66 Z" fill="#c99a00"/><rect x="8" y="64" width="84" height="12" rx="3" fill="#ffe680"/><circle cx="50" cy="10" r="6" fill="#ffe680"/><circle cx="14" cy="20" r="5" fill="#ffe680"/><circle cx="86" cy="20" r="5" fill="#ffe680"/></svg>`;
 
+// 大会別：1人の審査員の採点
+const yjSel={};
+function yjRows(y,jn){const k=y.k,i=k.j.indexOf(jn),pj=k.j.map((x,n)=>x.startsWith('一般')?-1:n).filter(n=>n>=0);
+  return Object.entries(k.s).map(([n,v])=>{const f=y.fin.find(f=>f.name===n);return {n,s:v[i],d:v[i]-pj.reduce((a,x)=>a+v[x],0)/pj.length,f}}).sort((a,b)=>b.s-a.s||a.f.fr-b.f.fr)}
+function yjHtml(y,jn){const rows=yjRows(y,jn),vt=y.k.v&&y.k.v[jn],ja=rows.reduce((s,r)=>s+r.s,0)/rows.length;
+  return {ja,vt,body:rows.map(r=>`<div class="jr"><div>${cl(r.n)}${r.f.rank===1?' <span class="tag g">優勝</span>':''}${vt===r.n?'<span class="vt">投票</span>':''}</div><div class="s">${r.s}</div><div class="d ${r.d>=0.5?'p':r.d<=-0.5?'m':''}">${jn.startsWith('一般')?'':(r.d>0?'+':'')+r.d.toFixed(1)}</div></div>`).join('')}}
+function drawYJ(y){
+  const k=y.k,js=k.j.filter(j=>!j.startsWith('一般'));
+  let jn=yjSel[y.y]&&js.includes(yjSel[y.y])?yjSel[y.y]:js[0];
+  const draw=()=>{
+    $('#yjl').innerHTML=js.map(j=>`<button class="chip" data-yj="${esc(j)}" aria-pressed="${j===jn}">${esc(j)}</button>`).join('');
+    const h=yjHtml(y,jn);
+    $('#yjp').innerHTML=`<div class="jy"><h3><span>${esc(jn)}</span><small>平均${h.ja.toFixed(1)}点${h.vt?`・最終決戦は${esc(h.vt)}に投票`:''}</small></h3>${h.body}<p class="note" style="margin-top:8px"><button class="lnk" data-jd="${esc(jn)}">${esc(jn)}の全大会の採点を見る</button></p></div>`;
+    for(const b of document.querySelectorAll('#yjl [data-yj]'))b.onclick=()=>{jn=b.dataset.yj;yjSel[y.y]=jn;draw()};
+  };
+  draw();
+}
 // 同じ大会の2組を審査員ごとに比べる
 const cmpSel={};
 function drawCmp(y,rowsF){
@@ -562,7 +581,7 @@ function renderYear(){
     $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${K.j[i].startsWith('一般')?esc(a):`<button data-jd="${esc(K.j[i])}" aria-label="${esc(K.j[i])}の全採点">${esc(a)}</button>`}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
       rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td>${pj?`<td>${(f.score/K.j.length).toFixed(1)}</td>`:''}</tr>`).join('')+
       `<tr class="av"><td class="n">平均</td>${cols.map(c=>`<td>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1)}</td>`).join('')}<td class="t">${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length).toFixed(1)}</td>${pj?`<td>${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length/K.j.length).toFixed(2)}</td>`:''}</tr></tbody>`;
-    drawCmp(y,rowsF);
+    drawCmp(y,rowsF);drawYJ(y);
     $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+(y.y===2026?'出典：QJWeb「採点＆結果まとめ」。':'出典：お笑いナタリー、Wikipedia。');
   }
   // first round
@@ -779,8 +798,7 @@ function drawJudge(){
   $('#jlist').innerHTML=JUD.map(j=>`<button class="chip" data-jd="${esc(j.n)}" aria-pressed="${j.n===jSel}">${esc(j.n)}<em>${j.ys.length}回</em></button>`).join('');
   const J=JUD.find(j=>j.n===jSel);let all=[],dsum=0,dn=0;
   const html=J.ys.slice().reverse().map(yr=>{const y=byYear[yr],k=y.k,i=k.j.indexOf(J.n),gen=k.j.some(x=>x.startsWith('一般'));
-    const pj=k.j.filter(x=>!x.startsWith('一般')).map(x=>k.j.indexOf(x));
-    const rows=Object.entries(k.s).map(([n,v])=>{const avg=pj.reduce((s,x)=>s+v[x],0)/pj.length;const f=y.fin.find(f=>f.name===n);return {n,s:v[i],d:v[i]-avg,f}}).sort((a,b)=>b.s-a.s||a.f.fr-b.f.fr);
+    const rows=yjRows(y,J.n);
     rows.forEach(r=>{all.push({...r,y:yr});dsum+=r.d;dn++});
     const vt=k.v&&k.v[J.n];const ja=rows.reduce((s,r)=>s+r.s,0)/rows.length;
     return `<div class="jy"><h3><button class="lnk" data-y="${yr}">${yr}年</button><small>平均${ja.toFixed(1)}点${vt?`・最終決戦は${esc(vt)}に投票`:''}</small></h3>`+
