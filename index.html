@@ -118,6 +118,31 @@ section.view[hidden]{display:none}
 .mx th.n,.mx td.n{position:sticky;left:0;text-align:left;background:var(--card);z-index:1;max-width:9.5em;overflow:hidden;text-overflow:ellipsis;font-weight:700}
 .mx thead th.n{background:var(--bg2)}
 .mx td.t{font-weight:800;color:var(--gold2)}
+.mx th button{all:unset;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+.cmph{font-size:17px;margin-top:22px}
+.cmpsel{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.cmpsel select{min-height:40px;max-width:44%;flex:1;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:4px 8px;font:inherit;font-size:15px}
+.cmpg{display:grid;grid-template-columns:3.6em 2.6em minmax(0,1fr) 2.6em;gap:6px 8px;align-items:center;margin-top:12px;font-variant-numeric:tabular-nums;font-size:14.5px}
+.cmpg .jn{color:var(--dim);font-size:13px}
+.cmpg .va,.cmpg .vb2{text-align:center;font-weight:700}
+.cmpg .w{color:var(--gold2)}
+.cmpg .dv{position:relative;height:10px;background:var(--bg2);border-radius:5px}
+.cmpg .dv i{position:absolute;top:0;bottom:0;border-radius:5px}
+.cmpg .dv .l{right:50%;background:var(--gold)}.cmpg .dv .r{left:50%;background:#7fb2ff}
+.cmpg .dv:after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--dim)}
+.cmpsum{margin-top:12px;font-size:15px}
+.cmplg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:12px;font-size:13px;color:var(--dim)}
+.cmplg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.cmpg .vb2.w{color:#9ec5ff}
+.chip[aria-pressed=true] em{color:#1a0b0c}
+.jy{margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card)}
+.jy h3{font-size:16px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.jy h3 small{font-size:12.5px;color:var(--dim);font-weight:400}
+.jr{display:grid;grid-template-columns:minmax(0,1fr) 3em 3.4em;gap:8px;align-items:center;margin-top:6px;font-variant-numeric:tabular-nums;font-size:14.5px}
+.jr .s{text-align:right;font-weight:700}.jr .d{text-align:right;font-size:12.5px;color:var(--dim)}
+.jr .d.p{color:var(--gold2)}.jr .d.m{color:#9ec5ff}
+.jr .vt{font-size:11.5px;font-weight:700;color:#1a0b0c;background:var(--gold);border-radius:4px;padding:0 5px;margin-left:6px}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a0b0c;font-weight:700}
 .mx tr.av td{background:var(--bg2);color:var(--dim);font-size:13px;font-weight:700}
 .mx td.hi{color:#1a0b0c;background:var(--gold);font-weight:800}
 .mx td.lo{color:#9ec5ff;font-weight:700}
@@ -195,7 +220,10 @@ section.view[hidden]{display:none}
   <div class="blk" id="finalblk"><h2>最終決戦 <small id="fnote"></small></h2><div id="final"></div></div>
   <div class="blk"><h2>決勝ファーストラウンド <small>点数順・タップでコンビの戦績</small></h2><div class="fr" id="fr"></div></div>
   <div class="blk"><h2>準決勝進出者 <small id="scount"></small></h2><div class="semis" id="semis"></div></div>
-  <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="mxw"><table class="mx" id="mx"></table></div><p class="note" id="mxsrc"></p></div>
+  <div class="blk" id="mxblk"><h2>審査員別の得点 <small id="mxnote"></small></h2><div class="mxw"><table class="mx" id="mx"></table></div><p class="note" id="mxsrc"></p>
+    <div id="cmpw"><h3 class="cmph">2組を比べる</h3>
+      <div class="cmpsel"><select id="cmpa" aria-label="比べるコンビ1"></select><span>と</span><select id="cmpb" aria-label="比べるコンビ2"></select></div>
+      <div id="cmp"></div></div></div>
   <div class="blk"><h2>決勝審査員</h2><div class="judges" id="judges"></div></div>
 </section>
 
@@ -344,7 +372,7 @@ section.view[hidden]{display:none}
 <section class="view" id="v-rec" hidden>
   <h2 style="font-size:28px">記録・Tips</h2>
   <nav class="jump" id="recnav" aria-label="記録のページ">
-    <a href="#rec-high" data-r="r-high">最高得点</a><a href="#rec-low" data-r="r-low">最低得点</a><a href="#rec-avg" data-r="r-avg">大会別の平均点</a><a href="#rec-win" data-r="r-win">優勝の条件</a><a href="#rec-final" data-r="r-final">最終決戦</a><a href="#rec-order" data-r="r-order">出番順</a><a href="#rec-rev" data-r="r-rev">敗者復活</a><a href="#rec-age" data-r="r-age">結成年数</a><a href="#rec-office" data-r="r-office">所属</a><a href="#rec-entry" data-r="r-entry">エントリー数</a><a href="#rec-tips" data-r="r-tips">Tips</a>
+    <a href="#rec-high" data-r="r-high">最高得点</a><a href="#rec-low" data-r="r-low">最低得点</a><a href="#rec-avg" data-r="r-avg">大会別の平均点</a><a href="#rec-judge" data-r="r-judge">審査員別の採点</a><a href="#rec-win" data-r="r-win">優勝の条件</a><a href="#rec-final" data-r="r-final">最終決戦</a><a href="#rec-order" data-r="r-order">出番順</a><a href="#rec-rev" data-r="r-rev">敗者復活</a><a href="#rec-age" data-r="r-age">結成年数</a><a href="#rec-office" data-r="r-office">所属</a><a href="#rec-entry" data-r="r-entry">エントリー数</a><a href="#rec-tips" data-r="r-tips">Tips</a>
   </nav>
   <div class="rec" id="r-high">
     <h2>歴代最高得点</h2>
@@ -354,6 +382,8 @@ section.view[hidden]{display:none}
   </div>
   <div class="rec" id="r-low"><h2>歴代最低得点</h2><p class="lead">1人あたり平均の低い順（2001年を除く）。下位は2002年に集中している。</p><div id="low"></div></div>
   <div class="rec" id="r-avg"><h2>大会ごとの平均点</h2><p class="lead">決勝ファーストラウンド全組の、審査員1人あたりの平均点（2001年は一般審査を含むため除く）。右は全組の合計点の平均。</p><div id="yavg"></div><p class="lead" id="javg" style="margin-top:14px"></p></div>
+  <div class="rec" id="r-judge"><h2>審査員別の採点</h2><p class="lead">審査員を選ぶと、その人が全大会の決勝ファーストラウンドで各コンビに付けた点と、最終決戦の投票先が見られます。「差」はその組に付けた点と、その年の審査員全員の平均との差。</p>
+    <div class="chips" id="jlist"></div><div id="jprof"></div></div>
   <div class="rec" id="r-win"><h2>優勝したコンビは1stで何位だった？</h2><div class="big" id="winfr"></div><div id="comeback"></div></div>
   <div class="rec" id="r-final"><h2>最終決戦</h2><div class="cols"><div><h3 style="font-size:18px;margin-top:12px">満票での優勝</h3><div id="unan"></div></div><div><h3 style="font-size:18px;margin-top:12px">1票差の大接戦</h3><div id="close"></div></div></div></div>
   <div class="rec" id="r-order"><h2>出番順と成績</h2><p class="lead">2015年以降（出番が記録されている大会）。バーは平均順位の良さ、右は平均順位と優勝回数。</p><div id="order"></div></div>
@@ -445,7 +475,7 @@ function view(h){
   else if(h==='combo'){tab('combo');renderCombo()}
   else if(h==='history'){tab('hist')}
   else if(h==='qf'){tab('qf');renderQF()}
-  else if(h==='records'||/^rec-[a-z]+$/.test(h)){tab('rec');showRec(h==='records'?recSec:h.slice(4))}
+  else if(h==='records'||/^rec-[a-z]+$/.test(h)){tab('rec');showRec(h==='records'?recSec:h.slice(4));if(h==='rec-judge')drawJudge()}
   else{const m=h.match(/^y(\d{4})$/);if(m&&byYear[+m[1]])cur=+m[1];tab('year');renderYear()}
 }
 const TITLE={live:'M-1グランプリ2026 決勝・敗者復活戦',combo:'検索',history:'歴代',qf:'準々決勝の出場者',records:'記録・Tips'};
@@ -474,6 +504,28 @@ function route(){
 
 const crown=`<svg viewBox="0 0 100 80" aria-hidden="true"><path d="M8 66 L14 20 L34 44 L50 10 L66 44 L86 20 L92 66 Z" fill="#f5c400"/><path d="M50 10 L66 44 L86 20 L92 66 L50 66 Z" fill="#c99a00"/><rect x="8" y="64" width="84" height="12" rx="3" fill="#ffe680"/><circle cx="50" cy="10" r="6" fill="#ffe680"/><circle cx="14" cy="20" r="5" fill="#ffe680"/><circle cx="86" cy="20" r="5" fill="#ffe680"/></svg>`;
 
+// 同じ大会の2組を審査員ごとに比べる
+const cmpSel={};
+function drawCmp(y,rowsF){
+  const K=y.k,byScore=[...rowsF].sort((a,b)=>b.score-a.score);
+  let [a,b]=cmpSel[y.y]||[byScore[0].name,byScore[1].name];
+  const opt=sel=>rowsF.map(f=>`<option value="${esc(f.name)}"${f.name===sel?' selected':''}>${esc(f.name)}</option>`).join('');
+  $('#cmpa').innerHTML=opt(a);$('#cmpb').innerHTML=opt(b);
+  const draw=()=>{
+    const A=rowsF.find(f=>f.name===a),B=rowsF.find(f=>f.name===b),sa=K.s[a],sb=K.s[b];
+    const md=Math.max(1,...sa.map((v,i)=>Math.abs(v-sb[i])));
+    const pro=K.j.map((j,i)=>j.startsWith('一般')?-1:i).filter(i=>i>=0);let wa=0,wb=0;pro.forEach(i=>{if(sa[i]>sb[i])wa++;else if(sa[i]<sb[i])wb++});
+    const vA=K.v&&Object.keys(K.v).length?K.j.filter(j=>K.v[j]===a).length:null,vB=vA!=null?K.j.filter(j=>K.v[j]===b).length:null;
+    $('#cmp').innerHTML=a===b?'<p class="note">違う2組を選んでください。</p>':
+      `<div class="cmplg"><span><i style="background:var(--gold)"></i>${esc(a)}が上</span><span><i style="background:#7fb2ff"></i>${esc(b)}が上</span></div>`+
+      `<div class="cmpg">${K.j.map((j,i)=>{const d=sa[i]-sb[i],w=Math.abs(d)/md*50;
+        return `<span class="jn">${esc(K.a[i])}</span><span class="va${d>0?' w':''}">${sa[i]}</span><span class="dv" title="${d>0?'+':''}${d}">${d>0?`<i class="l" style="width:${w}%"></i>`:d<0?`<i class="r" style="width:${w}%"></i>`:''}</span><span class="vb2${d<0?' w':''}">${sb[i]}</span>`}).join('')}</div>`+
+      `<p class="cmpsum">合計 <b>${A.score}</b> 対 <b>${B.score}</b>（${A.score===B.score?'同点':(A.score>B.score?esc(a):esc(b))+'が'+Math.abs(A.score-B.score)+'点上'}）。審査員${pro.length}人のうち、${esc(a)}を上にしたのが${wa}人、${esc(b)}を上にしたのが${wb}人、同点が${pro.length-wa-wb}人${pro.length<K.j.length?'（一般審査を除く）':''}。${vA!=null&&A.votes!=null&&B.votes!=null?`最終決戦の票は${vA}対${vB}。`:''}</p>`;
+  };
+  $('#cmpa').onchange=e=>{a=e.target.value;cmpSel[y.y]=[a,b];draw()};
+  $('#cmpb').onchange=e=>{b=e.target.value;cmpSel[y.y]=[a,b];draw()};
+  draw();
+}
 function renderYear(){
   save();
   for(const b of document.querySelectorAll('#years button'))b.setAttribute('aria-pressed',+b.dataset.y===cur);
@@ -507,9 +559,10 @@ function renderYear(){
     const hi=cols.map(c=>Math.max(...c)),lo=cols.map(c=>Math.min(...c));
     const byOrder=rowsF.every(f=>f.order),pj=y.y!==2001;
     $('#mxnote').textContent=(byOrder?'出番順':'点数順')+'・各審査員の最高点を金、最低点を青';
-    $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${esc(a)}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
+    $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${K.j[i].startsWith('一般')?esc(a):`<button data-jd="${esc(K.j[i])}" aria-label="${esc(K.j[i])}の全採点">${esc(a)}</button>`}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
       rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td>${pj?`<td>${(f.score/K.j.length).toFixed(1)}</td>`:''}</tr>`).join('')+
       `<tr class="av"><td class="n">平均</td>${cols.map(c=>`<td>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1)}</td>`).join('')}<td class="t">${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length).toFixed(1)}</td>${pj?`<td>${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length/K.j.length).toFixed(2)}</td>`:''}</tr></tbody>`;
+    drawCmp(y,rowsF);
     $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+(y.y===2026?'出典：QJWeb「採点＆結果まとめ」。':'出典：お笑いナタリー、Wikipedia。');
   }
   // first round
@@ -718,6 +771,23 @@ function closeSheet(){
 }
 
 let recMode='avg';
+// 審査員別の採点
+const JUD=(()=>{const m={};for(const y of Y){const k=y.k;if(!k)continue;k.j.forEach((j,i)=>{if(j.startsWith('一般'))return;(m[j]??={n:j,a:k.a[i],ys:[]}).ys.push(y.y)})}
+  return Object.values(m).sort((a,b)=>b.ys.length-a.ys.length||a.ys[0]-b.ys[0])})();
+let jSel=JUD.find(j=>j.n==='松本人志')?'松本人志':JUD[0].n;try{const v=localStorage.getItem('m1-judge');if(v&&JUD.some(j=>j.n===v))jSel=v}catch(e){}
+function drawJudge(){
+  $('#jlist').innerHTML=JUD.map(j=>`<button class="chip" data-jd="${esc(j.n)}" aria-pressed="${j.n===jSel}">${esc(j.n)}<em>${j.ys.length}回</em></button>`).join('');
+  const J=JUD.find(j=>j.n===jSel);let all=[],dsum=0,dn=0;
+  const html=J.ys.slice().reverse().map(yr=>{const y=byYear[yr],k=y.k,i=k.j.indexOf(J.n),gen=k.j.some(x=>x.startsWith('一般'));
+    const pj=k.j.filter(x=>!x.startsWith('一般')).map(x=>k.j.indexOf(x));
+    const rows=Object.entries(k.s).map(([n,v])=>{const avg=pj.reduce((s,x)=>s+v[x],0)/pj.length;const f=y.fin.find(f=>f.name===n);return {n,s:v[i],d:v[i]-avg,f}}).sort((a,b)=>b.s-a.s||a.f.fr-b.f.fr);
+    rows.forEach(r=>{all.push({...r,y:yr});dsum+=r.d;dn++});
+    const vt=k.v&&k.v[J.n];const ja=rows.reduce((s,r)=>s+r.s,0)/rows.length;
+    return `<div class="jy"><h3><button class="lnk" data-y="${yr}">${yr}年</button><small>平均${ja.toFixed(1)}点${vt?`・最終決戦は${esc(vt)}に投票`:''}</small></h3>`+
+      rows.map(r=>`<div class="jr"><div>${cl(r.n)}${r.f.rank===1?' <span class="tag g">優勝</span>':''}${vt===r.n?'<span class="vt">投票</span>':''}</div><div class="s">${r.s}</div><div class="d ${r.d>=0.5?'p':r.d<=-0.5?'m':''}">${r.d>0?'+':''}${r.d.toFixed(1)}</div></div>`).join('')+'</div>'}).join('');
+  const mx=all.reduce((a,b)=>b.s>a.s?b:a),mn=all.reduce((a,b)=>b.s<a.s?b:a),av=all.reduce((s,r)=>s+r.s,0)/all.length;
+  $('#jprof').innerHTML=`<div class="stats" style="margin-top:14px">${[['審査した大会',J.ys.length+'回',J.ys[0]+(J.ys.length>1?'〜'+J.ys.at(-1):'')+'年'],['付けた点の平均',av.toFixed(2)+'点',`${all.length}組分`],['最高点',mx.s+'点',`${mx.n}（${mx.y}年）`],['最低点',mn.s+'点',`${mn.n}（${mn.y}年）`],['全員の平均との差',(dsum/dn>0?'+':'')+(dsum/dn).toFixed(2),dsum/dn>=0?'平均より甘め':'平均より辛め']].map(([l,v,s])=>`<div class="stat"><small>${l}</small><b>${esc(v)}</b><small>${esc(s)}</small></div>`).join('')}</div>`+html;
+}
 // 記録・Tipsは1項目ずつ別ページで表示
 let recSec='high';try{const v=localStorage.getItem('m1-rec');if(v&&document.getElementById('r-'+v))recSec=v}catch(e){}
 function showRec(k){
@@ -748,6 +818,7 @@ function renderRec(){
   const jm={};for(const y of Y){const k=y.k;if(!k||y.y===2001)continue;for(const [n,v] of Object.entries(k.s))v.forEach((x,i)=>{(jm[k.j[i]]??={s:0,c:0,ys:new Set});jm[k.j[i]].s+=x;jm[k.j[i]].c++;jm[k.j[i]].ys.add(y.y)})}
   const ja=Object.entries(jm).filter(([,v])=>v.ys.size>=3).map(([n,v])=>[n,v.s/v.c,v.ys.size]).sort((a,b)=>b[1]-a[1]);
   $('#javg').innerHTML=ja.length?`審査員の通算平均（3大会以上）：いちばん甘いのは<b>${esc(ja[0][0])}の${ja[0][1].toFixed(2)}点</b>（${ja[0][2]}大会）、いちばん辛いのは<b>${esc(ja.at(-1)[0])}の${ja.at(-1)[1].toFixed(2)}点</b>（${ja.at(-1)[2]}大会）。審査員の人数や時代で基準が違うので目安。`:'';
+  drawJudge();
   // winners
   const W=Y.map(y=>({y:y.y,w:y.fin.find(f=>f.rank===1)})).filter(x=>x.w);
   const byFr=[1,2,3].map(r=>W.filter(x=>x.w.fr===r).length);
@@ -861,6 +932,7 @@ function renderHist(){
 
 document.addEventListener('click',e=>{
   if(e.target.closest('#sh-close')||e.target.id==='sheet'){closeSheet();return}
+  const jd=e.target.closest('[data-jd]');if(jd){jSel=jd.dataset.jd;try{localStorage.setItem('m1-judge',jSel)}catch(e){}if(location.hash==='#rec-judge'){drawJudge()}else go('rec-judge');return}
   const j=e.target.closest('[data-j]');if(j){e.preventDefault();document.getElementById(j.dataset.j).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
   const c=e.target.closest('[data-c]');if(c&&CID[c.dataset.c]){go(CID[c.dataset.c]);return}
   const qy=e.target.closest('[data-qy]');if(qy){qcur=+qy.dataset.qy;try{localStorage.setItem('m1-qy',qcur)}catch(e){}$('#qq').value='';renderQF();return}
