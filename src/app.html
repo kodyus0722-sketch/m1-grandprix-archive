@@ -343,7 +343,7 @@ section.view[hidden]{display:none}
 <section class="view" id="v-rec" hidden>
   <h2 style="font-size:28px">記録・Tips</h2>
   <nav class="jump" aria-label="記録の目次">
-    <a href="#records" data-j="r-high">最高得点</a><a href="#records" data-j="r-low">最低得点</a><a href="#records" data-j="r-win">優勝の条件</a><a href="#records" data-j="r-final">最終決戦</a><a href="#records" data-j="r-order">出番順</a><a href="#records" data-j="r-rev">敗者復活</a><a href="#records" data-j="r-age">結成年数</a><a href="#records" data-j="r-office">所属</a><a href="#records" data-j="r-entry">エントリー数</a><a href="#records" data-j="r-tips">Tips</a>
+    <a href="#records" data-j="r-high">最高得点</a><a href="#records" data-j="r-low">最低得点</a><a href="#records" data-j="r-avg">大会別の平均点</a><a href="#records" data-j="r-win">優勝の条件</a><a href="#records" data-j="r-final">最終決戦</a><a href="#records" data-j="r-order">出番順</a><a href="#records" data-j="r-rev">敗者復活</a><a href="#records" data-j="r-age">結成年数</a><a href="#records" data-j="r-office">所属</a><a href="#records" data-j="r-entry">エントリー数</a><a href="#records" data-j="r-tips">Tips</a>
   </nav>
   <div class="rec" id="r-high">
     <h2>歴代最高得点</h2>
@@ -352,6 +352,7 @@ section.view[hidden]{display:none}
     <div id="high"></div>
   </div>
   <div class="rec" id="r-low"><h2>歴代最低得点</h2><p class="lead">1人あたり平均の低い順（2001年を除く）。下位は2002年に集中している。</p><div id="low"></div></div>
+  <div class="rec" id="r-avg"><h2>大会ごとの平均点</h2><p class="lead">決勝ファーストラウンド全組の、審査員1人あたりの平均点（2001年は一般審査を含むため除く）。右は全組の合計点の平均。</p><div id="yavg"></div><p class="lead" id="javg" style="margin-top:14px"></p></div>
   <div class="rec" id="r-win"><h2>優勝したコンビは1stで何位だった？</h2><div class="big" id="winfr"></div><div id="comeback"></div></div>
   <div class="rec" id="r-final"><h2>最終決戦</h2><div class="cols"><div><h3 style="font-size:18px;margin-top:12px">満票での優勝</h3><div id="unan"></div></div><div><h3 style="font-size:18px;margin-top:12px">1票差の大接戦</h3><div id="close"></div></div></div></div>
   <div class="rec" id="r-order"><h2>出番順と成績</h2><p class="lead">2015年以降（出番が記録されている大会）。バーは平均順位の良さ、右は平均順位と優勝回数。</p><div id="order"></div></div>
@@ -716,10 +717,10 @@ function closeSheet(){
 
 let recMode='avg';
 function renderRec(){
-  const J=y=>y.fin.reduce((s,f)=>s+(f.votes||0),0);
+  const J=y=>y.j.length||y.fin.reduce((s,f)=>s+(f.votes||0),0);
   const all=[];
   for(const y of Y){const j=J(y);for(const f of y.fin)if(f.score!=null)all.push({...f,y:y.y,j,avg:y.y===2001||!j?null:f.score/j})}
-  const lbRow=(a,i,max,val,sub)=>`<div class="lb${i===0?' t1':''}"><div class="n">${i+1}</div><div class="who">${cl(a.name)}<small>${a.y}年・${a.rank===1?'優勝':a.rank?a.rank+'位':''}</small></div><div class="v">${val}<small>${sub}</small></div><div class="bar"><i style="width:${max}%"></i></div></div>`;
+  const lbRow=(a,i,max,val,sub)=>`<div class="lb${i===0?' t1':''}"><div class="n">${i+1}</div><div class="who">${cl(a.name)}<small>${a.y}年・${a.rank===1?'優勝':a.rank?a.rank+'位':a.score!=null?'途中経過':''}</small></div><div class="v">${val}<small>${sub}</small></div><div class="bar"><i style="width:${max}%"></i></div></div>`;
   const high=()=>{
     const arr=recMode==='avg'?all.filter(a=>a.avg!=null).sort((a,b)=>b.avg-a.avg).slice(0,10):[...all].sort((a,b)=>b.score-a.score).slice(0,10);
     const top=recMode==='avg'?arr[0].avg:arr[0].score;
@@ -729,7 +730,14 @@ function renderRec(){
   high();
   $('#m-avg').onclick=()=>{recMode='avg';high()};$('#m-raw').onclick=()=>{recMode='raw';high()};
   const low=all.filter(a=>a.avg!=null).sort((a,b)=>a.avg-b.avg).slice(0,5);
-  $('#low').innerHTML=low.map((a,i)=>`<div class="lb"><div class="n">${i+1}</div><div class="who">${cl(a.name)}<small>${a.y}年・${a.rank}位</small></div><div class="v">${a.avg.toFixed(1)}点<small>${a.score}点／${a.j}人</small></div></div>`).join('');
+  $('#low').innerHTML=low.map((a,i)=>`<div class="lb"><div class="n">${i+1}</div><div class="who">${cl(a.name)}<small>${a.y}年・${a.rank?a.rank+'位':'途中経過'}</small></div><div class="v">${a.avg.toFixed(1)}点<small>${a.score}点／${a.j}人</small></div></div>`).join('');
+  // 大会ごとの平均点
+  const ya=Y.filter(y=>y.y!==2001).map(y=>{const sc=y.fin.filter(f=>f.score!=null);return sc.length?{y:y.y,n:sc.length,fn:y.fin.length,j:J(y),tot:sc.reduce((a,f)=>a+f.score,0)/sc.length}:null}).filter(Boolean).map(x=>({...x,avg:x.tot/x.j}));
+  const yMax=Math.max(...ya.map(x=>x.avg)),yMin=Math.min(...ya.map(x=>x.avg));
+  $('#yavg').innerHTML=ya.map(x=>`<div class="vb" style="grid-template-columns:3.4em minmax(0,1fr) 7.6em"><div><button class="lnk" data-y="${x.y}">${x.y}</button></div><div class="bar"><i class="${x.avg===yMax?'g':''}" style="width:${12+88*(x.avg-yMin+.5)/(yMax-yMin+.5)}%"></i></div><div class="n">${x.avg.toFixed(2)}<small style="display:block;font-size:11.5px;color:var(--dim);font-family:'Noto Sans JP',sans-serif">${x.tot.toFixed(1)}点／${x.j}人${x.n<x.fn?`・${x.n}組目まで`:''}</small></div></div>`).join('');
+  const jm={};for(const y of Y){const k=y.k;if(!k||y.y===2001)continue;for(const [n,v] of Object.entries(k.s))v.forEach((x,i)=>{(jm[k.j[i]]??={s:0,c:0,ys:new Set});jm[k.j[i]].s+=x;jm[k.j[i]].c++;jm[k.j[i]].ys.add(y.y)})}
+  const ja=Object.entries(jm).filter(([,v])=>v.ys.size>=3).map(([n,v])=>[n,v.s/v.c,v.ys.size]).sort((a,b)=>b[1]-a[1]);
+  $('#javg').innerHTML=ja.length?`審査員の通算平均（3大会以上）：いちばん甘いのは<b>${esc(ja[0][0])}の${ja[0][1].toFixed(2)}点</b>（${ja[0][2]}大会）、いちばん辛いのは<b>${esc(ja.at(-1)[0])}の${ja.at(-1)[1].toFixed(2)}点</b>（${ja.at(-1)[2]}大会）。審査員の人数や時代で基準が違うので目安。`:'';
   // winners
   const W=Y.map(y=>({y:y.y,w:y.fin.find(f=>f.rank===1)})).filter(x=>x.w);
   const byFr=[1,2,3].map(r=>W.filter(x=>x.w.fr===r).length);
@@ -832,7 +840,7 @@ function renderHist(){
     $('#ktitle').textContent=KT[kp-1];
     for(let i=1;i<=3;i++)$('#kp'+i).setAttribute('aria-pressed',i===kp);
     $('#kings').innerHTML=Y.map(y=>{const fs=y.fin.filter(f=>f.rank&&f.rank<=kp).sort((a,b)=>a.rank-b.rank);
-      return `<div class="ky"><button class="y lnk" data-y="${y.y}" style="text-decoration:none;text-align:start">${y.y}<small>第${y.e}回</small></button><div class="pl">${fs.length?fs.map(f=>ent(y,f)).join(''):'<span style="color:var(--dim)">決勝は12月20日</span>'}</div></div>`}).join('');
+      return `<div class="ky"><button class="y lnk" data-y="${y.y}" style="text-decoration:none;text-align:start">${y.y}<small>第${y.e}回</small></button><div class="pl">${fs.length?fs.map(f=>ent(y,f)).join(''):(y.fin.some(f=>f.score!=null)?`<span style="color:var(--dim)">決勝 放送中（途中経過）：暫定1位 ${esc(y.fin.filter(f=>f.score!=null).sort((a,b)=>b.score-a.score)[0].name)} ${y.fin.filter(f=>f.score!=null).sort((a,b)=>b.score-a.score)[0].score}点</span>`:'<span style="color:var(--dim)">決勝は12月20日</span>')}</div></div>`}).join('');
   };
   for(let i=1;i<=3;i++)$('#kp'+i).onclick=()=>{kp=i;try{localStorage.setItem('m1-kp',i)}catch(e){}drawK()};
   drawK();
