@@ -277,8 +277,9 @@ section.view[hidden]{display:none}
 </section>
 <style>
 .jump{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-top:10px;scrollbar-width:none}
+.jump a[aria-current=page]{background:var(--gold);border-color:var(--gold);color:#1a0b0c;font-weight:700}
 .jump a{flex:none;min-height:40px;display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:14px}
-.rec{margin-top:34px;scroll-margin-top:16px}
+.rec{margin-top:20px}
 .rec h2{font-size:24px}
 .rec .lead{color:var(--dim);font-size:15px;margin:6px 0 0}
 .big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:12px}
@@ -342,8 +343,8 @@ section.view[hidden]{display:none}
 </section>
 <section class="view" id="v-rec" hidden>
   <h2 style="font-size:28px">記録・Tips</h2>
-  <nav class="jump" aria-label="記録の目次">
-    <a href="#records" data-j="r-high">最高得点</a><a href="#records" data-j="r-low">最低得点</a><a href="#records" data-j="r-avg">大会別の平均点</a><a href="#records" data-j="r-win">優勝の条件</a><a href="#records" data-j="r-final">最終決戦</a><a href="#records" data-j="r-order">出番順</a><a href="#records" data-j="r-rev">敗者復活</a><a href="#records" data-j="r-age">結成年数</a><a href="#records" data-j="r-office">所属</a><a href="#records" data-j="r-entry">エントリー数</a><a href="#records" data-j="r-tips">Tips</a>
+  <nav class="jump" id="recnav" aria-label="記録のページ">
+    <a href="#rec-high" data-r="r-high">最高得点</a><a href="#rec-low" data-r="r-low">最低得点</a><a href="#rec-avg" data-r="r-avg">大会別の平均点</a><a href="#rec-win" data-r="r-win">優勝の条件</a><a href="#rec-final" data-r="r-final">最終決戦</a><a href="#rec-order" data-r="r-order">出番順</a><a href="#rec-rev" data-r="r-rev">敗者復活</a><a href="#rec-age" data-r="r-age">結成年数</a><a href="#rec-office" data-r="r-office">所属</a><a href="#rec-entry" data-r="r-entry">エントリー数</a><a href="#rec-tips" data-r="r-tips">Tips</a>
   </nav>
   <div class="rec" id="r-high">
     <h2>歴代最高得点</h2>
@@ -444,14 +445,14 @@ function view(h){
   else if(h==='combo'){tab('combo');renderCombo()}
   else if(h==='history'){tab('hist')}
   else if(h==='qf'){tab('qf');renderQF()}
-  else if(h==='records'){tab('rec')}
+  else if(h==='records'||/^rec-[a-z]+$/.test(h)){tab('rec');showRec(h==='records'?recSec:h.slice(4))}
   else{const m=h.match(/^y(\d{4})$/);if(m&&byYear[+m[1]])cur=+m[1];tab('year');renderYear()}
 }
 const TITLE={live:'M-1グランプリ2026 決勝・敗者復活戦',combo:'検索',history:'歴代',qf:'準々決勝の出場者',records:'記録・Tips'};
 function route(){
   let h=location.hash.slice(1);
   if(!h)h=stack.length?stack[0].h:'live';
-  else if(!(isSheet(h)||TITLE[h]||/^y\d{4}$/.test(h)))h='y'+cur;
+  else if(!(isSheet(h)||TITLE[h]||/^y\d{4}$/.test(h)||/^rec-[a-z]+$/.test(h)))h='y'+cur;
   let isBack=false;
   if(stack.length>1&&stack[stack.length-2].h===h){stack.pop();isBack=true}
   else if(!stack.length||stack[stack.length-1].h!==h)stack.push({h,sy:0});
@@ -466,7 +467,7 @@ function route(){
     view(h);
     const y=isBack?stack[top].sy:0;
     setTimeout(()=>scrollTo({top:y}),0);
-    $('#bt').textContent=TITLE[h]||`M-1グランプリ${cur}`;
+    $('#bt').textContent=TITLE[h]||(/^rec-/.test(h)?'記録・Tips：'+(document.querySelector(`#recnav a[href="#${h}"]`)||{}).textContent:`M-1グランプリ${cur}`);
   }
   $('#back').hidden=stack.length<2;
 }
@@ -716,6 +717,14 @@ function closeSheet(){
 }
 
 let recMode='avg';
+// 記録・Tipsは1項目ずつ別ページで表示
+let recSec='high';try{const v=localStorage.getItem('m1-rec');if(v&&document.getElementById('r-'+v))recSec=v}catch(e){}
+function showRec(k){
+  if(!document.getElementById('r-'+k))k='high';
+  recSec=k;try{localStorage.setItem('m1-rec',k)}catch(e){}
+  for(const r of document.querySelectorAll('#v-rec .rec'))r.hidden=r.id!=='r-'+k;
+  for(const a of document.querySelectorAll('#recnav a')){const on=a.dataset.r==='r-'+k;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)a.scrollIntoView({block:'nearest',inline:'center'})}
+}
 function renderRec(){
   const J=y=>y.j.length||y.fin.reduce((s,f)=>s+(f.votes||0),0);
   const all=[];
@@ -861,7 +870,7 @@ $('#t-live').onclick=()=>go('live');
 $('#t-year').onclick=()=>go('y'+cur);
 $('#t-combo').onclick=()=>{go('combo');setTimeout(()=>{const q=$('#q');q.focus({preventScroll:true});scrollTo({top:0})},50)};
 $('#t-hist').onclick=()=>go('history');
-$('#t-rec').onclick=()=>go('records');
+$('#t-rec').onclick=()=>go('rec-'+recSec);
 $('#t-qf').onclick=()=>go('qf');
 $('#q').addEventListener('input',renderCombo);
 $('#qq').addEventListener('input',renderQF);
