@@ -133,6 +133,7 @@ section.view[hidden]{display:none}
 .bk h3 small{font-family:"Noto Sans JP",sans-serif;font-size:13px;color:var(--dim)}
 .br{display:grid;gap:1px;width:100%;text-align:start;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);margin-top:6px}
 .br .t{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;font-weight:700;font-size:16px;overflow-wrap:anywhere}
+.br .ord{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:6px;background:var(--bg2);border:1px solid var(--line);color:var(--gold2);font-size:13px;font-family:"Dela Gothic One",sans-serif}
 .br .m{font-size:12.5px;color:var(--dim)}
 .br .p{font-size:12.5px;color:var(--gold2)}
 .rules{margin:10px 0 0;padding-left:1.3em;display:grid;gap:6px;font-size:15px}
@@ -520,10 +521,10 @@ function renderLive(){
   const R=L.revival;
   $('#lvrsub').textContent=`12月20日（日）${L.broadcast.revival.replace(/^.*）/,'')}・${R.venue}`;
   $('#lvrrules').innerHTML=R.rules.map(r=>`<li>${esc(r)}</li>`).join('');
-  $('#lvblocks').innerHTML=Object.entries(R.blocks).map(([b,a])=>`<div class="bk"><h3><span class="L">${b}</span>ブロック <small>${a.length}組</small></h3>${a.map(n=>{const p=past(n),{o,fm,yrs}=ofm(n);
+  $('#lvblocks').innerHTML=Object.entries(R.blocks).map(([b,a])=>`<div class="bk"><h3><span class="L">${b}</span>ブロック <small>${a.length}組${R.order_announced?'・ネタ順':''}</small></h3>${a.map((n,i)=>{const p=past(n),{o,fm,yrs}=ofm(n);
       const m=[o||'',fm?(yrs?`結成${yrs}年（${fm}年）`:`${fm}年結成`):''].filter(Boolean).map(esc).join('・');
       const pt=p.f.length?pastTxt(p):p.s?`準決勝${p.s+1}回目`:'初の準決勝';
-      return `<button class="br" data-c="${esc(n)}"><span class="t">${esc(n)}${yrs===15?'<span class="tag ly">ラストイヤー</span>':''}</span>${m?`<span class="m">${m}</span>`:''}<span class="p">${esc(pt)}</span></button>`}).join('')}</div>`).join('');
+      return `<button class="br" data-c="${esc(n)}"><span class="t">${R.order_announced?`<span class="ord">${i+1}</span>`:''}${esc(n)}${yrs===15?'<span class="tag ly">ラストイヤー</span>':''}</span>${m?`<span class="m">${m}</span>`:''}<span class="p">${esc(pt)}</span></button>`}).join('')}</div>`).join('');
   $('#lvrj').innerHTML=R.judges.map(j=>`<div class="jc"><b>${esc(j.name)}</b><small>${esc(j.group)}</small></div>`).join('')+`<div class="jc"><b>観客200人</b><small>各ブロックの審査（会場から無作為に選出）</small></div>`;
   $('#lvrjn').textContent=R.judges_note+'。MCは'+L.mc.revival.join('・')+'（'+L.mc.revival_note+'）。';
   // judges
