@@ -118,6 +118,7 @@ section.view[hidden]{display:none}
 .mx th.n,.mx td.n{position:sticky;left:0;text-align:left;background:var(--card);z-index:1;max-width:9.5em;overflow:hidden;text-overflow:ellipsis;font-weight:700}
 .mx thead th.n{background:var(--bg2)}
 .mx td.t{font-weight:800;color:var(--gold2)}
+.mx tr.av td{background:var(--bg2);color:var(--dim);font-size:13px;font-weight:700}
 .mx td.hi{color:#1a0b0c;background:var(--gold);font-weight:800}
 .mx td.lo{color:#9ec5ff;font-weight:700}
 .mx tr:last-child td{border-bottom:0}
@@ -502,10 +503,11 @@ function renderYear(){
     const rowsF=[...fin].filter(f=>K.s[f.name]).sort((a,b)=>(a.order&&b.order)?a.order-b.order:b.score-a.score||a.rank-b.rank);
     const cols=K.j.map((_,i)=>rowsF.map(f=>K.s[f.name][i]));
     const hi=cols.map(c=>Math.max(...c)),lo=cols.map(c=>Math.min(...c));
-    const byOrder=rowsF.every(f=>f.order);
+    const byOrder=rowsF.every(f=>f.order),pj=y.y!==2001;
     $('#mxnote').textContent=(byOrder?'出番順':'点数順')+'・各審査員の最高点を金、最低点を青';
-    $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${esc(a)}</th>`).join('')}<th>計</th></tr></thead><tbody>`+
-      rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td></tr>`).join('')+'</tbody>';
+    $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${esc(a)}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
+      rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td>${pj?`<td>${(f.score/K.j.length).toFixed(1)}</td>`:''}</tr>`).join('')+
+      `<tr class="av"><td class="n">平均</td>${cols.map(c=>`<td>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1)}</td>`).join('')}<td class="t">${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length).toFixed(1)}</td>${pj?`<td>${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length/K.j.length).toFixed(2)}</td>`:''}</tr></tbody>`;
     $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+'出典：お笑いナタリー、Wikipedia。';
   }
   // first round
@@ -573,7 +575,8 @@ function renderLive(){
     const sc=y.fin.filter(f=>f.score!=null).sort((a,b)=>a.order-b.order),mx=Math.max(...sc.map(f=>f.score)),mn=Math.min(...sc.map(f=>f.score));
     $('#lvnowsub').textContent=L.live?L.live.as_of+'時点':'';
     $('#lvfr').innerHTML=sc.map(f=>{const pct=mx===mn?100:20+80*(f.score-mn)/(mx-mn);
-      return `<div class="row p${f.fr<=3?f.fr:''}"><div class="rk">${f.order}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} <span class="tag">暫定${f.fr}位</span></div><div class="sb"><i style="width:${pct}%"></i></div></div><div class="sc">${f.score}</div></div>`}).join('');
+      return `<div class="row p${f.fr<=3?f.fr:''}"><div class="rk">${f.order}</div><div><div class="nm">${cl(f.name)} ${f.rev?'<span class="tag rv">敗者復活</span>':''} <span class="tag">暫定${f.fr}位</span></div><div class="sb"><i style="width:${pct}%"></i></div></div><div class="sc">${f.score}<small style="display:block;font-size:12px;color:var(--dim);font-family:'Noto Sans JP',sans-serif">平均${(f.score/9).toFixed(2)}</small></div></div>`}).join('')
+      +`<p class="note">ここまで${sc.length}組の平均：合計${(sc.reduce((a,f)=>a+f.score,0)/sc.length).toFixed(1)}点（1人あたり${(sc.reduce((a,f)=>a+f.score,0)/sc.length/9).toFixed(2)}点）</p>`;
     const rest=y.fin.filter(f=>f.score==null);
     $('#lvrest').innerHTML=rest.length?`<h3 style="width:100%;font-size:15px;color:var(--dim);margin:0">まだ出番が来ていない${rest.length}組</h3>`+rest.map(f=>`<button class="chip" data-c="${esc(f.name)}">${esc(f.name)}${f.rev?'<em>敗者復活</em>':''}</button>`).join(''):'';
     $('#lvnown').textContent=(L.live?L.live.status+'。'+L.live.note+'。':'')+'左の数字は出番。審査員別の点は「大会別」の2026年に掲載。';
