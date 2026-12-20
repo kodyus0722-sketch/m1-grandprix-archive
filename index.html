@@ -622,15 +622,17 @@ function renderYear(){
     const cols=K.j.map((_,i)=>rowsF.map(f=>K.s[f.name][i]));
     const hi=cols.map(c=>Math.max(...c)),lo=cols.map(c=>Math.min(...c));
     const byOrder=rowsF.every(f=>f.order),pj=y.y!==2001;
-    $('#mxnote').textContent='左の数字は出番直後の暫定順位・各審査員の最高点を金';
+    $('#mxnote').textContent={score:'左はファーストラウンドの順位',rank:'左は最終順位',order:'左は出番',no:'左はエントリーNo.',name:''}[SORT.mx]+(SORT.mx==='name'?'':'・')+'各審査員の最高点を金';
     $('#mx').innerHTML=`<thead><tr><th class="n">コンビ</th>${K.a.map((a,i)=>`<th title="${esc(K.j[i])}">${K.j[i].startsWith('一般')?esc(a):`<button data-jd="${esc(K.j[i])}" aria-label="${esc(K.j[i])}の全採点">${esc(a)}</button>`}</th>`).join('')}<th>計</th>${pj?'<th>平均</th>':''}</tr></thead><tbody>`+
       rowsF.map(f=>`<tr><td class="n">${cl(f.name)}</td>${K.s[f.name].map((v,i)=>`<td class="${v===hi[i]?'hi':v===lo[i]?'lo':''}">${v}</td>`).join('')}<td class="t">${f.score}</td>${pj?`<td>${(f.score/K.j.length).toFixed(1)}</td>`:''}</tr>`).join('')+
       `<tr class="av"><td class="n">平均</td>${cols.map(c=>`<td>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1)}</td>`).join('')}<td class="t">${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length).toFixed(1)}</td>${pj?`<td>${(rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length/K.j.length).toFixed(2)}</td>`:''}</tr></tbody>`;
     const tot=rowsF.reduce((a,f)=>a+f.score,0)/rowsF.length,gc=`grid-template-columns:repeat(${Math.max(4,Math.ceil(K.j.length/2))},minmax(0,1fr))`;
     // 出番の時点での暫定順位（その組が終わった直後の順位）
     const prov={};if(fin.every(f=>f.order&&f.score!=null))for(const f of fin){const done=fin.filter(g=>g.order<=f.order);prov[f.name]=1+done.filter(g=>g.score>f.score).length}
+    // 左の表示は並べ替えの基準に合わせる
+    const lab=f=>({score:`${f.fr}<small>位</small>`,rank:f.rank?`${f.rank}<small>位</small>`:'',order:f.order?`${f.order}<small>番</small>`:'',no:f.no!=null?`<small>No.</small>${f.no}`:''})[SORT.mx]||'';
     const gc2=`grid-template-columns:repeat(${K.j.length},minmax(0,1fr))`;
-    $('#mxc').innerHTML=rowsF.map(f=>`<div class="cd"><div class="hd"><div class="pr">${prov[f.name]?`${prov[f.name]}<small>位</small>`:(f.order?`<small>出番</small>${f.order}`:'')}</div><div class="nm">${cl(f.name)}</div><div class="t">${f.score}<small>点</small></div></div><div class="g" style="${gc2}">${K.s[f.name].map((v,i)=>`<div class="${v===hi[i]?'hi':v===lo[i]?'lo':''}"><b>${v}</b><small>${esc(K.a[i])}</small></div>`).join('')}</div><div class="sub">${[f.order?`出番${f.order}`:'',`1st ${f.fr}位`,f.rank===1?'優勝':f.votes!=null?`最終決戦${f.votes}票`:'',pj?`平均${(f.score/K.j.length).toFixed(1)}`:''].filter(Boolean).join('・')}</div></div>`).join('')+
+    $('#mxc').innerHTML=rowsF.map(f=>`<div class="cd"><div class="hd"><div class="pr">${lab(f)}</div><div class="nm">${cl(f.name)}</div><div class="t">${f.score}<small>点</small></div></div><div class="g" style="${gc2}">${K.s[f.name].map((v,i)=>`<div class="${v===hi[i]?'hi':v===lo[i]?'lo':''}"><b>${v}</b><small>${esc(K.a[i])}</small></div>`).join('')}</div><div class="sub">${[f.order?`出番${f.order}`:'',prov[f.name]?`出番直後の暫定${prov[f.name]}位`:'',`1st ${f.fr}位`,f.rank===1?'優勝':f.votes!=null?`最終決戦${f.votes}票`:'',pj?`平均${(f.score/K.j.length).toFixed(1)}`:''].filter(Boolean).join('・')}</div></div>`).join('')+
       `<div class="cd av"><div class="hd"><div class="pr"></div><div class="nm">平均</div><div class="t">${tot.toFixed(1)}<small>点</small></div></div><div class="g" style="${gc2}">${cols.map((c,i)=>`<div><b>${(c.reduce((a,b)=>a+b,0)/c.length).toFixed(1).replace(/\.0$/,'')}</b><small>${esc(K.a[i])}</small></div>`).join('')}</div></div>`;
     drawCmp(y,rowsF);drawYJ(y);
     $('#mxsrc').textContent=(y.y===2001?'2001年は審査員7人（各100点）と、札幌・大阪・福岡の劇場の一般審査（各100人・1人1点）の合計。':'')+(y.y===2026?'出典：QJWeb「採点＆結果まとめ」。':'出典：お笑いナタリー、Wikipedia。');
@@ -1007,7 +1009,11 @@ function renderHist(){
 document.addEventListener('click',e=>{
   if(e.target.closest('#sh-close')||e.target.id==='sheet'){closeSheet();return}
   const sk=e.target.closest('[data-sk]');if(sk){SORT[sk.dataset.sg]=sk.dataset.sk;try{localStorage.setItem('m1-sort',JSON.stringify(SORT))}catch(e){}
-    const g=sk.dataset.sg;if(g==='jp')drawJudge();else if(g==='lv')renderLive();else renderYear();return}
+    // 並べ替えても画面の位置は動かさない（押したボタンの位置を保つ）
+    const bar=sk.closest('.sortbar'),bid=bar&&bar.id,top0=bar?bar.getBoundingClientRect().top:0,sy=scrollY;
+    const g=sk.dataset.sg;if(g==='jp')drawJudge();else if(g==='lv')renderLive();else renderYear();
+    const nb=bid&&document.getElementById(bid);scrollTo({top:nb?scrollY+nb.getBoundingClientRect().top-top0:sy,behavior:'instant'});
+    requestAnimationFrame(()=>{const nb2=bid&&document.getElementById(bid);if(nb2){const d=nb2.getBoundingClientRect().top-top0;if(Math.abs(d)>1)scrollBy({top:d,behavior:'instant'})}});return}
   const jd=e.target.closest('[data-jd]');if(jd){jSel=jd.dataset.jd;try{localStorage.setItem('m1-judge',jSel)}catch(e){}if(location.hash==='#rec-judge'){drawJudge()}else go('rec-judge');return}
   const j=e.target.closest('[data-j]');if(j){e.preventDefault();document.getElementById(j.dataset.j).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
   const c=e.target.closest('[data-c]');if(c&&CID[c.dataset.c]){go(CID[c.dataset.c]);return}
